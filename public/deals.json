@@ -1073,16 +1073,16 @@
     },
     "steps": {
       "en": [
-        "Upload 5 photos to the Walgreens photo website",
-        "Select 4x6 size for your prints",
+        "Go to Walgreens.com",
+        "Add 5 4x6 photo prints to your cart",
         "Use promo code GET5 at checkout",
-        "Select free store pickup to avoid shipping costs"
+        "Select free same-day store pickup"
       ],
       "es": [
-        "Sube 5 fotos al sitio web de fotos de Walgreens",
-        "Selecciona el tamaño 4x6 para tus impresiones",
+        "Ve a Walgreens.com",
+        "Agrega 5 impresiones de fotos 4x6 a tu carrito",
         "Usa el código promocional GET5 al pagar",
-        "Selecciona recoger en tienda gratis para evitar costos de envío"
+        "Selecciona la opción de recoger en tienda gratis el mismo día"
       ]
     },
     "retail_price": 1.95,
@@ -1093,10 +1093,10 @@
     "net_cost": 0,
     "is_digital_only": true,
     "requires_app": false,
-    "expires_at": "2026-12-25",
+    "expires_at": "2026-12-18",
     "added_at": "2026-12-18",
     "needs_review": true,
-    "source_url": "https://www.livingrichwithcoupons.com/2026/12/5-free-4x6-photo-prints-at-walgreens-15.html"
+    "source_url": "https://hip2save.com/deals/walgreens-photo-prints/"
   },
   {
     "id": "cvs-secret-deodorant",
@@ -2379,5 +2379,188 @@
     "added_at": "2026-12-18",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20541834-15-19-acs-walgreens-pick-up-charmin-toilet-paper-ultra-soft-mega-xl-rolls-312-0-ea-12-pack-72-reg?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walmart-bear-bites-fruit-bites",
+    "store": "walmart",
+    "category": "food",
+    "title": {
+      "en": "Bear Bites Fruit Bites",
+      "es": "Bocadillos de fruta Bear Bites"
+    },
+    "size": {
+      "en": "not specified",
+      "es": "no especificado"
+    },
+    "steps": {
+      "en": [
+        "Buy 2 Bear Bites Fruit Bites at $8.48 each",
+        "Pay $16.96 at the register",
+        "Submit receipt to Ibotta for $8 back"
+      ],
+      "es": [
+        "Compra 2 paquetes de Bear Bites Fruit Bites a $8.48 cada uno",
+        "Paga $16.96 en la caja",
+        "Sube tu recibo a Ibotta para recibir $8 de reembolso"
+      ]
+    },
+    "retail_price": 16.96,
+    "coupons_total": 0,
+    "oop_cost": 16.96,
+    "rewards_back": 8,
+    "rewards_type": "Ibotta",
+    "net_cost": 8.96,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/bear-bites-fruit-bites-just-4-48-each-at-walmart-reg-8-48-just-use-your-phone-ibotta.html"
+  },
+  {
+    "id": "cvs-colgate-optic-white-toothpaste",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Colgate Optic White Toothpaste",
+      "es": "Pasta dental Colgate Optic White"
+    },
+    "size": {
+      "en": "3.8-4.2 oz",
+      "es": "3.8-4.2 oz"
+    },
+    "steps": {
+      "en": [
+        "Clip the digital coupon in the CVS app",
+        "Buy 2 tubes of Colgate Optic White Toothpaste at $3.99 each",
+        "Pay $5.98 at the register",
+        "Receive $3 ExtraBucks"
+      ],
+      "es": [
+        "Corta el cupón digital en la aplicación de CVS",
+        "Compra 2 tubos de pasta dental Colgate Optic White a $3.99 cada uno",
+        "Paga $5.98 en la caja",
+        "Recibe $3 en ExtraBucks"
+      ]
+    },
+    "retail_price": 7.98,
+    "coupons_total": 2,
+    "oop_cost": 5.98,
+    "rewards_back": 3,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 2.98,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.southernsavers.com/free-colgate-total-optic-white-toothpastes-at-cvs/"
+  },
+  {
+    "id": "walmart-sour-patch-kids-christmas-storybook",
+    "store": "walmart",
+    "category": "food",
+    "title": {
+      "en": "Sour Patch Kids Christmas Storybook",
+      "es": "Libro de dulces navideños Sour Patch Kids"
+    },
+    "size": {
+      "en": "Christmas Storybook",
+      "es": "Libro de dulces navideños"
+    },
+    "steps": {
+      "en": [
+        "Buy one Sour Patch Kids Christmas Storybook for $3",
+        "Submit your receipt to Ibotta for $1 back"
+      ],
+      "es": [
+        "Compra un libro de dulces navideños Sour Patch Kids por $3",
+        "Sube tu recibo a Ibotta para recibir $1 de reembolso"
+      ]
+    },
+    "retail_price": 3,
+    "coupons_total": 0,
+    "oop_cost": 3,
+    "rewards_back": 1,
+    "rewards_type": "Ibotta",
+    "net_cost": 2,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/sour-patch-kids-christmas-storybook-just-2-at-walmart-reg-3-just-use-your-phone-ibotta.html"
+  },
+  {
+    "id": "walmart-merci-holiday-chocolates",
+    "store": "walmart",
+    "category": "food",
+    "title": {
+      "en": "Merci Holiday Chocolates",
+      "es": "Chocolates navideños Merci"
+    },
+    "size": {
+      "en": "not specified",
+      "es": "no especificado"
+    },
+    "steps": {
+      "en": [
+        "Buy 2 Merci Holiday Chocolates at $7.87 each",
+        "Pay $15.74 at the register",
+        "Submit receipt to Fetch for $4/2 rebate and $6.40/$15 rebate"
+      ],
+      "es": [
+        "Compra 2 chocolates navideños Merci a $7.87 cada uno",
+        "Paga $15.74 en la caja",
+        "Sube tu recibo a Fetch para obtener el reembolso de $4/2 y el de $6.40/$15"
+      ]
+    },
+    "retail_price": 15.74,
+    "coupons_total": 0,
+    "oop_cost": 15.74,
+    "rewards_back": 10.4,
+    "rewards_type": "Fetch",
+    "net_cost": 5.34,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/merci-holiday-chocolates-just-2-67-each-at-walmart-reg-7-87-just-use-your-phone-fetch.html"
+  },
+  {
+    "id": "walmart-great-value-french-fried-onions-salad-topping",
+    "store": "walmart",
+    "category": "food",
+    "title": {
+      "en": "Great Value French Fried Onions Salad Topping",
+      "es": "Cebollas fritas crujientes Great Value para ensaladas"
+    },
+    "size": {
+      "en": "6 oz",
+      "es": "6 oz"
+    },
+    "steps": {
+      "en": [
+        "Locate the Great Value French Fried Onions 6 oz bag in the grocery aisle",
+        "Purchase the item for $1"
+      ],
+      "es": [
+        "Busca la bolsa de cebollas fritas Great Value de 6 oz en el pasillo de comestibles",
+        "Compra el producto por $1"
+      ]
+    },
+    "retail_price": 1,
+    "coupons_total": 0,
+    "oop_cost": 1,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 1,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20556096-great-value-french-fried-onions-salad-topping-6-oz-resealable-bag-more-1-walmart-free-pickup-or-delivery-with-walmart-35-order?utm_source=rss&utm_content=def&utm_medium=RSS2"
   }
 ]
