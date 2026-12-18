@@ -18,8 +18,8 @@ async function main() {
 
   const { deals: fresh, scanned, feedsOk } = await discoverLiveDeals({
     seenUrls,
-    maxPosts: 25,
-    maxAgeDays: 7,
+    maxPosts: 60,
+    maxAgeDays: 14,
     useAi,
     aiDelayMs: 4000,
     timeoutMs: 20_000,

@@ -14,8 +14,8 @@ export async function GET() {
   try {
     // Use fast rule-based extraction on interactive requests so the button responds in a few seconds
     const { deals, feedsOk } = await discoverLiveDeals({
-      maxPosts: 30,
-      maxAgeDays: 7,
+      maxPosts: 60,
+      maxAgeDays: 14,
       useAi: false,
       aiDelayMs: 0,
       timeoutMs: 8_000,

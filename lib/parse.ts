@@ -175,6 +175,25 @@ function isResultPriceContext(text: string, index: number): boolean {
   return /\b(?:final|pay|oop|out\s+of\s+pocket|net|just|only|as\s+low\s+as|=)\s*:?\s*$/.test(before) || /^\$\s?\d+(?:\.\d{1,2})?\s*(?:each\s+after|after\s+(?:coupon|rebate|reward)|final|net)\b/.test(after);
 }
 
+const PRICE = String.raw`\$\s?(\d+(?:\.\d{1,2})?)`;
+const TITLE_LEAD_RE = new RegExp("^" + PRICE + String.raw`\s+(?!off\b)`, "i");
+const TITLE_TAIL_RE = new RegExp(String.raw`\b(?:for|just|only)\s+` + PRICE + String.raw`\b`, "i");
+const TITLE_REG_RE = new RegExp(String.raw`\(\s*(?:reg\.?|regularly|retail)\s*` + PRICE, "i");
+// Southern Savers-style matchup line: "L'Oreal Elvive Shampoo 12.6 Oz, $5.49"
+const SIZE_PRICE_RE = new RegExp(String.raw`\b(?:oz|ct|count|pk|pack|rolls?|loads|lbs?)\b\.?\s*,?\s*` + PRICE, "i");
+
+/**
+ * Many deal-blog titles state the result outright: "$3.58 Secret Deodorant at CVS (reg. $8.39)",
+ * "Score Head & Shoulders for $2.49". Returns the final price, and the shelf price when the post gives one (else 0).
+ */
+export function titleDeal(title: string, body = ""): { final: number; retail: number } | null {
+  const m = title.match(TITLE_LEAD_RE) ?? title.match(TITLE_TAIL_RE);
+  if (!m) return null;
+  const final = +m[1];
+  const reg = +(title.match(TITLE_REG_RE)?.[1] ?? body.match(TITLE_REG_RE)?.[1] ?? body.match(SIZE_PRICE_RE)?.[1] ?? 0);
+  return { final, retail: reg > final ? reg : 0 }; // retail 0 = the post didn't give a shelf price
+}
+
 export function parseDealText(raw: string, now = Date.now()): Draft {
   const text = cleanHtml(raw).slice(0, 5000);
   const lines = text

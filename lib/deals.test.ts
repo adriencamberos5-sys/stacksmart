@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { tripTotals, isExpired, isExpiringSoon, tripDeals, earnedRewards, savingsSummary, fillGap, type Deal, type WalletCoupon } from "./deals.ts";
-import { parseDealText, draftToDeal, cleanHtml, parseExpiryDate } from "./parse.ts";
+import { parseDealText, draftToDeal, cleanHtml, parseExpiryDate, titleDeal } from "./parse.ts";
 import { scoreCouponPost, cleanPostTitle, selectBalancedPosts, isQualityParsedDeal } from "./rss.ts";
 import { getRebateLink } from "./referrals.ts";
 
@@ -182,4 +182,15 @@ test("rebate referral links detect Ibotta/Fetch/Aisle and ignore non-rebate rewa
   assert.equal(getRebateLink("Ibotta")?.app, "Ibotta");
   assert.equal(getRebateLink("", ["Scan your receipt in Fetch for 1,000 points"])?.app, "Fetch");
   assert.equal(getRebateLink("ExtraBucks"), null);
+});
+
+test("reads final and shelf price from deal-blog titles", () => {
+  assert.deepEqual(titleDeal("$3.58 Secret Deodorant at CVS (reg. $8.39)"), { final: 3.58, retail: 8.39 });
+  assert.deepEqual(
+    titleDeal("$2.49 L'Oreal Elvive Shampoo & Conditioner at CVS", "CVS Deal (ends 12/26): $3 ECB wyb (2) L'Oreal Elvive Shampoo 12.6 Oz, $5.49, […]"),
+    { final: 2.49, retail: 5.49 },
+  );
+  assert.deepEqual(titleDeal("Score Head & Shoulders Haircare for $2.49", "Head & Shoulders 12.5 oz, $8.99"), { final: 2.49, retail: 8.99 });
+  assert.equal(titleDeal("$5 off $30 Target Home Deals"), null); // a store coupon, not a price
+  assert.deepEqual(titleDeal("$1.49 Neutrogena Wipes at CVS"), { final: 1.49, retail: 0 }); // no shelf price: caller decides
 });

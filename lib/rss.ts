@@ -1,7 +1,7 @@
 // Shared multi-feed coupon discovery engine used by scripts/fetch-deals.ts and /api/live-deals.
 import Parser from "rss-parser";
-import { isExpired, type Deal } from "./deals.ts";
-import { STORE_RULES, cleanHtml, draftToDeal, parseDealText, type Draft } from "./parse.ts";
+import { isExpired, round2, type Deal } from "./deals.ts";
+import { STORE_RULES, cleanHtml, draftToDeal, parseDealText, titleDeal, type Draft } from "./parse.ts";
 import { aiParseMany } from "./gemini.ts";
 
 export const COUPON_FEEDS = [
@@ -12,13 +12,19 @@ export const COUPON_FEEDS = [
   "https://passionatepennypincher.com/feed/",
   "https://www.totallytarget.com/feed/",
   "https://www.iheartcvs.com/feeds/posts/default?alt=rss",
+  // Southern Savers per-store feeds: mostly single in-store deals with the price in the title
+  "https://www.southernsavers.com/cvs/feed/",
+  "https://www.southernsavers.com/walgreens/feed/",
+  "https://www.southernsavers.com/dollar-general/feed/",
+  "https://www.southernsavers.com/target/feed/",
+  "https://www.southernsavers.com/walmart/feed/",
 ] as const;
 
 const COUPON_SIGNAL_RE =
   /\b(coupon|digital|extra\s?bucks|ecb|walgreens\s+cash|register\s+rewards?|ibotta|fetch|aisle|shopkick|swagbucks|target\s+circle|smart\s+coupon|walmart\s+cash|bogo|b1g1|rebate|moneymaker|freebie|free\b|clip|stack)\b/gi;
 
 const NOISE_TITLE_RE =
-  /\b(recipe|giveaway|sweepstakes|gift\s+guide|clothing\s+sales|roundup|preview\s+deals|weekly\s+ad|flyer|match-?ups?|top\s+\d+\b|best\s+.*\bdeals\b|virtual\s+makeup|clearance\s+finds|christmas\s+break|stocking\s+stuffer|advent\s+calendar|popcorn\s+bucket|frames\s+at|wristlet|e?gift\s+card\s+only|photo\s+print|photo\s+codes?|marker\s+gift\s+sets?)\b/i;
+  /\b(recipe|giveaway|sweepstakes|gift\s+guide|clothing\s+sales|roundup|preview\s+deals|weekly\s+ad|ad\s*(?:&|and)\s*coupons|shopping\s+trip|flyer|match-?ups?|top\s+\d+\b|best\s+.*\bdeals\b|virtual\s+makeup|clearance\s+finds|christmas\s+break|stocking\s+stuffer|advent\s+calendar|popcorn\s+bucket|frames\s+at|wristlet|e?gift\s+card\s+only|photo\s+print|photo\s+codes?|marker\s+gift\s+sets?)\b/i;
 
 const OTHER_STORE_TITLE_RE =
   /\b(?:at|on|from)\s+(?:publix|kroger|stop\s*&\s*shop|safeway|albertsons|costco|sam'?s\s+club|aldi|meijer|amazon(?:\.com)?|macy'?s|kohl'?s|best\s+buy|lowe'?s|home\s+depot|ulta|sephora|old\s+navy|loft|adidas|nike|bath\s*&\s*body|starbucks|taco\s+bell|mcdonald'?s|wendy'?s|burger\s+king|chick-?fil-?a|chipotle|dunkin|shoprite|giant|food\s+lion|winn-?dixie|wegmans|bj'?s)\b/i;
@@ -208,6 +214,16 @@ export async function discoverLiveDeals(opts: DiscoverOptions = {}): Promise<{ d
             ? draft.steps.slice(0, 4)
             : [`Check "${title}" in store and clip matching digital coupons or rebates.`],
       };
+      // When the title states final and shelf price, trust those over pattern-matched numbers from the prose
+      const td = titleDeal(post.title, post.body);
+      if (td) {
+        // no shelf price in the post: fall back to the prose reader's, or skip rather than guess
+        if (!td.retail) td.retail = finalDraft.retail_price > td.final ? finalDraft.retail_price : 0;
+        if (!td.retail) continue;
+        const saved = round2(td.retail - td.final);
+        const rewards = Math.min(finalDraft.rewards_back, saved);
+        Object.assign(finalDraft, { retail_price: td.retail, rewards_back: rewards, coupons_total: round2(saved - rewards) });
+      }
       if (!isQualityParsedDeal(finalDraft)) continue;
 
       const deal = draftToDeal(finalDraft);
