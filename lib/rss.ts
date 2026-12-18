@@ -22,9 +22,16 @@ export const COUPON_FEEDS = [
   "https://www.iheartwags.com/feeds/posts/default?alt=rss",
   // Additional coupon & retail deal feeds
   "https://passionforsavings.com/feed/",
-  // Slickdeals community finds (store-targeted + frontpage & popular)
+  // Slickdeals community finds (per-store searches + rebate stacks + frontpage/popular)
   "https://slickdeals.net/newsearch.php?searchin=first&rss=1&q=cvs",
   "https://slickdeals.net/newsearch.php?searchin=first&rss=1&q=walgreens",
+  "https://slickdeals.net/newsearch.php?searchin=first&rss=1&q=walmart",
+  "https://slickdeals.net/newsearch.php?searchin=first&rss=1&q=target",
+  "https://slickdeals.net/newsearch.php?searchin=first&rss=1&q=dollar+general",
+  "https://slickdeals.net/newsearch.php?searchin=first&rss=1&q=family+dollar",
+  "https://slickdeals.net/newsearch.php?searchin=first&rss=1&q=dollar+tree",
+  "https://slickdeals.net/newsearch.php?searchin=first&rss=1&q=heb",
+  "https://slickdeals.net/newsearch.php?searchin=first&rss=1&q=ibotta",
   "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1",
   "https://slickdeals.net/newsearch.php?mode=popdeals&searcharea=deals&searchin=first&rss=1",
 ] as const;
