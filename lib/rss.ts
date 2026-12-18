@@ -20,9 +20,14 @@ export const COUPON_FEEDS = [
   "https://www.southernsavers.com/walmart/feed/",
   // weekly Walgreens flyer posts: dozens of deals each, read only when the AI is on
   "https://www.iheartwags.com/feeds/posts/default?alt=rss",
-  // Slickdeals community finds; only the CVS and Walgreens searches are mostly in-store coupon stacks
+  // More active coupon & grocery blogs
+  "https://moneysavingmom.com/feed/",
+  "https://passionforsavings.com/feed/",
+  // Slickdeals community finds (store-targeted + frontpage & popular)
   "https://slickdeals.net/newsearch.php?searchin=first&rss=1&q=cvs",
   "https://slickdeals.net/newsearch.php?searchin=first&rss=1&q=walgreens",
+  "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1",
+  "https://slickdeals.net/newsearch.php?mode=popdeals&searcharea=deals&searchin=first&rss=1",
 ] as const;
 
 const COUPON_SIGNAL_RE =
@@ -46,6 +51,16 @@ export type CandidatePost = {
 };
 
 export const dealKey = (d: Deal) => d.store + ":" + d.title.en.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+
+/** Parses RSS dates and fixes 2-digit years (e.g. "18 Dec 26" from Slickdeals -> "18 Dec 2026"). */
+export function parseFeedDate(isoDate?: string, pubDate?: string): number {
+  const raw = (isoDate || pubDate || "").trim();
+  if (!raw) return NaN;
+  const normalized = raw.replace(/\b(\d{1,2}\s+[A-Za-z]{3,9}\s+)(\d{2})(\s+\d{2}:\d{2})/, "$120$2$3");
+  const ms = new Date(normalized).getTime();
+  if (Number.isFinite(ms)) return ms;
+  return new Date(raw).getTime();
+}
 
 export function cleanPostTitle(rawTitle: string): string {
   return cleanHtml(rawTitle)
@@ -166,7 +181,7 @@ export async function discoverLiveDeals(opts: DiscoverOptions = {}): Promise<{ d
     for (const item of f.value.items ?? []) {
       const link = item.link?.trim();
       if (!link || seenUrls.has(link)) continue;
-      const dateMs = new Date(item.isoDate || item.pubDate || 0).getTime();
+      const dateMs = parseFeedDate(item.isoDate, item.pubDate);
       if (!Number.isFinite(dateMs) || dateMs < cutoff) continue;
 
       const title = cleanHtml(item.title ?? "");

@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { tripTotals, safeUrl, isExpired, isExpiringSoon, tripDeals, earnedRewards, savingsSummary, fillGap, type Deal, type WalletCoupon } from "./deals.ts";
 import { parseDealText, draftToDeal, cleanHtml, parseExpiryDate, titleDeal } from "./parse.ts";
-import { scoreCouponPost, cleanPostTitle, selectBalancedPosts, isQualityParsedDeal } from "./rss.ts";
+import { scoreCouponPost, cleanPostTitle, selectBalancedPosts, isQualityParsedDeal, parseFeedDate } from "./rss.ts";
 import { getRebateLink } from "./referrals.ts";
 
 const deal = (retail: number, coupons: number, rewards: number, expires = "2099-01-01"): Deal =>
@@ -200,6 +200,11 @@ test("weekly ad posts are skipped by the pattern reader but read first by the AI
   const body = "Tide $2 off digital coupon, Dove $7 Register Rewards, reg $8.99";
   assert.equal(scoreCouponPost(title, body), -1);
   assert.equal(scoreCouponPost(title, body, { weeklyAds: true }), 50);
+});
+
+test("parseFeedDate normalizes 2-digit Slickdeals years", () => {
+  const ms = parseFeedDate(undefined, "Fri, 18 Dec 26 07:40:09 +0000");
+  assert.equal(new Date(ms).getUTCFullYear(), 2026);
 });
 
 test("only http(s) links become hrefs", () => {
