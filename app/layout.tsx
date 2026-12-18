@@ -4,11 +4,26 @@ import "./globals.css";
 
 const archivo = Archivo({ subsets: ["latin"], variable: "--font-archivo", axes: ["wdth"] });
 
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
+
 export const metadata: Metadata = {
-  title: "StackSmart",
-  description: "Coupon stacks and a live register-math shopping list for the aisle.",
+  metadataBase: new URL(siteUrl),
+  title: "StackSmart — Coupon Stacks & Live Register Math",
+  description: "Bilingual (EN/ES) coupon stacks, live deal discovery, and register-math shopping lists for CVS, Walgreens, Dollar General, H-E-B, Target, and Walmart.",
   appleWebApp: { capable: true, title: "StackSmart", statusBarStyle: "default" },
-  icons: { icon: "/icon-192.png", apple: "/apple-touch-icon.png" },
+  icons: { icon: [{ url: "/icon.svg", type: "image/svg+xml" }, { url: "/icon-192.png", sizes: "192x192", type: "image/png" }], apple: "/apple-touch-icon.png" },
+  openGraph: {
+    title: "StackSmart — Coupon Stacks & Live Register Math",
+    description: "Find live coupon stacks, clip store offers, and track exact register math in the aisle.",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "StackSmart — Coupon Stacks & Live Register Math",
+    description: "Find live coupon stacks, clip store offers, and track exact register math in the aisle.",
+  },
 };
 
 export const viewport: Viewport = {

@@ -131,6 +131,10 @@ const en = {
   loadingDeals: "Loading deals…",
   customBadge: "Custom",
   netPreview: "Estimated net",
+  shareDeal: "Share deal",
+  dealCopied: "Deal copied",
+  openRebateApp: (app: string) => `Open ${app}`,
+  getRebateBonus: (app: string) => `Get ${app} bonus`,
 };
 
 export type Dict = typeof en;
@@ -268,6 +272,10 @@ const es: Dict = {
   loadingDeals: "Cargando ofertas…",
   customBadge: "Propia",
   netPreview: "Neto estimado",
+  shareDeal: "Compartir oferta",
+  dealCopied: "Oferta copiada",
+  openRebateApp: (app) => `Abrir ${app}`,
+  getRebateBonus: (app) => `Bono en ${app}`,
 };
 
 export const DICT = { en, es };

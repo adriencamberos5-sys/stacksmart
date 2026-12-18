@@ -1,8 +1,9 @@
 "use client";
 import { useState } from "react";
-import { Check, ChevronRight, Clock, Plus, Smartphone, Trash2, TriangleAlert } from "lucide-react";
+import { Check, ChevronRight, Clock, ExternalLink, Plus, Share2, Smartphone, Trash2, TriangleAlert } from "lucide-react";
 import { STORE_NAMES, isExpired, isExpiringSoon, isFreebie, money, pctSaved, type Deal, type Lang } from "@/lib/deals";
 import type { Dict } from "@/lib/i18n";
+import { getRebateLink } from "@/lib/referrals";
 import { StoreMark } from "./BrandLogo";
 
 export function Badges({ deal, t }: { deal: Deal; t: Dict }) {
@@ -75,7 +76,29 @@ export default function DealCard({
   index?: number;
 }) {
   const [stepsOpen, setStepsOpen] = useState(false);
+  const [shared, setShared] = useState(false);
   const hasSteps = deal.steps[lang].length > 0;
+  const rebate = getRebateLink(deal.rewards_type, deal.steps.en);
+
+  async function shareDeal() {
+    const netLabel = deal.net_cost < 0 ? "+" + money(-deal.net_cost) : deal.net_cost === 0 ? t.free : money(deal.net_cost);
+    const lines = [
+      `${STORE_NAMES[deal.store]}: ${deal.title[lang]} — ${netLabel} (${pctSaved(deal.retail_price, deal.net_cost)}% ${t.saved})`,
+      deal.size[lang] ? deal.size[lang] : "",
+      ...deal.steps[lang].map((s) => `• ${s}`),
+      typeof window !== "undefined" ? window.location.origin : "",
+    ].filter(Boolean);
+    const text = lines.join("\n");
+    if (navigator.share) {
+      await navigator.share({ title: deal.title[lang], text }).catch(() => {});
+    } else {
+      try {
+        await navigator.clipboard.writeText(text);
+        setShared(true);
+        setTimeout(() => setShared(false), 1800);
+      } catch {}
+    }
+  }
 
   return (
     <article
@@ -148,6 +171,20 @@ export default function DealCard({
 
         <button
           type="button"
+          onClick={shareDeal}
+          aria-label={shared ? t.dealCopied : t.shareDeal}
+          title={shared ? t.dealCopied : t.shareDeal}
+          className={`flex size-10 shrink-0 items-center justify-center rounded-xl transition-all duration-150 active:scale-95 ${
+            shared
+              ? "bg-price/12 text-price dark:text-emerald-400"
+              : "text-ink/45 hover:bg-ink/[0.05] hover:text-ink dark:text-neutral-400 dark:hover:bg-white/[0.06] dark:hover:text-white"
+          }`}
+        >
+          {shared ? <Check size={16} strokeWidth={2.5} aria-hidden /> : <Share2 size={15} aria-hidden />}
+        </button>
+
+        <button
+          type="button"
           onClick={onToggle}
           aria-pressed={inTrip}
           className={`flex min-h-10 shrink-0 items-center gap-1.5 rounded-xl px-3.5 text-xs font-bold transition-all duration-150 active:scale-95 ${
@@ -169,15 +206,30 @@ export default function DealCard({
                 <li key={i}>{s}</li>
               ))}
             </ol>
-            {deal.source_url && (
-              <a
-                href={deal.source_url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-2 inline-block text-xs font-semibold text-digital hover:underline dark:text-blue-400"
-              >
-                {t.source} ↗
-              </a>
+            {(deal.source_url || rebate) && (
+              <div className="mt-2.5 flex flex-wrap items-center gap-3">
+                {rebate && (
+                  <a
+                    href={rebate.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 rounded-full bg-price/10 px-2.5 py-1 text-xs font-bold text-price transition-colors hover:bg-price/15 dark:bg-emerald-500/15 dark:text-emerald-300"
+                  >
+                    {rebate.hasBonus ? t.getRebateBonus(rebate.app) : t.openRebateApp(rebate.app)}
+                    <ExternalLink size={11} aria-hidden />
+                  </a>
+                )}
+                {deal.source_url && (
+                  <a
+                    href={deal.source_url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-xs font-semibold text-digital hover:underline dark:text-blue-400"
+                  >
+                    {t.source} ↗
+                  </a>
+                )}
+              </div>
             )}
           </div>
         </div>

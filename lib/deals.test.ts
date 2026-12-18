@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { tripTotals, isExpired, isExpiringSoon, tripDeals, earnedRewards, savingsSummary, fillGap, type Deal, type WalletCoupon } from "./deals.ts";
 import { parseDealText, draftToDeal, cleanHtml, parseExpiryDate } from "./parse.ts";
 import { scoreCouponPost, cleanPostTitle, selectBalancedPosts, isQualityParsedDeal } from "./rss.ts";
+import { getRebateLink } from "./referrals.ts";
 
 const deal = (retail: number, coupons: number, rewards: number, expires = "2099-01-01"): Deal =>
   draftToDeal({ title: "x", store: "dollar-general", category: "food", size: "", retail_price: retail, coupons_total: coupons, rewards_back: rewards, rewards_type: "", steps: [], is_digital_only: true, expires_at: expires });
@@ -175,4 +176,10 @@ test("savings summary by month and year", () => {
 test("fill the gap prefers one item that closes it, cheapest net first", () => {
   const small = deal(2, 0, 0), bigCheap = deal(8, 6, 0), bigPricey = deal(9, 0, 0);
   assert.deepEqual(fillGap(7, [small, bigPricey, bigCheap]).map((d) => d.retail_price), [8, 9, 2]);
+});
+
+test("rebate referral links detect Ibotta/Fetch/Aisle and ignore non-rebate rewards", () => {
+  assert.equal(getRebateLink("Ibotta")?.app, "Ibotta");
+  assert.equal(getRebateLink("", ["Scan your receipt in Fetch for 1,000 points"])?.app, "Fetch");
+  assert.equal(getRebateLink("ExtraBucks"), null);
 });
