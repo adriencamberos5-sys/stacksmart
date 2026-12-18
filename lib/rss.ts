@@ -166,7 +166,8 @@ export async function discoverLiveDeals(opts: DiscoverOptions = {}): Promise<{ d
     headers: { "User-Agent": "Mozilla/5.0 (compatible; StackSmart/1.0; +https://github.com/stacksmart)" },
   });
 
-  const canUseAi = useAi && !!process.env.GEMINI_API_KEY;
+  let canUseAi = useAi && !!process.env.GEMINI_API_KEY;
+  const aiWanted = canUseAi;
   const feeds = await Promise.allSettled(COUPON_FEEDS.map((u) => parser.parseURL(u)));
   let feedsOk = 0;
   const cutoff = Date.now() - maxAgeDays * 86_400_000;
@@ -200,6 +201,7 @@ export async function discoverLiveDeals(opts: DiscoverOptions = {}): Promise<{ d
   for (const post of selected) {
     const combined = `${post.title}\n\n${post.body}`;
     let addedFromAi = false;
+    let aiFailed = false;
 
     if (canUseAi) {
       try {
@@ -216,12 +218,16 @@ export async function discoverLiveDeals(opts: DiscoverOptions = {}): Promise<{ d
           addedFromAi = true;
         }
       } catch (e) {
-        console.warn(`AI parse failed for ${post.link}, falling back to rules: ${e}`);
+        aiFailed = true;
+        console.warn(`AI parse failed for ${post.link}, falling back to rules: ${String(e).slice(0, 120)}`);
+        // daily quota used up: stop calling the AI for the rest of this run
+        if (/Gemini 429/.test(String(e)) && /PerDay/.test(String(e))) canUseAi = false;
       }
       if (aiDelayMs > 0) await new Promise((r) => setTimeout(r, aiDelayMs));
     }
 
-    if (!addedFromAi && !canUseAi) {
+    // AI ran fine and found nothing = the post has no deal; AI off or failed = use the pattern reader
+    if (!addedFromAi && (!aiWanted || aiFailed || !canUseAi)) {
       // Only rule-parse posts where one of our 8 stores is clearly named in the title
       const titleStore = STORE_RULES.find(([, re]) => re.test(post.title))?.[0];
       if (!titleStore) continue;

@@ -674,5 +674,1001 @@
     "requires_app": true,
     "expires_at": "2026-12-28",
     "added_at": "2026-12-15"
+  },
+  {
+    "id": "walmart-ocean-s-halo-organic-broths",
+    "store": "walmart",
+    "category": "food",
+    "title": {
+      "en": "Ocean’s Halo Organic Broths",
+      "es": "Caldos orgánicos Ocean’s Halo"
+    },
+    "size": {
+      "en": "cartons",
+      "es": "cartones"
+    },
+    "steps": {
+      "en": [
+        "Buy 2 Ocean's Halo Organic Broths at $3.98 each.",
+        "Pay $7.96 out of pocket at checkout.",
+        "Submit receipt to Aisle to receive $3.98 back for the BOGO offer.",
+        "Submit receipt to Ibotta to receive $1.00 back on each carton ($2.00 total)."
+      ],
+      "es": [
+        "Compra 2 caldos orgánicos Ocean's Halo a $3.98 cada uno.",
+        "Paga $7.96 en la caja registradora.",
+        "Envía el recibo a Aisle para recibir un reembolso de $3.98 por la oferta BOGO.",
+        "Envía el recibo a Ibotta para recibir $1.00 de reembolso por cada envase ($2.00 en total)."
+      ]
+    },
+    "retail_price": 7.96,
+    "coupons_total": 0,
+    "oop_cost": 7.96,
+    "rewards_back": 5.98,
+    "rewards_type": "Aisle, Ibotta",
+    "net_cost": 1.98,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/easy-cheapie-oceans-halo-broths-just-0-99-each-at-walmart-reg-3-98-just-use-your-phone-rebates.html"
+  },
+  {
+    "id": "walmart-axe-apollo-gift-set-for-7-at-walmart",
+    "store": "walmart",
+    "category": "personal",
+    "title": {
+      "en": "Axe Apollo Gift Set for $7 at Walmart",
+      "es": "Set de regalo Axe Apollo por $7 en Walmart"
+    },
+    "size": {
+      "en": "4 ct",
+      "es": "4 piezas"
+    },
+    "steps": {
+      "en": [
+        "Clip the $3 Walmart Cash offer in the Walmart app",
+        "Buy 1 Axe Apollo 4-Count Gift Set for $10",
+        "Pay $10 at the register",
+        "Get $3 back in Walmart Cash"
+      ],
+      "es": [
+        "Activa la oferta de $3 de Walmart Cash en la aplicación de Walmart",
+        "Compra 1 set de regalo Axe Apollo de 4 piezas por $10",
+        "Paga $10 en caja",
+        "Recibe $3 de vuelta en Walmart Cash"
+      ]
+    },
+    "retail_price": 10,
+    "coupons_total": 0,
+    "oop_cost": 10,
+    "rewards_back": 3,
+    "rewards_type": "Walmart Cash",
+    "net_cost": 7,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.freestufffinder.com/axe-apollo-gift-set-5-at-walmart/"
+  },
+  {
+    "id": "target-lumen-sparkling-protein-drinks",
+    "store": "target",
+    "category": "food",
+    "title": {
+      "en": "Lumen Sparkling Protein Drinks",
+      "es": "Bebidas de proteína con gas Lumen"
+    },
+    "size": {
+      "en": "12 cans",
+      "es": "12 latas"
+    },
+    "steps": {
+      "en": [
+        "Buy 12 cans of Lumen Sparkling Protein Drinks at Target for $2.99 each.",
+        "Pay $35.88 at the register.",
+        "Submit your receipt to Aisle for a full rebate."
+      ],
+      "es": [
+        "Compra 12 latas de bebidas de proteína con gas Lumen en Target por $2.99 cada una.",
+        "Paga $35.88 en la caja.",
+        "Envía tu recibo a Aisle para obtener un reembolso completo."
+      ]
+    },
+    "retail_price": 35.88,
+    "coupons_total": 0,
+    "oop_cost": 35.88,
+    "rewards_back": 35.88,
+    "rewards_type": "Aisle",
+    "net_cost": 0,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/easy-freebie-12-free-lumen-sparkling-protein-drinks-at-target-reg-2-99-each-just-use-your-phone-aisle.html"
+  },
+  {
+    "id": "cvs-colgate-optic-white-advanced-or-total-toothpaste",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Colgate Optic White Advanced or Total Toothpaste",
+      "es": "Pasta dental Colgate Optic White Advanced o Total"
+    },
+    "size": {
+      "en": "3.2 oz or 3 oz",
+      "es": "3.2 oz o 3 oz"
+    },
+    "steps": {
+      "en": [
+        "Clip the $6 off 2 digital coupon in the CVS app",
+        "Buy 2 Colgate Optic White Advanced or Total toothpastes for $5.99 each",
+        "Pay $5.98 at the register",
+        "Receive $5 ExtraBucks"
+      ],
+      "es": [
+        "Corta el cupón digital de $6 de descuento en 2 en la aplicación de CVS",
+        "Compra 2 pastas dentales Colgate Optic White Advanced o Total por $5.99 cada una",
+        "Paga $5.98 en la caja",
+        "Recibe $5 en ExtraBucks"
+      ]
+    },
+    "retail_price": 11.98,
+    "coupons_total": 6,
+    "oop_cost": 5.98,
+    "rewards_back": 5,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 0.98,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-19",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.iheartcvs.com/2026/12/1213-1219.html"
+  },
+  {
+    "id": "cvs-crest-or-oral-b-dental-care",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Crest or Oral-B Dental Care",
+      "es": "Cuidado dental Crest u Oral-B"
+    },
+    "size": {
+      "en": "Select varieties",
+      "es": "Variedades seleccionadas"
+    },
+    "steps": {
+      "en": [
+        "Clip the $3 off 2 digital coupon in the CVS app",
+        "Buy 2 participating Crest or Oral-B products for $8 total",
+        "Pay $5 at the register",
+        "Receive $3 ExtraBucks"
+      ],
+      "es": [
+        "Corta el cupón digital de $3 de descuento en 2 en la aplicación de CVS",
+        "Compra 2 productos participantes Crest u Oral-B por $8 en total",
+        "Paga $5 en la caja",
+        "Recibe $3 en ExtraBucks"
+      ]
+    },
+    "retail_price": 8,
+    "coupons_total": 3,
+    "oop_cost": 5,
+    "rewards_back": 3,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 2,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-19",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.iheartcvs.com/2026/12/1213-1219.html"
+  },
+  {
+    "id": "cvs-schick-or-skintimate-disposable-razors",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Schick or Skintimate Disposable Razors",
+      "es": "Rasuradoras desechables Schick o Skintimate"
+    },
+    "size": {
+      "en": "4-12 ct",
+      "es": "4-12 unidades"
+    },
+    "steps": {
+      "en": [
+        "Clip the $3 digital coupon in the CVS app",
+        "Buy 2 Schick or Skintimate disposable razors for $14 total",
+        "Pay $11 at the register",
+        "Receive $4 ExtraBucks"
+      ],
+      "es": [
+        "Corta el cupón digital de $3 en la aplicación de CVS",
+        "Compra 2 rasuradoras desechables Schick o Skintimate por $14 en total",
+        "Paga $11 en la caja",
+        "Recibe $4 en ExtraBucks"
+      ]
+    },
+    "retail_price": 14,
+    "coupons_total": 3,
+    "oop_cost": 11,
+    "rewards_back": 4,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 7,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.iheartcvs.com/2026/12/1213-1219.html"
+  },
+  {
+    "id": "cvs-the-creme-shop-cosmetics",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "The Creme Shop Cosmetics",
+      "es": "Cosméticos The Creme Shop"
+    },
+    "size": {
+      "en": "select items",
+      "es": "artículos seleccionados"
+    },
+    "steps": {
+      "en": [
+        "Buy $12 worth of The Creme Shop cosmetics",
+        "Receive $4 ExtraBucks"
+      ],
+      "es": [
+        "Compra $12 en cosméticos The Creme Shop",
+        "Recibe $4 en ExtraBucks"
+      ]
+    },
+    "retail_price": 12,
+    "coupons_total": 0,
+    "oop_cost": 12,
+    "rewards_back": 4,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 8,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.southernsavers.com/cvs-ad-coupons-12-13-12-26/"
+  },
+  {
+    "id": "cvs-colgate-total-toothpaste",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Colgate Total Toothpaste",
+      "es": "Pasta dental Colgate Total"
+    },
+    "size": {
+      "en": "2 count",
+      "es": "2 unidades"
+    },
+    "steps": {
+      "en": [
+        "Log in to your CVS ExtraCare account and clip the $6 off 2 Colgate digital coupon.",
+        "Add 2 Colgate Total Toothpaste ($3.99 each) to your cart.",
+        "Select free store pickup and proceed to checkout.",
+        "Pay $1.98 at checkout.",
+        "Receive $3 in ExtraBucks rewards."
+      ],
+      "es": [
+        "Inicia sesión en tu cuenta de CVS ExtraCare y aplica el cupón digital de $6 de descuento en 2 Colgate.",
+        "Agrega 2 pastas dentales Colgate Total ($3.99 cada una) a tu carrito.",
+        "Selecciona retiro gratuito en tienda y procede al pago.",
+        "Paga $1.98 en la caja.",
+        "Recibe $3 en recompensas ExtraBucks."
+      ]
+    },
+    "retail_price": 7.98,
+    "coupons_total": 6,
+    "oop_cost": 1.98,
+    "rewards_back": 3,
+    "rewards_type": "ExtraBucks",
+    "net_cost": -1.02,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20524797-cvs-mm-2x-colgate-total-toothpaste-1-98-3-extrabucks-3-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-lubriderm-daily-moisture-lotion",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Lubriderm Daily Moisture Lotion",
+      "es": "Loción hidratante diaria Lubriderm"
+    },
+    "size": {
+      "en": "6-Oz",
+      "es": "6 onzas"
+    },
+    "steps": {
+      "en": [
+        "Clip the $1 digital coupon in the Walgreens app",
+        "Add 6-Oz Lubriderm Daily Moisture Lotion to your cart",
+        "Pay $2.29 at checkout"
+      ],
+      "es": [
+        "Aplica el cupón digital de $1 en la aplicación de Walgreens",
+        "Agrega la loción hidratante diaria Lubriderm de 6 onzas a tu carrito",
+        "Paga $2.29 al finalizar la compra"
+      ]
+    },
+    "retail_price": 3.29,
+    "coupons_total": 1,
+    "oop_cost": 2.29,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 2.29,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20546583-6-oz-lubriderm-daily-moisture-lotion-fragrance-free-2-29-at-walgreens-w-free-store-pickup-on-10?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "target-poppi-prebiotic-soda-mini-cans",
+    "store": "target",
+    "category": "food",
+    "title": {
+      "en": "Poppi Prebiotic Soda Mini Cans",
+      "es": "Refrescos prebióticos Poppi en latas pequeñas"
+    },
+    "size": {
+      "en": "12 cans",
+      "es": "12 latas"
+    },
+    "steps": {
+      "en": [
+        "Find 12 Poppi Prebiotic Soda Mini Cans in the Dollar Spot for $1 each.",
+        "Pay $12 at the register.",
+        "Submit your receipt to Fetch for a $4 rebate (limit 3 times).",
+        "Receive $12 back in Fetch points."
+      ],
+      "es": [
+        "Busca 12 latas pequeñas de refresco prebiótico Poppi en la sección Dollar Spot por $1 cada una.",
+        "Paga $12 en la caja.",
+        "Sube tu recibo a Fetch para obtener un reembolso de $4 (límite de 3 veces).",
+        "Recibe $12 de vuelta en puntos Fetch."
+      ]
+    },
+    "retail_price": 12,
+    "coupons_total": 0,
+    "oop_cost": 12,
+    "rewards_back": 12,
+    "rewards_type": "Fetch",
+    "net_cost": 0,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/get-12-poppi-prebiotic-soda-mini-cans-for-free-at-target-reg-1-each-just-use-your-phone-fetch.html"
+  },
+  {
+    "id": "walgreens-5-free-4x6-photo-prints",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "5 Free 4x6 Photo Prints",
+      "es": "5 impresiones de fotos 4x6 gratis"
+    },
+    "size": {
+      "en": "4x6",
+      "es": "4x6"
+    },
+    "steps": {
+      "en": [
+        "Upload 5 photos to the Walgreens photo website",
+        "Select 4x6 size for your prints",
+        "Use promo code GET5 at checkout",
+        "Select free store pickup to avoid shipping costs"
+      ],
+      "es": [
+        "Sube 5 fotos al sitio web de fotos de Walgreens",
+        "Selecciona el tamaño 4x6 para tus impresiones",
+        "Usa el código promocional GET5 al pagar",
+        "Selecciona recoger en tienda gratis para evitar costos de envío"
+      ]
+    },
+    "retail_price": 1.95,
+    "coupons_total": 1.95,
+    "oop_cost": 0,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 0,
+    "is_digital_only": true,
+    "requires_app": false,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/5-free-4x6-photo-prints-at-walgreens-15.html"
+  },
+  {
+    "id": "cvs-secret-deodorant",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Secret Deodorant",
+      "es": "Desodorante Secret"
+    },
+    "size": {
+      "en": "2 count",
+      "es": "2 unidades"
+    },
+    "steps": {
+      "en": [
+        "Clip the $7/2 digital coupon in the CVS app",
+        "Buy two Secret deodorants at $8.39 each",
+        "Pay $9.78 at the register",
+        "Receive $2 ExtraBucks"
+      ],
+      "es": [
+        "Aplica el cupón digital de $7/2 en la aplicación de CVS",
+        "Compra dos desodorantes Secret a $8.39 cada uno",
+        "Paga $9.78 en la caja",
+        "Recibe $2 en ExtraBucks"
+      ]
+    },
+    "retail_price": 16.78,
+    "coupons_total": 7,
+    "oop_cost": 9.78,
+    "rewards_back": 2,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 7.78,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.southernsavers.com/moneymaker-degree-deodorant-at-walgreens/"
+  },
+  {
+    "id": "cvs-l-a-colors-gift-sets",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "L.A. Colors Gift Sets",
+      "es": "Sets de regalo L.A. Colors"
+    },
+    "size": {
+      "en": "Various sizes",
+      "es": "Varios tamaños"
+    },
+    "steps": {
+      "en": [
+        "Open the CVS app and clip the $10 off $30 Epic Beauty sale coupon.",
+        "Add L.A. Colors gift sets priced at $5, $8, or $10 to your cart until you reach $30.",
+        "Proceed to checkout where the $10 discount will apply."
+      ],
+      "es": [
+        "Abre la aplicación de CVS y activa el cupón de $10 de descuento en compras de $30 de la venta Epic Beauty.",
+        "Agrega sets de regalo L.A. Colors con precio de $5, $8 o $10 a tu carrito hasta alcanzar $30.",
+        "Procede al pago donde se aplicará el descuento de $10."
+      ]
+    },
+    "retail_price": 30,
+    "coupons_total": 10,
+    "oop_cost": 20,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 20,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20504805-cvs-pick-up-la-colors-gift-sets-5-8-or-10-spend-30-save-10-with-app-coupon-as-low-as-20-for-six-sets?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-philips-norelco-oneblade-360-blade-face-body-hybrid-electric-trimmer-and-shaver",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Philips Norelco OneBlade 360 Blade Face & Body Hybrid Electric Trimmer and Shaver",
+      "es": "Recortadora y afeitadora eléctrica híbrida Philips Norelco OneBlade 360 para cara y cuerpo"
+    },
+    "size": {
+      "en": "1 count",
+      "es": "1 unidad"
+    },
+    "steps": {
+      "en": [
+        "Go to the Walgreens coupons page and clip the $5 W Cash rewards coupon",
+        "Add 1 Philips Norelco OneBlade 360 to your cart",
+        "Pay $39.99 at the register",
+        "Receive $5 Walgreens Cash"
+      ],
+      "es": [
+        "Ve a la página de cupones de Walgreens y activa el cupón de $5 en W Cash",
+        "Agrega 1 Philips Norelco OneBlade 360 a tu carrito",
+        "Paga $39.99 en la caja",
+        "Recibe $5 en Walgreens Cash"
+      ]
+    },
+    "retail_price": 39.99,
+    "coupons_total": 0,
+    "oop_cost": 39.99,
+    "rewards_back": 5,
+    "rewards_type": "Walgreens Cash",
+    "net_cost": 34.99,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20544480-philips-norelco-oneblade-360-blade-face-body-hybrid-electric-trimmer-and-shaver-31-99-5-walgreens-cash?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "target-vaseline-vanilla-comfort-body-lotion",
+    "store": "target",
+    "category": "personal",
+    "title": {
+      "en": "Vaseline Vanilla Comfort Body Lotion",
+      "es": "Loción corporal Vaseline Vanilla Comfort"
+    },
+    "size": {
+      "en": "2oz",
+      "es": "2 onzas"
+    },
+    "steps": {
+      "en": [
+        "Clip the $2 Target Circle coupon in the app.",
+        "Add the 2oz Vaseline Vanilla Comfort Body Lotion to your cart.",
+        "Add an additional item to your cart to cover the overage.",
+        "Scan your Target Circle barcode at checkout."
+      ],
+      "es": [
+        "Guarda el cupón de $2 de Target Circle en la aplicación.",
+        "Agrega la loción corporal Vaseline Vanilla Comfort de 2 onzas a tu carrito.",
+        "Agrega un artículo adicional a tu carrito para cubrir el excedente.",
+        "Escanea tu código de barras de Target Circle al pagar."
+      ]
+    },
+    "retail_price": 1.99,
+    "coupons_total": 1.99,
+    "oop_cost": 0,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 0,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/free-vaseline-vanilla-comfort-body-lotion-2oz-at-target-just-use-your-phone.html"
+  },
+  {
+    "id": "cvs-l-oreal-elvive-shampoo-or-conditioner",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "L’Oreal Elvive Shampoo or Conditioner",
+      "es": "Shampoo o Acondicionador L’Oreal Elvive"
+    },
+    "size": {
+      "en": "12.6 Oz",
+      "es": "12.6 onzas"
+    },
+    "steps": {
+      "en": [
+        "Buy 2 L’Oreal Elvive Shampoo or Conditioner 12.6 Oz at $5.49 each",
+        "Pay $10.98 at the register",
+        "Receive $3 ExtraBucks"
+      ],
+      "es": [
+        "Compra 2 Shampoo o Acondicionador L’Oreal Elvive de 12.6 onzas a $5.49 cada uno",
+        "Paga $10.98 en la caja",
+        "Recibe $3 en ExtraBucks"
+      ]
+    },
+    "retail_price": 10.98,
+    "coupons_total": 0,
+    "oop_cost": 10.98,
+    "rewards_back": 3,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 7.98,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.southernsavers.com/1-09-loreal-elvive-haircare-at-cvs/"
+  },
+  {
+    "id": "cvs-neutrogena-makeup-remover-cleansing-towelettes",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Neutrogena Makeup Remover Cleansing Towelettes",
+      "es": "Toallitas desmaquillantes Neutrogena"
+    },
+    "size": {
+      "en": "25ct",
+      "es": "25 unidades"
+    },
+    "steps": {
+      "en": [
+        "Clip the $4 digital coupon in the CVS app.",
+        "Buy 2 packs of Neutrogena Makeup Remover Cleansing Towelettes (25ct) priced at $6.99 each.",
+        "Pay $9.98 at the register.",
+        "Receive $7 ExtraBucks for buying 2."
+      ],
+      "es": [
+        "Aplica el cupón digital de $4 en la aplicación de CVS.",
+        "Compra 2 paquetes de toallitas desmaquillantes Neutrogena (25 unidades) a $6.99 cada uno.",
+        "Paga $9.98 en la caja.",
+        "Recibe $7 en ExtraBucks por la compra de 2."
+      ]
+    },
+    "retail_price": 13.98,
+    "coupons_total": 4,
+    "oop_cost": 9.98,
+    "rewards_back": 7,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 2.98,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20528793-cvs-2-x-neutrogena-makeup-remover-cleansing-towelettes-25ct-7-ecb-9-98ac?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-tide-liquid-laundry-detergent",
+    "store": "walgreens",
+    "category": "laundry",
+    "title": {
+      "en": "Tide Liquid Laundry Detergent",
+      "es": "Detergente líquido para ropa Tide"
+    },
+    "size": {
+      "en": "29 oz",
+      "es": "29 oz"
+    },
+    "steps": {
+      "en": [
+        "Clip the $1.00 digital coupon on the product page",
+        "Add the 29 oz Tide to your cart",
+        "Apply promo code MERRY20 at checkout",
+        "Select store pickup for orders over $10"
+      ],
+      "es": [
+        "Aplica el cupón digital de $1.00 en la página del producto",
+        "Agrega el Tide de 29 oz a tu carrito",
+        "Usa el código promocional MERRY20 al pagar",
+        "Selecciona retiro en tienda para pedidos mayores a $10"
+      ]
+    },
+    "retail_price": 4.19,
+    "coupons_total": 1,
+    "oop_cost": 3.19,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 3.19,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20544894-29-oz-tide-liquid-laundry-detergent-3-19-walgreens-w-store-pickup-on-10?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-palmolive-dish-soap",
+    "store": "cvs",
+    "category": "household",
+    "title": {
+      "en": "Palmolive Dish Soap",
+      "es": "Jabón para platos Palmolive"
+    },
+    "size": {
+      "en": "20 oz",
+      "es": "20 oz"
+    },
+    "steps": {
+      "en": [
+        "Clip the digital coupon in the CVS app",
+        "Buy two bottles of Palmolive 20 oz",
+        "Pay at the register",
+        "Receive $2 ExtraBucks"
+      ],
+      "es": [
+        "Aplica el cupón digital en la aplicación de CVS",
+        "Compra dos botellas de Palmolive de 20 oz",
+        "Paga en la caja",
+        "Recibe $2 en ExtraBucks"
+      ]
+    },
+    "retail_price": 7.38,
+    "coupons_total": 2.7,
+    "oop_cost": 4.68,
+    "rewards_back": 2,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 2.68,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.southernsavers.com/66%c2%a2-palmolive-cvs-unadvertised-deal/"
+  },
+  {
+    "id": "cvs-aleve-soft-grip-arthritis-cap-naproxen-sodium-caplets",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Aleve Soft Grip Arthritis Cap Naproxen Sodium Caplets",
+      "es": "Aleve Soft Grip Arthritis Cap Naproxen Sodium Caplets"
+    },
+    "size": {
+      "en": "50 count",
+      "es": "50 unidades"
+    },
+    "steps": {
+      "en": [
+        "Add two Aleve 50 count bottles to your cart",
+        "Clip the $3 off digital coupon",
+        "Complete your purchase for store pickup",
+        "Receive $10 ExtraBucks after pickup"
+      ],
+      "es": [
+        "Agrega dos frascos de Aleve de 50 unidades a tu carrito",
+        "Aplica el cupón digital de $3 de descuento",
+        "Completa tu compra para recoger en tienda",
+        "Recibe $10 en ExtraBucks después de recoger tu pedido"
+      ]
+    },
+    "retail_price": 22.38,
+    "coupons_total": 3,
+    "oop_cost": 19.38,
+    "rewards_back": 10,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 9.38,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-19",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20515899-cvs-pick-up-12-13-19-19-38ac-get-10-ecb-s-2-x-aleve-soft-grip-arthritis-cap-naproxen-sodium-caplets-50-count?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-ferrero-rocher-collection-chocolates",
+    "store": "cvs",
+    "category": "food",
+    "title": {
+      "en": "Ferrero Rocher Collection Chocolates",
+      "es": "Chocolates Ferrero Rocher Collection"
+    },
+    "size": {
+      "en": "not specified",
+      "es": "no especificado"
+    },
+    "steps": {
+      "en": [
+        "Buy 2 Ferrero Rocher Collection Chocolates at $9.79 each",
+        "Pay $14.69 at the register",
+        "Submit receipt to Fetch for $2 rebate per item (limit 3)"
+      ],
+      "es": [
+        "Compra 2 chocolates Ferrero Rocher Collection a $9.79 cada uno",
+        "Paga $14.69 en la caja",
+        "Envía tu recibo a Fetch para obtener un reembolso de $2 por artículo (límite 3)"
+      ]
+    },
+    "retail_price": 14.69,
+    "coupons_total": 0,
+    "oop_cost": 14.69,
+    "rewards_back": 4,
+    "rewards_type": "Fetch",
+    "net_cost": 10.69,
+    "is_digital_only": false,
+    "requires_app": true,
+    "expires_at": "2026-12-19",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/ferrero-rocher-collection-chocolates-as-low-as-5-34-each-at-cvs-reg-9-79-just-use-your-phone-fetch.html"
+  },
+  {
+    "id": "cvs-essie-nail-polish-or-care",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Essie Nail Polish or Care",
+      "es": "Esmalte o cuidado de uñas Essie"
+    },
+    "size": {
+      "en": "Any",
+      "es": "Cualquiera"
+    },
+    "steps": {
+      "en": [
+        "Buy 4 Essie nail polish or care products",
+        "Receive a coupon for 1 free Essie product up to $12 value"
+      ],
+      "es": [
+        "Compra 4 productos de esmalte o cuidado de uñas Essie",
+        "Recibe un cupón por 1 producto Essie gratis con un valor de hasta $12"
+      ]
+    },
+    "retail_price": 48,
+    "coupons_total": 12,
+    "oop_cost": 36,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 36,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-31",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.iheartcvs.com/2026/01/essie-buy-4-get-1-free-2026.html"
+  },
+  {
+    "id": "cvs-l-oreal-paris-elvive-shampoo-or-conditioner",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "L'Oreal Paris Elvive Shampoo or Conditioner",
+      "es": "Champú o acondicionador L'Oreal Paris Elvive"
+    },
+    "size": {
+      "en": "12.6 ounces",
+      "es": "12.6 onzas"
+    },
+    "steps": {
+      "en": [
+        "Buy 2 L'Oreal Paris Elvive Shampoo or Conditioner 12.6 oz at $5.49 each",
+        "Use $3 off coupon",
+        "Pay $7.98 at register",
+        "Receive $3 ExtraBucks"
+      ],
+      "es": [
+        "Compra 2 champús o acondicionadores L'Oreal Paris Elvive de 12.6 oz a $5.49 cada uno",
+        "Usa el cupón de $3",
+        "Paga $7.98 en la caja",
+        "Recibe $3 en ExtraBucks"
+      ]
+    },
+    "retail_price": 10.98,
+    "coupons_total": 3,
+    "oop_cost": 7.98,
+    "rewards_back": 3,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 4.98,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20528811-cvs-2-x-l-oreal-paris-elvive-shampoo-or-conditioner-12-6-ounces-3-ecb-7-98ac?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "dollar-general-mountain-dew-multipacks",
+    "store": "dollar-general",
+    "category": "food",
+    "title": {
+      "en": "Mountain Dew Multipacks",
+      "es": "Paquetes múltiples de Mountain Dew"
+    },
+    "size": {
+      "en": "multipacks",
+      "es": "paquetes múltiples"
+    },
+    "steps": {
+      "en": [
+        "Clip the $5 off $25 digital coupon in the Dollar General app",
+        "Buy $44 worth of Mountain Dew multipacks",
+        "Enter your phone number at checkout"
+      ],
+      "es": [
+        "Guarda el cupón digital de $5 de descuento en $25 en la aplicación de Dollar General",
+        "Compra $44 en paquetes múltiples de Mountain Dew",
+        "Ingresa tu número de teléfono al pagar"
+      ]
+    },
+    "retail_price": 44,
+    "coupons_total": 5,
+    "oop_cost": 39,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 39,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-19",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/new-5-25-dollar-general-coupon-pay-22-for-44-in-mountain-dew-multipacks-just-use-your-phone-12-19-only.html"
+  },
+  {
+    "id": "cvs-neutrogena-makeup-remover-cleansing-wipes",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Neutrogena Makeup Remover Cleansing Wipes",
+      "es": "Toallitas desmaquillantes Neutrogena"
+    },
+    "size": {
+      "en": "25 count",
+      "es": "25 unidades"
+    },
+    "steps": {
+      "en": [
+        "Clip the $1.50 off digital coupon in the CVS app.",
+        "Buy 2 packs of Neutrogena Makeup Remover Cleansing Wipes priced at $4.99 each.",
+        "Pay $8.48 at the register.",
+        "Receive $7 in ExtraBucks."
+      ],
+      "es": [
+        "Aplica el cupón digital de $1.50 en la aplicación de CVS.",
+        "Compra 2 paquetes de toallitas desmaquillantes Neutrogena a $4.99 cada uno.",
+        "Paga $8.48 en la caja.",
+        "Recibe $7 en ExtraBucks."
+      ]
+    },
+    "retail_price": 9.98,
+    "coupons_total": 1.5,
+    "oop_cost": 8.48,
+    "rewards_back": 7,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 1.48,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.southernsavers.com/3-49-neutrogena-pink-grapefruit-acne-facial-cleanser-reg-10-49/"
+  },
+  {
+    "id": "cvs-bona-premium-microfiber-wet-dry-floor-mop",
+    "store": "cvs",
+    "category": "household",
+    "title": {
+      "en": "Bona Premium Microfiber Wet & Dry Floor Mop",
+      "es": "Trapeador Bona Premium Microfiber Wet & Dry"
+    },
+    "size": {
+      "en": "1 count",
+      "es": "1 unidad"
+    },
+    "steps": {
+      "en": [
+        "Buy one Bona Premium Microfiber Wet & Dry Floor Mop for $20.79",
+        "Pay $20.79 at the register",
+        "Receive $10 ExtraBucks for spending $20 on Bona products",
+        "Submit receipt to Ibotta for $10 rebate"
+      ],
+      "es": [
+        "Compra un trapeador Bona Premium Microfiber Wet & Dry por $20.79",
+        "Paga $20.79 en la caja",
+        "Recibe $10 en ExtraBucks por gastar $20 en productos Bona",
+        "Envía tu recibo a Ibotta para un reembolso de $10"
+      ]
+    },
+    "retail_price": 20.79,
+    "coupons_total": 0,
+    "oop_cost": 20.79,
+    "rewards_back": 20,
+    "rewards_type": "ExtraBucks and Ibotta",
+    "net_cost": 0.79,
+    "is_digital_only": false,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20528607-cvs-in-store-bona-premium-microfiber-wet-dry-floor-mop-10-ecb-20-79-or-less-ymmv?utm_source=rss&utm_content=def&utm_medium=RSS2"
   }
 ]

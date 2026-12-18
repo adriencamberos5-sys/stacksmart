@@ -3,6 +3,8 @@ import { CATEGORIES, STORES, round2, type Category, type Store } from "./deals.t
 import type { Draft } from "./parse.ts";
 
 export const GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-flash-latest";
+// bulk feed reading: Flash allows only ~20 free requests a day, Lite has its own, larger allowance
+export const GEMINI_FEED_MODEL = process.env.GEMINI_FEED_MODEL || "gemini-3.1-flash-lite";
 
 const DEAL_SCHEMA = {
   type: "object",
@@ -36,10 +38,10 @@ Give natural Latin American Spanish for every *_es field. Today is ${new Date().
 type Raw = Record<string, unknown>;
 export type AiDeal = { draft: Draft; es: { title: string; size: string; steps: string[] }; requires_app: boolean };
 
-async function call(text: string, schema: object): Promise<unknown> {
+async function call(text: string, schema: object, model = GEMINI_MODEL): Promise<unknown> {
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new Error("GEMINI_API_KEY is not set");
-  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`, {
+  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
     method: "POST",
     headers: { "content-type": "application/json", "x-goog-api-key": key },
     body: JSON.stringify({
@@ -86,6 +88,6 @@ export async function aiParseOne(text: string) {
 }
 
 export async function aiParseMany(text: string) {
-  const out = (await call(text, { type: "object", properties: { deals: { type: "array", items: DEAL_SCHEMA } }, required: ["deals"] })) as { deals?: Raw[] };
+  const out = (await call(text, { type: "object", properties: { deals: { type: "array", items: DEAL_SCHEMA } }, required: ["deals"] }, GEMINI_FEED_MODEL)) as { deals?: Raw[] };
   return (out?.deals ?? []).map(toAiDeal).filter((d): d is AiDeal => !!d && d.draft.retail_price > 0);
 }
