@@ -18,11 +18,18 @@ export const COUPON_FEEDS = [
   "https://www.southernsavers.com/dollar-general/feed/",
   "https://www.southernsavers.com/target/feed/",
   "https://www.southernsavers.com/walmart/feed/",
+  // weekly Walgreens flyer posts: dozens of deals each, read only when the AI is on
+  "https://www.iheartwags.com/feeds/posts/default?alt=rss",
+  // Slickdeals community finds; only the CVS and Walgreens searches are mostly in-store coupon stacks
+  "https://slickdeals.net/newsearch.php?searchin=first&rss=1&q=cvs",
+  "https://slickdeals.net/newsearch.php?searchin=first&rss=1&q=walgreens",
 ] as const;
 
 const COUPON_SIGNAL_RE =
   /\b(coupon|digital|extra\s?bucks|ecb|walgreens\s+cash|register\s+rewards?|ibotta|fetch|aisle|shopkick|swagbucks|target\s+circle|smart\s+coupon|walmart\s+cash|bogo|b1g1|rebate|moneymaker|freebie|free\b|clip|stack)\b/gi;
 
+// Whole-week ad posts list many deals: too much for the pattern reader, ideal for the AI.
+const WEEKLY_AD_RE = /\b(weekly\s+ad|ad\s*(?:&|and)\s*coupons|flyer|match-?ups?)\b/i;
 const NOISE_TITLE_RE =
   /\b(recipe|giveaway|sweepstakes|gift\s+guide|clothing\s+sales|roundup|preview\s+deals|weekly\s+ad|ad\s*(?:&|and)\s*coupons|shopping\s+trip|flyer|match-?ups?|top\s+\d+\b|best\s+.*\bdeals\b|virtual\s+makeup|clearance\s+finds|christmas\s+break|stocking\s+stuffer|advent\s+calendar|popcorn\s+bucket|frames\s+at|wristlet|e?gift\s+card\s+only|photo\s+print|photo\s+codes?|marker\s+gift\s+sets?)\b/i;
 
@@ -55,8 +62,9 @@ export function cleanPostTitle(rawTitle: string): string {
     .slice(0, 84);
 }
 
-export function scoreCouponPost(title: string, body: string): number {
+export function scoreCouponPost(title: string, body: string, opts: { weeklyAds?: boolean } = {}): number {
   const titleStore = STORE_RULES.find(([, re]) => re.test(title))?.[0];
+  if (opts.weeklyAds && titleStore && WEEKLY_AD_RE.test(title)) return 50; // read these first
   if (NOISE_TITLE_RE.test(title)) return -1;
   // Reject posts clearly about another retailer (Publix, Kroger, Amazon, etc.) unless one of our 8 stores is in the title
   if (OTHER_STORE_TITLE_RE.test(title) && !titleStore) return -1;
@@ -143,6 +151,7 @@ export async function discoverLiveDeals(opts: DiscoverOptions = {}): Promise<{ d
     headers: { "User-Agent": "Mozilla/5.0 (compatible; StackSmart/1.0; +https://github.com/stacksmart)" },
   });
 
+  const canUseAi = useAi && !!process.env.GEMINI_API_KEY;
   const feeds = await Promise.allSettled(COUPON_FEEDS.map((u) => parser.parseURL(u)));
   let feedsOk = 0;
   const cutoff = Date.now() - maxAgeDays * 86_400_000;
@@ -162,8 +171,8 @@ export async function discoverLiveDeals(opts: DiscoverOptions = {}): Promise<{ d
 
       const title = cleanHtml(item.title ?? "");
       const rawBody = (item as { "content:encoded"?: string })["content:encoded"] || item.content || item.contentSnippet || "";
-      const body = cleanHtml(rawBody).slice(0, 8000);
-      const score = scoreCouponPost(title, body);
+      const body = cleanHtml(rawBody).slice(0, 12000);
+      const score = scoreCouponPost(title, body, { weeklyAds: canUseAi });
       if (score < 6) continue;
 
       candidates.push({ feedIndex, title, link, dateMs, body, score });
@@ -172,7 +181,6 @@ export async function discoverLiveDeals(opts: DiscoverOptions = {}): Promise<{ d
 
   const selected = selectBalancedPosts(candidates, maxPosts);
   const fresh: Deal[] = [];
-  const canUseAi = useAi && !!process.env.GEMINI_API_KEY;
 
   for (const post of selected) {
     const combined = `${post.title}\n\n${post.body}`;

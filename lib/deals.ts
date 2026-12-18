@@ -169,3 +169,12 @@ export const fillGap = (gap: number, candidates: Deal[], n = 3) =>
     .filter((d) => !isExpired(d))
     .sort((a, b) => Number(b.retail_price >= gap) - Number(a.retail_price >= gap) || a.net_cost - b.net_cost)
     .slice(0, n);
+
+/** Feed and pasted links become hrefs: allow only http(s), never javascript:, data: or relative URLs. */
+export function safeUrl(u?: string): string | undefined {
+  try {
+    return u && /^https?:$/.test(new URL(u).protocol) ? u : undefined;
+  } catch {
+    return undefined;
+  }
+}

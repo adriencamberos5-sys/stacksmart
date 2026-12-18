@@ -21,8 +21,9 @@ function limited(ip: string) {
 
 export async function POST(req: Request) {
   const body = await req.json().catch(() => null);
-  const text = typeof body?.text === "string" ? body.text.trim().slice(0, 5000) : "";
+  const text = typeof body?.text === "string" ? body.text.trim() : "";
   if (!text) return Response.json({ error: "empty" }, { status: 400 });
+  if (text.length > 5000) return Response.json({ error: "too_long" }, { status: 400 });
 
   const rules = () => Response.json({ source: "rules", draft: parseDealText(text) });
   if (!process.env.GEMINI_API_KEY) return rules();

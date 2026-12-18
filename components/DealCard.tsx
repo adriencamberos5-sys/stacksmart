@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { Check, ChevronRight, Clock, ExternalLink, Plus, Share2, Smartphone, Trash2, TriangleAlert } from "lucide-react";
-import { STORE_NAMES, isExpired, isExpiringSoon, isFreebie, money, pctSaved, type Deal, type Lang } from "@/lib/deals";
+import { STORE_NAMES, isExpired, isExpiringSoon, isFreebie, money, pctSaved, safeUrl, type Deal, type Lang } from "@/lib/deals";
 import type { Dict } from "@/lib/i18n";
 import { getRebateLink } from "@/lib/referrals";
 import { StoreMark } from "./BrandLogo";
@@ -79,6 +79,7 @@ export default function DealCard({
   const [shared, setShared] = useState(false);
   const hasSteps = deal.steps[lang].length > 0;
   const rebate = getRebateLink(deal.rewards_type, deal.steps.en);
+  const sourceUrl = safeUrl(deal.source_url);
 
   async function shareDeal() {
     const netLabel = deal.net_cost < 0 ? "+" + money(-deal.net_cost) : deal.net_cost === 0 ? t.free : money(deal.net_cost);
@@ -150,8 +151,8 @@ export default function DealCard({
             <ChevronRight size={15} className={`transition-transform duration-200 ${stepsOpen ? "rotate-90" : ""}`} aria-hidden />
             {t.steps}
           </button>
-        ) : deal.source_url ? (
-          <a href={deal.source_url} target="_blank" rel="noopener noreferrer" className="flex min-h-10 flex-1 items-center text-xs font-bold text-digital hover:underline dark:text-blue-400">
+        ) : sourceUrl ? (
+          <a href={sourceUrl} target="_blank" rel="noopener noreferrer" className="flex min-h-10 flex-1 items-center text-xs font-bold text-digital hover:underline dark:text-blue-400">
             {t.source}
           </a>
         ) : (
@@ -206,7 +207,7 @@ export default function DealCard({
                 <li key={i}>{s}</li>
               ))}
             </ol>
-            {(deal.source_url || rebate) && (
+            {(sourceUrl || rebate) && (
               <div className="mt-2.5 flex flex-wrap items-center gap-3">
                 {rebate && (
                   <a
@@ -219,9 +220,9 @@ export default function DealCard({
                     <ExternalLink size={11} aria-hidden />
                   </a>
                 )}
-                {deal.source_url && (
+                {sourceUrl && (
                   <a
-                    href={deal.source_url}
+                    href={sourceUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-xs font-semibold text-digital hover:underline dark:text-blue-400"

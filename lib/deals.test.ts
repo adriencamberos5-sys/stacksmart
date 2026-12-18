@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { tripTotals, isExpired, isExpiringSoon, tripDeals, earnedRewards, savingsSummary, fillGap, type Deal, type WalletCoupon } from "./deals.ts";
+import { tripTotals, safeUrl, isExpired, isExpiringSoon, tripDeals, earnedRewards, savingsSummary, fillGap, type Deal, type WalletCoupon } from "./deals.ts";
 import { parseDealText, draftToDeal, cleanHtml, parseExpiryDate, titleDeal } from "./parse.ts";
 import { scoreCouponPost, cleanPostTitle, selectBalancedPosts, isQualityParsedDeal } from "./rss.ts";
 import { getRebateLink } from "./referrals.ts";
@@ -193,4 +193,19 @@ test("reads final and shelf price from deal-blog titles", () => {
   assert.deepEqual(titleDeal("Score Head & Shoulders Haircare for $2.49", "Head & Shoulders 12.5 oz, $8.99"), { final: 2.49, retail: 8.99 });
   assert.equal(titleDeal("$5 off $30 Target Home Deals"), null); // a store coupon, not a price
   assert.deepEqual(titleDeal("$1.49 Neutrogena Wipes at CVS"), { final: 1.49, retail: 0 }); // no shelf price: caller decides
+});
+
+test("weekly ad posts are skipped by the pattern reader but read first by the AI", () => {
+  const title = "12/20 - 12/26 Walgreens flyer";
+  const body = "Tide $2 off digital coupon, Dove $7 Register Rewards, reg $8.99";
+  assert.equal(scoreCouponPost(title, body), -1);
+  assert.equal(scoreCouponPost(title, body, { weeklyAds: true }), 50);
+});
+
+test("only http(s) links become hrefs", () => {
+  assert.equal(safeUrl("https://www.southernsavers.com/cvs/x"), "https://www.southernsavers.com/cvs/x");
+  assert.equal(safeUrl("javascript:alert(1)"), undefined);
+  assert.equal(safeUrl("data:text/html,hi"), undefined);
+  assert.equal(safeUrl("/relative"), undefined);
+  assert.equal(safeUrl(undefined), undefined);
 });

@@ -339,6 +339,7 @@ export default function App() {
               </>
             )}
           </div>
+          <footer className="px-6 pb-4 pt-2 text-center text-[11px] leading-relaxed text-ink/60 dark:text-neutral-400">{t.disclaimer}</footer>
         </main>
       ) : view === "wallet" ? (
         <main key="wallet" className="animate-view-in">
