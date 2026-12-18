@@ -44,7 +44,7 @@ export default function FinishTrip({ open, onClose, onSave, store, items, applie
     setRows(expectedRewards.map((r) => ({ label: r.label, amount: r.amount, expires_at: addDays(r.days), save: true })));
     setNote("");
     ref.current?.showModal();
-    // only reset when the sheet opens, not while she edits
+    // only reset when the sheet opens, not while the user edits
   }, [open]);
 
   async function readReceipt(file: File) {

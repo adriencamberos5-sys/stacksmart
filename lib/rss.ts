@@ -20,8 +20,7 @@ export const COUPON_FEEDS = [
   "https://www.southernsavers.com/walmart/feed/",
   // weekly Walgreens flyer posts: dozens of deals each, read only when the AI is on
   "https://www.iheartwags.com/feeds/posts/default?alt=rss",
-  // More active coupon & grocery blogs
-  "https://moneysavingmom.com/feed/",
+  // Additional coupon & retail deal feeds
   "https://passionforsavings.com/feed/",
   // Slickdeals community finds (store-targeted + frontpage & popular)
   "https://slickdeals.net/newsearch.php?searchin=first&rss=1&q=cvs",
