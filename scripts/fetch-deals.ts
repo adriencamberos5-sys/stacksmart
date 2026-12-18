@@ -38,9 +38,13 @@ async function main() {
   const out = [...byKey.values()];
 
   const json = JSON.stringify(out, null, 2) + "\n";
-  if (json === JSON.stringify(existing, null, 2) + "\n") return console.log("No changes.");
+  if (json === JSON.stringify(existing, null, 2) + "\n") {
+    console.log("No changes.");
+    process.exit(0);
+  }
   writeFileSync(FILE, json);
   console.log(`Wrote ${out.length} deals (${fresh.length} new, ${existing.length - kept.length} expired removed).`);
+  process.exit(0);
 }
 
 main().catch((e) => {
