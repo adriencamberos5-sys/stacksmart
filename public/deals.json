@@ -1062,10 +1062,10 @@
   {
     "id": "walgreens-5-free-4x6-photo-prints",
     "store": "walgreens",
-    "category": "personal",
+    "category": "household",
     "title": {
       "en": "5 Free 4x6 Photo Prints",
-      "es": "5 impresiones de fotos 4x6 gratis"
+      "es": "5 impresiones de fotos de 4x6 gratis"
     },
     "size": {
       "en": "4x6",
@@ -1073,16 +1073,16 @@
     },
     "steps": {
       "en": [
-        "Upload 5 photos to the Walgreens photo website",
-        "Select 4x6 size for your prints",
+        "Go to Walgreens.com",
+        "Add 5 4x6 photo prints to your cart",
         "Use promo code GET5 at checkout",
-        "Select free store pickup to avoid shipping costs"
+        "Select free same-day store pickup"
       ],
       "es": [
-        "Sube 5 fotos al sitio web de fotos de Walgreens",
-        "Selecciona el tamaño 4x6 para tus impresiones",
+        "Ve a Walgreens.com",
+        "Agrega 5 impresiones de fotos de 4x6 a tu carrito",
         "Usa el código promocional GET5 al pagar",
-        "Selecciona recoger en tienda gratis para evitar costos de envío"
+        "Selecciona la opción de recoger en tienda el mismo día gratis"
       ]
     },
     "retail_price": 1.95,
@@ -1093,10 +1093,10 @@
     "net_cost": 0,
     "is_digital_only": true,
     "requires_app": false,
-    "expires_at": "2026-12-25",
+    "expires_at": "2026-12-18",
     "added_at": "2026-12-18",
     "needs_review": true,
-    "source_url": "https://www.livingrichwithcoupons.com/2026/12/5-free-4x6-photo-prints-at-walgreens-15.html"
+    "source_url": "https://hip2save.com/deals/walgreens-photo-prints/"
   },
   {
     "id": "cvs-secret-deodorant",
@@ -1337,35 +1337,35 @@
       "es": "Detergente líquido para ropa Tide"
     },
     "size": {
-      "en": "29 oz",
-      "es": "29 oz"
+      "en": "92 to 100 fl oz",
+      "es": "92 a 100 onzas líquidas"
     },
     "steps": {
       "en": [
-        "Clip the $1.00 digital coupon on the product page",
-        "Add the 29 oz Tide to your cart",
+        "Clip the $3 off digital coupon in the app",
+        "Add Tide liquid detergent priced at $15.99 to cart",
         "Apply promo code MERRY20 at checkout",
-        "Select store pickup for orders over $10"
+        "Pay $10.39"
       ],
       "es": [
-        "Aplica el cupón digital de $1.00 en la página del producto",
-        "Agrega el Tide de 29 oz a tu carrito",
-        "Usa el código promocional MERRY20 al pagar",
-        "Selecciona retiro en tienda para pedidos mayores a $10"
+        "Recorta el cupón digital de $3 en la aplicación",
+        "Agrega el detergente líquido Tide con precio de $15.99 al carrito",
+        "Aplica el código promocional MERRY20 al pagar",
+        "Paga $10.39"
       ]
     },
-    "retail_price": 4.19,
-    "coupons_total": 1,
-    "oop_cost": 3.19,
+    "retail_price": 15.99,
+    "coupons_total": 5.6,
+    "oop_cost": 10.39,
     "rewards_back": 0,
     "rewards_type": "",
-    "net_cost": 3.19,
+    "net_cost": 10.39,
     "is_digital_only": true,
     "requires_app": true,
     "expires_at": "2026-12-25",
     "added_at": "2026-12-18",
     "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20544894-29-oz-tide-liquid-laundry-detergent-3-19-walgreens-w-store-pickup-on-10?utm_source=rss&utm_content=def&utm_medium=RSS2"
+    "source_url": "https://slickdeals.net/f/20541855-10-39-acs-walgreens-pick-up-tide-laundry-detergent-liquid-92-to-100-0-fl-oz-and-tide-pods-43-57ct?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
     "id": "cvs-palmolive-dish-soap",
@@ -1670,5 +1670,418 @@
     "added_at": "2026-12-18",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20528607-cvs-in-store-bona-premium-microfiber-wet-dry-floor-mop-10-ecb-20-79-or-less-ymmv?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-palmolive-dishwashing-liquid",
+    "store": "cvs",
+    "category": "household",
+    "title": {
+      "en": "Palmolive Dishwashing Liquid",
+      "es": "Lavaplatos líquido Palmolive"
+    },
+    "size": {
+      "en": "20oz",
+      "es": "20oz"
+    },
+    "steps": {
+      "en": [
+        "Add two 20oz Palmolive bottles to your cart on the CVS website or app.",
+        "Clip the $1 off digital coupon.",
+        "Complete your purchase for pickup.",
+        "Receive $2 ExtraBucks after pickup."
+      ],
+      "es": [
+        "Agrega dos botellas de Palmolive de 20oz a tu carrito en el sitio web o la aplicación de CVS.",
+        "Aplica el cupón digital de $1 de descuento.",
+        "Completa tu compra para recoger en tienda.",
+        "Recibe $2 en ExtraBucks después de recoger tu pedido."
+      ]
+    },
+    "retail_price": 5.68,
+    "coupons_total": 1,
+    "oop_cost": 4.68,
+    "rewards_back": 2,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 2.68,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20526351-cvs-pick-up-2-4-68-ac-get-2-ecb-s-palmolive-20oz-dishwashing-liquids-1-34-ea-after-extra-bux?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-old-spice-gift-sets",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Old Spice Gift Sets",
+      "es": "Sets de regalo Old Spice"
+    },
+    "size": {
+      "en": "4 items per set",
+      "es": "4 artículos por set"
+    },
+    "steps": {
+      "en": [
+        "Download and install the Ibotta app.",
+        "Select Walgreens as your store in Ibotta and clip the $10 back offer for 2 Old Spice Gift Sets.",
+        "Go to the Walgreens website or app and clip two $2/1 digital coupons for Old Spice Gift Sets.",
+        "Add 2 Old Spice Gift Sets to your cart.",
+        "Complete your purchase and submit your receipt to Ibotta."
+      ],
+      "es": [
+        "Descarga e instala la aplicación Ibotta.",
+        "Selecciona Walgreens como tu tienda en Ibotta y activa la oferta de $10 de reembolso por 2 sets de regalo Old Spice.",
+        "Ve al sitio web o aplicación de Walgreens y activa dos cupones digitales de $2/1 para sets de regalo Old Spice.",
+        "Agrega 2 sets de regalo Old Spice a tu carrito.",
+        "Completa tu compra y sube tu recibo a Ibotta."
+      ]
+    },
+    "retail_price": 27.39,
+    "coupons_total": 4,
+    "oop_cost": 23.39,
+    "rewards_back": 10,
+    "rewards_type": "Ibotta",
+    "net_cost": 13.39,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20511468-walgreens-pick-up-two-old-spice-gift-sets-with-4-items-in-each-inc-23-39-ac-s-get-10-back-on-ibotta-app-6-70-per-set-net?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-gold-bond-hydrating-gel-cream-or-tube",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Gold Bond Hydrating Gel Cream or Tube",
+      "es": "Crema hidratante en gel o tubo Gold Bond"
+    },
+    "size": {
+      "en": "14 oz or tube",
+      "es": "14 oz o tubo"
+    },
+    "steps": {
+      "en": [
+        "Clip the $7 off digital coupon in the CVS app.",
+        "Purchase the Gold Bond product.",
+        "Receive $5 ExtraBucks at checkout or pickup."
+      ],
+      "es": [
+        "Recorta el cupón digital de $7 en la aplicación de CVS.",
+        "Compra el producto Gold Bond.",
+        "Recibe $5 en ExtraBucks al pagar o recoger."
+      ]
+    },
+    "retail_price": 15,
+    "coupons_total": 7,
+    "oop_cost": 8,
+    "rewards_back": 5,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 3,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20504829-gold-bond-hydrating-gel-cream-cherry-crush-14-oz-or-tube-8ac-get-5-extra-bucks-cvs-pick-up?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-burt-s-bees-holiday-minis-lip-balm-duo",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Burt's Bees Holiday Minis Lip Balm Duo",
+      "es": "Dúo de bálsamos labiales Burt's Bees Holiday Minis"
+    },
+    "size": {
+      "en": "1 pack",
+      "es": "1 paquete"
+    },
+    "steps": {
+      "en": [
+        "Find the Burt's Bees Holiday Minis Lip Balm Duo in the holiday section",
+        "Pay $4.99 at the register"
+      ],
+      "es": [
+        "Busca el dúo de bálsamos labiales Burt's Bees Holiday Minis en la sección de artículos navideños",
+        "Paga $4.99 en la caja"
+      ]
+    },
+    "retail_price": 4.99,
+    "coupons_total": 0,
+    "oop_cost": 4.99,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 4.99,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20485749-cvs-stocking-stuffers-under-5-burt-s-bees-lip-balm-pez-dispensers-grinch-kisses-more-free-store-pickup?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-pez-christmas-dispenser-with-candy",
+    "store": "cvs",
+    "category": "food",
+    "title": {
+      "en": "PEZ Christmas Dispenser with Candy",
+      "es": "Dispensador PEZ navideño con dulces"
+    },
+    "size": {
+      "en": "1 count",
+      "es": "1 unidad"
+    },
+    "steps": {
+      "en": [
+        "Find the PEZ Christmas Dispenser with Candy in the holiday section",
+        "Pay $2.79 at the register"
+      ],
+      "es": [
+        "Busca el dispensador PEZ navideño con dulces en la sección de artículos navideños",
+        "Paga $2.79 en la caja"
+      ]
+    },
+    "retail_price": 2.79,
+    "coupons_total": 0,
+    "oop_cost": 2.79,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 2.79,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20485749-cvs-stocking-stuffers-under-5-burt-s-bees-lip-balm-pez-dispensers-grinch-kisses-more-free-store-pickup?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-gillette-foamy-sensitive-shave-foam",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Gillette Foamy Sensitive Shave Foam",
+      "es": "Espuma de afeitar Gillette Foamy Sensitive"
+    },
+    "size": {
+      "en": "11 OZ",
+      "es": "11 oz"
+    },
+    "steps": {
+      "en": [
+        "Buy 2 Gillette Foamy Sensitive Shave Foam 11 oz at $3.69 each",
+        "Pay $5.54 at the register after BOGO 50% off discount",
+        "Receive $3 ExtraBucks"
+      ],
+      "es": [
+        "Compra 2 espumas de afeitar Gillette Foamy Sensitive de 11 oz a $3.69 cada una",
+        "Paga $5.54 en la caja tras el descuento de BOGO 50% off",
+        "Recibe $3 en ExtraBucks"
+      ]
+    },
+    "retail_price": 5.54,
+    "coupons_total": 0,
+    "oop_cost": 5.54,
+    "rewards_back": 3,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 2.54,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20528772-cvs-2x-gillette-foamy-sensitive-shave-foam-11-oz-3-ecb-5-54-or-less?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-hershey-s-family-king-size-candy-bars",
+    "store": "walgreens",
+    "category": "food",
+    "title": {
+      "en": "Hershey's Family King Size Candy Bars",
+      "es": "Barras de chocolate Hershey's tamaño familiar King Size"
+    },
+    "size": {
+      "en": "King Size",
+      "es": "Tamaño King Size"
+    },
+    "steps": {
+      "en": [
+        "Add 2 Hershey's King Size candy bars to your cart",
+        "Clip the $1/1 digital coupon",
+        "Apply promo code MERRY20 at checkout"
+      ],
+      "es": [
+        "Agrega 2 barras de chocolate Hershey's tamaño King Size a tu carrito",
+        "Aplica el cupón digital de $1/1",
+        "Usa el código promocional MERRY20 al pagar"
+      ]
+    },
+    "retail_price": 1.6,
+    "coupons_total": 1.2,
+    "oop_cost": 0.4,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 0.4,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20543721-2-1-60-ac-walgreens-pick-up-10-all-hershey-family-king-size-candy-bars-at-link-no-limit?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-buy-50-in-select-merchant-gift-cards-get-10-extrabucks",
+    "store": "cvs",
+    "category": "household",
+    "title": {
+      "en": "Buy $50 in select merchant gift cards, get $10 ExtraBucks",
+      "es": "Compra $50 en tarjetas de regalo seleccionadas y recibe $10 en ExtraBucks"
+    },
+    "size": {
+      "en": "$50 worth of gift cards",
+      "es": "$50 en tarjetas de regalo"
+    },
+    "steps": {
+      "en": [
+        "Visit CVS in-store between 12/13 and 12/19",
+        "Purchase $50 worth of participating gift cards",
+        "Scan your ExtraCare card at checkout",
+        "Receive $10 ExtraBucks"
+      ],
+      "es": [
+        "Visita CVS en la tienda entre el 13 y el 19 de diciembre",
+        "Compra $50 en tarjetas de regalo participantes",
+        "Escanea tu tarjeta ExtraCare al pagar",
+        "Recibe $10 en ExtraBucks"
+      ]
+    },
+    "retail_price": 50,
+    "coupons_total": 0,
+    "oop_cost": 50,
+    "rewards_back": 10,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 40,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-19",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20519691-cvs-b-m-12-13-19-buy-50-of-select-merchant-gift-cards-get-10-extra-bucks-plus-possible-10-50-back-on-capital-one-credit-card?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-tide-laundry-detergent",
+    "store": "walgreens",
+    "category": "laundry",
+    "title": {
+      "en": "Tide Laundry Detergent",
+      "es": "Detergente para ropa Tide"
+    },
+    "size": {
+      "en": "73-84 oz",
+      "es": "73-84 oz"
+    },
+    "steps": {
+      "en": [
+        "Add Tide detergent 73-84 oz to cart",
+        "Clip the $3/1 digital coupon",
+        "Apply promo code MERRY20 at checkout"
+      ],
+      "es": [
+        "Agrega detergente Tide de 73-84 oz al carrito",
+        "Aplica el cupón digital de $3/1",
+        "Usa el código promocional MERRY20 al pagar"
+      ]
+    },
+    "retail_price": 10,
+    "coupons_total": 2.01,
+    "oop_cost": 7.99,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 7.99,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20541867-7-99-acs-walgreens-pick-up-at-10-tide-laundry-detergent-73-84-oz?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walmart-barbie-world-garden-playset",
+    "store": "walmart",
+    "category": "household",
+    "title": {
+      "en": "Barbie World Garden Playset",
+      "es": "Set de juego Barbie World Garden"
+    },
+    "size": {
+      "en": "1 ct",
+      "es": "1 unidad"
+    },
+    "steps": {
+      "en": [
+        "Clip the $1 Walmart Cash offer in the Walmart app",
+        "Purchase 1 Barbie World Garden Playset for $4.97",
+        "Scan your Walmart app at checkout to receive $1 Walmart Cash"
+      ],
+      "es": [
+        "Activa la oferta de $1 de Walmart Cash en la aplicación de Walmart",
+        "Compra 1 set de juego Barbie World Garden por $4.97",
+        "Escanea tu aplicación de Walmart al pagar para recibir $1 de Walmart Cash"
+      ]
+    },
+    "retail_price": 4.97,
+    "coupons_total": 0,
+    "oop_cost": 4.97,
+    "rewards_back": 1,
+    "rewards_type": "Walmart Cash",
+    "net_cost": 3.97,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-19",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20552109-1-wm-cash-barbie-world-garden-playset-with-12-pieces-including-planter-more-walmart-exclusive-4-97?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-tide-pods",
+    "store": "walgreens",
+    "category": "laundry",
+    "title": {
+      "en": "Tide Pods",
+      "es": "Tide Pods"
+    },
+    "size": {
+      "en": "43-57ct",
+      "es": "43-57 unidades"
+    },
+    "steps": {
+      "en": [
+        "Clip the $3 off digital coupon in the app",
+        "Add Tide Pods priced at $15.99 to cart",
+        "Apply promo code MERRY20 at checkout",
+        "Pay $10.39"
+      ],
+      "es": [
+        "Recorta el cupón digital de $3 en la aplicación",
+        "Agrega Tide Pods con precio de $15.99 al carrito",
+        "Aplica el código promocional MERRY20 al pagar",
+        "Paga $10.39"
+      ]
+    },
+    "retail_price": 15.99,
+    "coupons_total": 5.6,
+    "oop_cost": 10.39,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 10.39,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20541855-10-39-acs-walgreens-pick-up-tide-laundry-detergent-liquid-92-to-100-0-fl-oz-and-tide-pods-43-57ct?utm_source=rss&utm_content=def&utm_medium=RSS2"
   }
 ]
