@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Store-aisle palette: shelf grey-green page, shelf-tag yellow for prices, receipt-ink text. */
+@theme {
+  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  --color-shelf: #e9ede6;
+  --color-ink: #14201a;
+  --color-tag: #ffd43b;
+  --color-price: #0a7d4f;
+  --color-digital: #1d4ed8;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  font-variant-numeric: tabular-nums;
+}
+body {
+  overscroll-behavior-y: none;
+}
+button, a, label, summary {
+  touch-action: manipulation;
+}
+:focus-visible {
+  outline: 3px solid var(--color-digital);
+  outline-offset: 2px;
+}
+/* 16px+ inputs stop iOS from zooming the page on focus */
+input, select, textarea {
+  font-size: max(16px, 1em);
+}
+dialog::backdrop {
+  background: rgb(0 0 0 / 0.5);
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

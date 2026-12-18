@@ -1,0 +1,843 @@
+[
+  {
+    "id": "cvs-tide-pods",
+    "store": "cvs",
+    "category": "laundry",
+    "title": {
+      "en": "Tide PODS 2-pack ExtraBucks stack",
+      "es": "Combo de 2 Tide PODS con ExtraBucks"
+    },
+    "size": {
+      "en": "16–20 ct bags only. Not the 42 ct tub.",
+      "es": "Solo bolsas de 16–20 unidades. No el bote de 42."
+    },
+    "steps": {
+      "en": [
+        "Clip the $2 off Tide PODS CVS digital coupon (use it twice).",
+        "Buy 2 bags of Tide PODS 16–20 ct.",
+        "Get $5 ExtraBucks printed on your receipt."
+      ],
+      "es": [
+        "Recorta el cupón digital de CVS de $2 en Tide PODS (úsalo dos veces).",
+        "Compra 2 bolsas de Tide PODS de 16–20 unidades.",
+        "Recibe $5 en ExtraBucks en tu recibo."
+      ]
+    },
+    "retail_price": 13.98,
+    "coupons_total": 4,
+    "oop_cost": 9.98,
+    "rewards_back": 5,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 4.98,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-19",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "cvs-colgate",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Colgate Optic White toothpaste FREE",
+      "es": "Pasta dental Colgate Optic White GRATIS"
+    },
+    "size": {
+      "en": "3.0–4.2 oz. Excludes travel size.",
+      "es": "3.0–4.2 oz. Excluye tamaño de viaje."
+    },
+    "steps": {
+      "en": [
+        "Clip $1.50 Colgate digital coupon in the CVS app.",
+        "Buy 1 Colgate Optic White 3–4.2 oz.",
+        "Get $4 ExtraBucks back."
+      ],
+      "es": [
+        "Recorta el cupón digital de Colgate de $1.50 en la app de CVS.",
+        "Compra 1 Colgate Optic White de 3–4.2 oz.",
+        "Recibe $4 en ExtraBucks."
+      ]
+    },
+    "retail_price": 5.49,
+    "coupons_total": 1.5,
+    "oop_cost": 3.99,
+    "rewards_back": 4,
+    "rewards_type": "ExtraBucks",
+    "net_cost": -0.01,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-20",
+    "added_at": "2026-12-16"
+  },
+  {
+    "id": "cvs-bounty",
+    "store": "cvs",
+    "category": "household",
+    "title": {
+      "en": "Bounty paper towels 6 double rolls",
+      "es": "Toallas de papel Bounty 6 rollos dobles"
+    },
+    "size": {
+      "en": "6 Double Rolls = 12 Regular. Select-A-Size only.",
+      "es": "6 rollos dobles = 12 regulares. Solo Select-A-Size."
+    },
+    "steps": {
+      "en": [
+        "Clip the $3 Bounty CVS digital coupon.",
+        "Buy 1 Bounty 6 double rolls.",
+        "Get $2 ExtraBucks."
+      ],
+      "es": [
+        "Recorta el cupón digital de CVS de $3 en Bounty.",
+        "Compra 1 paquete Bounty de 6 rollos dobles.",
+        "Recibe $2 en ExtraBucks."
+      ]
+    },
+    "retail_price": 12.99,
+    "coupons_total": 3,
+    "oop_cost": 9.99,
+    "rewards_back": 2,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 7.99,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-15"
+  },
+  {
+    "id": "dg-gain",
+    "store": "dollar-general",
+    "category": "laundry",
+    "title": {
+      "en": "Gain liquid detergent digital deal",
+      "es": "Detergente líquido Gain oferta digital"
+    },
+    "size": {
+      "en": "65 oz (48 loads). Original or Moonlight Breeze.",
+      "es": "65 oz (48 cargas). Original o Moonlight Breeze."
+    },
+    "steps": {
+      "en": [
+        "Clip $2 off Gain digital coupon in the DG app.",
+        "Buy 1 Gain 65 oz.",
+        "Counts toward the Saturday $5 off $25."
+      ],
+      "es": [
+        "Recorta el cupón digital de $2 en Gain en la app de DG.",
+        "Compra 1 Gain de 65 oz.",
+        "Cuenta para el $5 de descuento en $25 del sábado."
+      ]
+    },
+    "retail_price": 7.95,
+    "coupons_total": 2,
+    "oop_cost": 5.95,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 5.95,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-20",
+    "added_at": "2026-12-17"
+  },
+  {
+    "id": "dg-charmin",
+    "store": "dollar-general",
+    "category": "household",
+    "title": {
+      "en": "Charmin Ultra Soft Mega rolls",
+      "es": "Charmin Ultra Soft rollos Mega"
+    },
+    "size": {
+      "en": "6 Mega Rolls only. Not the 4-pack.",
+      "es": "Solo 6 rollos Mega. No el paquete de 4."
+    },
+    "steps": {
+      "en": [
+        "Clip $1.50 Charmin DG digital coupon.",
+        "Buy 1 Charmin Ultra Soft 6 Mega Rolls."
+      ],
+      "es": [
+        "Recorta el cupón digital de DG de $1.50 en Charmin.",
+        "Compra 1 Charmin Ultra Soft de 6 rollos Mega."
+      ]
+    },
+    "retail_price": 8.5,
+    "coupons_total": 1.5,
+    "oop_cost": 7,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 7,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-20",
+    "added_at": "2026-12-17"
+  },
+  {
+    "id": "dg-dawn",
+    "store": "dollar-general",
+    "category": "household",
+    "title": {
+      "en": "Dawn Ultra dish soap",
+      "es": "Jabón para platos Dawn Ultra"
+    },
+    "size": {
+      "en": "18–19.4 oz bottle.",
+      "es": "Botella de 18–19.4 oz."
+    },
+    "steps": {
+      "en": [
+        "Clip $1 off Dawn DG digital coupon.",
+        "Buy 1 Dawn Ultra 18–19.4 oz."
+      ],
+      "es": [
+        "Recorta el cupón digital de DG de $1 en Dawn.",
+        "Compra 1 Dawn Ultra de 18–19.4 oz."
+      ]
+    },
+    "retail_price": 3.5,
+    "coupons_total": 1,
+    "oop_cost": 2.5,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 2.5,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-20",
+    "added_at": "2026-12-16"
+  },
+  {
+    "id": "dg-pampers",
+    "store": "dollar-general",
+    "category": "baby",
+    "title": {
+      "en": "Pampers Cruisers jumbo pack",
+      "es": "Pampers Cruisers paquete jumbo"
+    },
+    "size": {
+      "en": "Jumbo pack, sizes 3–6. Not Swaddlers.",
+      "es": "Paquete jumbo, tallas 3–6. No Swaddlers."
+    },
+    "steps": {
+      "en": [
+        "Clip $3 off Pampers DG digital coupon.",
+        "Buy 1 Pampers Cruisers jumbo pack."
+      ],
+      "es": [
+        "Recorta el cupón digital de DG de $3 en Pampers.",
+        "Compra 1 paquete jumbo de Pampers Cruisers."
+      ]
+    },
+    "retail_price": 10.5,
+    "coupons_total": 3,
+    "oop_cost": 7.5,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 7.5,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-27",
+    "added_at": "2026-12-17"
+  },
+  {
+    "id": "fd-crest",
+    "store": "family-dollar",
+    "category": "personal",
+    "title": {
+      "en": "Crest Cavity Protection 2 for $2",
+      "es": "Crest Cavity Protection 2 por $2"
+    },
+    "size": {
+      "en": "5.7 oz Regular paste only.",
+      "es": "Solo pasta Regular de 5.7 oz."
+    },
+    "steps": {
+      "en": [
+        "Buy 2 Crest Cavity Protection 5.7 oz (2 for $2 sale).",
+        "Clip $1 off 2 Family Dollar Smart Coupon."
+      ],
+      "es": [
+        "Compra 2 Crest Cavity Protection de 5.7 oz (oferta 2 por $2).",
+        "Recorta el Smart Coupon de Family Dollar de $1 en 2."
+      ]
+    },
+    "retail_price": 2,
+    "coupons_total": 1,
+    "oop_cost": 1,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 1,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-24",
+    "added_at": "2026-12-15"
+  },
+  {
+    "id": "fd-mac",
+    "store": "family-dollar",
+    "category": "food",
+    "title": {
+      "en": "Kraft Mac & Cheese 4 for $4 + coupon",
+      "es": "Kraft Mac & Cheese 4 por $4 + cupón"
+    },
+    "size": {
+      "en": "7.25 oz blue box only.",
+      "es": "Solo la caja azul de 7.25 oz."
+    },
+    "steps": {
+      "en": [
+        "Buy 4 Kraft Mac & Cheese 7.25 oz.",
+        "Clip $1 off 4 Family Dollar Smart Coupon."
+      ],
+      "es": [
+        "Compra 4 Kraft Mac & Cheese de 7.25 oz.",
+        "Recorta el Smart Coupon de Family Dollar de $1 en 4."
+      ]
+    },
+    "retail_price": 4,
+    "coupons_total": 1,
+    "oop_cost": 3,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 3,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2027-01-02",
+    "added_at": "2026-12-18"
+  },
+  {
+    "id": "dt-colgate-brush",
+    "store": "dollar-tree",
+    "category": "personal",
+    "title": {
+      "en": "Colgate toothbrush FREE with paper coupon",
+      "es": "Cepillo Colgate GRATIS con cupón de papel"
+    },
+    "size": {
+      "en": "Single Colgate Extra Clean brush.",
+      "es": "Un cepillo Colgate Extra Clean."
+    },
+    "steps": {
+      "en": [
+        "Use a $1.50 Colgate manufacturer coupon from the Sunday insert (Dollar Tree adjusts to $1.25).",
+        "Buy 1 Colgate toothbrush."
+      ],
+      "es": [
+        "Usa un cupón de fabricante Colgate de $1.50 del periódico del domingo (Dollar Tree lo ajusta a $1.25).",
+        "Compra 1 cepillo Colgate."
+      ]
+    },
+    "retail_price": 1.25,
+    "coupons_total": 1.25,
+    "oop_cost": 0,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 0,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-31",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "dt-ibotta-bread",
+    "store": "dollar-tree",
+    "category": "food",
+    "title": {
+      "en": "Bread + Ibotta rebate",
+      "es": "Pan + reembolso de Ibotta"
+    },
+    "size": {
+      "en": "20 oz loaf, any brand.",
+      "es": "Pan de 20 oz, cualquier marca."
+    },
+    "steps": {
+      "en": [
+        "Unlock the $0.50 any-brand bread offer in Ibotta.",
+        "Buy 1 loaf, then scan your receipt."
+      ],
+      "es": [
+        "Desbloquea la oferta de $0.50 en pan de cualquier marca en Ibotta.",
+        "Compra 1 pan y escanea tu recibo."
+      ]
+    },
+    "retail_price": 1.25,
+    "coupons_total": 0,
+    "oop_cost": 1.25,
+    "rewards_back": 0.5,
+    "rewards_type": "Ibotta",
+    "net_cost": 0.75,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-29",
+    "added_at": "2026-12-16"
+  },
+  {
+    "id": "wag-dove",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Dove body wash Register Rewards moneymaker",
+      "es": "Gel de baño Dove, ganancia con Register Rewards"
+    },
+    "size": {
+      "en": "20–22 oz. Excludes Men+Care.",
+      "es": "20–22 oz. Excluye Men+Care."
+    },
+    "steps": {
+      "en": [
+        "Clip the $2 off Dove digital coupon in the Walgreens app.",
+        "Buy 1 Dove body wash 20–22 oz.",
+        "Get $7 Register Rewards at checkout."
+      ],
+      "es": [
+        "Recorta el cupón digital de $2 en Dove en la app de Walgreens.",
+        "Compra 1 gel de baño Dove de 20–22 oz.",
+        "Recibe $7 en Register Rewards al pagar."
+      ]
+    },
+    "retail_price": 8.99,
+    "coupons_total": 2,
+    "oop_cost": 6.99,
+    "rewards_back": 7,
+    "rewards_type": "Register Rewards",
+    "net_cost": -0.01,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-20",
+    "added_at": "2026-12-15"
+  },
+  {
+    "id": "wag-advil",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Advil tablets with Walgreens Cash",
+      "es": "Advil tabletas con Walgreens Cash"
+    },
+    "size": {
+      "en": "50 ct only. Not Liqui-Gels.",
+      "es": "Solo 50 unidades. No Liqui-Gels."
+    },
+    "steps": {
+      "en": [
+        "Clip $2 off Advil Walgreens digital coupon.",
+        "Buy 1 Advil 50 ct.",
+        "Earn $3 Walgreens Cash rewards."
+      ],
+      "es": [
+        "Recorta el cupón digital de Walgreens de $2 en Advil.",
+        "Compra 1 Advil de 50 unidades.",
+        "Gana $3 en Walgreens Cash."
+      ]
+    },
+    "retail_price": 9.49,
+    "coupons_total": 2,
+    "oop_cost": 7.49,
+    "rewards_back": 3,
+    "rewards_type": "Walgreens Cash",
+    "net_cost": 4.49,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-17"
+  },
+  {
+    "id": "heb-coffee",
+    "store": "heb",
+    "category": "food",
+    "title": {
+      "en": "H-E-B Café Olé coffee digital coupon",
+      "es": "Café Olé de H-E-B con cupón digital"
+    },
+    "size": {
+      "en": "12 oz bag, any flavor.",
+      "es": "Bolsa de 12 oz, cualquier sabor."
+    },
+    "steps": {
+      "en": [
+        "Clip the $2 Café Olé digital coupon in the H-E-B app.",
+        "Buy 1 Café Olé 12 oz bag."
+      ],
+      "es": [
+        "Recorta el cupón digital de $2 de Café Olé en la app de H-E-B.",
+        "Compra 1 bolsa de Café Olé de 12 oz."
+      ]
+    },
+    "retail_price": 7.48,
+    "coupons_total": 2,
+    "oop_cost": 5.48,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 5.48,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2027-01-03",
+    "added_at": "2026-12-16"
+  },
+  {
+    "id": "heb-huggies",
+    "store": "heb",
+    "category": "baby",
+    "title": {
+      "en": "Huggies wipes combo coupon",
+      "es": "Toallitas Huggies con cupón combo"
+    },
+    "size": {
+      "en": "3-pack (168 ct) Natural Care.",
+      "es": "Paquete de 3 (168 unidades) Natural Care."
+    },
+    "steps": {
+      "en": [
+        "Clip $1.50 Huggies wipes H-E-B digital coupon.",
+        "Buy 1 Huggies Natural Care 3-pack."
+      ],
+      "es": [
+        "Recorta el cupón digital de H-E-B de $1.50 en toallitas Huggies.",
+        "Compra 1 paquete de 3 Huggies Natural Care."
+      ]
+    },
+    "retail_price": 6.97,
+    "coupons_total": 1.5,
+    "oop_cost": 5.47,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 5.47,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-30",
+    "added_at": "2026-12-18"
+  },
+  {
+    "id": "tgt-cheerios",
+    "store": "target",
+    "category": "food",
+    "title": {
+      "en": "Cheerios Circle + Ibotta stack",
+      "es": "Cheerios con Circle + Ibotta"
+    },
+    "size": {
+      "en": "Giant size 18 oz only.",
+      "es": "Solo tamaño gigante de 18 oz."
+    },
+    "steps": {
+      "en": [
+        "Clip the $1 Target Circle offer in the Target app.",
+        "Unlock the $1 Ibotta offer.",
+        "Buy 1 Cheerios 18 oz and redeem in Ibotta."
+      ],
+      "es": [
+        "Recorta la oferta de $1 de Target Circle en la app de Target.",
+        "Desbloquea la oferta de $1 en Ibotta.",
+        "Compra 1 Cheerios de 18 oz y canjea en Ibotta."
+      ]
+    },
+    "retail_price": 5.19,
+    "coupons_total": 1,
+    "oop_cost": 4.19,
+    "rewards_back": 1,
+    "rewards_type": "Ibotta",
+    "net_cost": 3.19,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-27",
+    "added_at": "2026-12-17"
+  },
+  {
+    "id": "tgt-up-up",
+    "store": "target",
+    "category": "household",
+    "title": {
+      "en": "up&up trash bags gift card deal",
+      "es": "Bolsas de basura up&up con tarjeta de regalo"
+    },
+    "size": {
+      "en": "13 gal, 90 ct Flex.",
+      "es": "13 gal, 90 unidades Flex."
+    },
+    "steps": {
+      "en": [
+        "Buy 1 up&up 13 gal 90 ct box as part of the 'spend $25 get $5' household event (split shown per item).",
+        "Gift card prints after checkout."
+      ],
+      "es": [
+        "Compra 1 caja up&up de 13 gal y 90 unidades dentro del evento de hogar 'gasta $25 y recibe $5' (dividido por artículo).",
+        "La tarjeta de regalo se imprime al pagar."
+      ]
+    },
+    "retail_price": 11.99,
+    "coupons_total": 0,
+    "oop_cost": 11.99,
+    "rewards_back": 2,
+    "rewards_type": "Target gift card",
+    "net_cost": 9.99,
+    "is_digital_only": true,
+    "requires_app": false,
+    "expires_at": "2026-12-19",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "wmt-fetch-chips",
+    "store": "walmart",
+    "category": "food",
+    "title": {
+      "en": "Lay's chips + Fetch points",
+      "es": "Papas Lay's + puntos de Fetch"
+    },
+    "size": {
+      "en": "Party size 13 oz bags.",
+      "es": "Bolsas tamaño fiesta de 13 oz."
+    },
+    "steps": {
+      "en": [
+        "Buy 1 Lay's party size 13 oz.",
+        "Scan your receipt in Fetch for ~1,000 points ($1)."
+      ],
+      "es": [
+        "Compra 1 Lay's tamaño fiesta de 13 oz.",
+        "Escanea tu recibo en Fetch por ~1,000 puntos ($1)."
+      ]
+    },
+    "retail_price": 4.98,
+    "coupons_total": 0,
+    "oop_cost": 4.98,
+    "rewards_back": 1,
+    "rewards_type": "Fetch",
+    "net_cost": 3.98,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2027-01-01",
+    "added_at": "2026-12-18"
+  },
+  {
+    "id": "wmt-ibotta-dawn",
+    "store": "walmart",
+    "category": "household",
+    "title": {
+      "en": "Dawn Powerwash spray Ibotta freebie",
+      "es": "Dawn Powerwash spray gratis con Ibotta"
+    },
+    "size": {
+      "en": "16 oz starter kit only (not refill).",
+      "es": "Solo el kit inicial de 16 oz (no el repuesto)."
+    },
+    "steps": {
+      "en": [
+        "Load the 'Free Dawn Powerwash' offer in the Ibotta app (link Walmart account).",
+        "Buy 1 Dawn Powerwash 16 oz starter kit at Walmart.",
+        "Ibotta credits $4.97 back."
+      ],
+      "es": [
+        "Carga la oferta 'Dawn Powerwash gratis' en Ibotta (vincula tu cuenta de Walmart).",
+        "Compra 1 kit inicial de Dawn Powerwash de 16 oz en Walmart.",
+        "Ibotta te devuelve $4.97."
+      ]
+    },
+    "retail_price": 4.97,
+    "coupons_total": 0,
+    "oop_cost": 4.97,
+    "rewards_back": 4.97,
+    "rewards_type": "Ibotta",
+    "net_cost": 0,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-22",
+    "added_at": "2026-12-17"
+  },
+  {
+    "id": "wmt-baby-wipes",
+    "store": "walmart",
+    "category": "baby",
+    "title": {
+      "en": "Parent's Choice wipes rollback",
+      "es": "Toallitas Parent's Choice en rebaja"
+    },
+    "size": {
+      "en": "Fragrance-free 3-pack 240 ct.",
+      "es": "Paquete de 3 sin fragancia, 240 unidades."
+    },
+    "steps": {
+      "en": [
+        "Unlock the $0.75 any-brand wipes Ibotta offer.",
+        "Buy 1 Parent's Choice 3-pack."
+      ],
+      "es": [
+        "Desbloquea la oferta de Ibotta de $0.75 en toallitas de cualquier marca.",
+        "Compra 1 paquete de 3 de Parent's Choice."
+      ]
+    },
+    "retail_price": 5.97,
+    "coupons_total": 0,
+    "oop_cost": 5.97,
+    "rewards_back": 0.75,
+    "rewards_type": "Ibotta",
+    "net_cost": 5.22,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-15"
+  },
+  {
+    "id": "walmart-ocean-s-halo-broths-at-walmart",
+    "store": "walmart",
+    "category": "food",
+    "title": {
+      "en": "Ocean’s Halo Broths at Walmart",
+      "es": "Ocean’s Halo Broths at Walmart"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "Check out this easy CHEAPIE at Walmart this week! Ocean’s Halo Organic Broth cartons are priced at $3.98 each. We have a BOGO Free Aisle rebate and a $1 Ibotta rebate (limit 5). This should be done in-store. This deal expires when the rebate does. If you’re new to Aisle, join HERE. Here is your... Read More"
+      ],
+      "es": [
+        "Check out this easy CHEAPIE at Walmart this week! Ocean’s Halo Organic Broth cartons are priced at $3.98 each. We have a BOGO Free Aisle rebate and a $1 Ibotta rebate (limit 5). This should be done in-store. This deal expires when the rebate does. If you’re new to Aisle, join HERE. Here is your... Read More"
+      ]
+    },
+    "retail_price": 7.96,
+    "coupons_total": 0,
+    "oop_cost": 7.96,
+    "rewards_back": 4.98,
+    "rewards_type": "Ibotta",
+    "net_cost": 2.98,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/easy-cheapie-oceans-halo-broths-just-0-99-each-at-walmart-reg-3-98-just-use-your-phone-rebates.html"
+  },
+  {
+    "id": "walmart-axe-apollo-gift-set-7-at-walmart",
+    "store": "walmart",
+    "category": "personal",
+    "title": {
+      "en": "Axe Apollo Gift Set $7 at Walmart",
+      "es": "Axe Apollo Gift Set $7 at Walmart"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "Walmart is offering an amazing deal on the AXE Apollo Gift Set 4-Count. Normally listed at $10, but you can clip the $3 Walmart Cash…"
+      ],
+      "es": [
+        "Walmart is offering an amazing deal on the AXE Apollo Gift Set 4-Count. Normally listed at $10, but you can clip the $3 Walmart Cash…"
+      ]
+    },
+    "retail_price": 7,
+    "coupons_total": 0,
+    "oop_cost": 7,
+    "rewards_back": 3,
+    "rewards_type": "Walmart Cash",
+    "net_cost": 4,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.freestufffinder.com/axe-apollo-gift-set-5-at-walmart/"
+  },
+  {
+    "id": "target-12-poppi-prebiotic-soda-mini-cans-for-free-at-target",
+    "store": "target",
+    "category": "food",
+    "title": {
+      "en": "12 Poppi Prebiotic Soda Mini Cans for FREE at Target",
+      "es": "12 Poppi Prebiotic Soda Mini Cans for FREE at Target"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "Check out this REFRESHING deal at Target this week! Poppi Prebiotic Soda Mini Cans are in the Dollar Spot for $1 each. And there is a $4/4 Fetch rebate (limit 3), making up to 12 CANS FREEEEE! This should be done in-store. Don’t forget to use your RedCard for an extra 5% off! Deal Idea:... Read More"
+      ],
+      "es": [
+        "Check out this REFRESHING deal at Target this week! Poppi Prebiotic Soda Mini Cans are in the Dollar Spot for $1 each. And there is a $4/4 Fetch rebate (limit 3), making up to 12 CANS FREEEEE! This should be done in-store. Don’t forget to use your RedCard for an extra 5% off! Deal Idea:... Read More"
+      ]
+    },
+    "retail_price": 1,
+    "coupons_total": 1,
+    "oop_cost": 0,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 0,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/get-12-poppi-prebiotic-soda-mini-cans-for-free-at-target-reg-1-each-just-use-your-phone-fetch.html"
+  },
+  {
+    "id": "cvs-ferrero-rocher-collection-chocolates-as-low-as-5-34-each-at-cvs",
+    "store": "cvs",
+    "category": "food",
+    "title": {
+      "en": "Ferrero Rocher Collection Chocolates as low as $5.34 each at CVS!",
+      "es": "Ferrero Rocher Collection Chocolates as low as $5.34 each at CVS!"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "Here’s a DELICIOUS deal that’s great for stocking stuffers! Now through 12/19 at CVS, the Ferrero Rocher Collection Chocolates are BOGO 50% off, starting at $9.79 each (prices vary). Check your store, there may be varieties that are even less. And that’s not all! We have a $2 Fetch rebate (limit 3)! This should be... Read More"
+      ],
+      "es": [
+        "Here’s a DELICIOUS deal that’s great for stocking stuffers! Now through 12/19 at CVS, the Ferrero Rocher Collection Chocolates are BOGO 50% off, starting at $9.79 each (prices vary). Check your store, there may be varieties that are even less. And that’s not all! We have a $2 Fetch rebate (limit 3)! This should be... Read More"
+      ]
+    },
+    "retail_price": 19.58,
+    "coupons_total": 4.89,
+    "oop_cost": 14.69,
+    "rewards_back": 2,
+    "rewards_type": "Fetch",
+    "net_cost": 12.69,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-19",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/ferrero-rocher-collection-chocolates-as-low-as-5-34-each-at-cvs-reg-9-79-just-use-your-phone-fetch.html"
+  },
+  {
+    "id": "walgreens-walgreens-shopping-trip-get-73-worth-of-nexxus-covergirl-febreze-for-6",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Walgreens Shopping Trip! Get $73 worth of Nexxus, Covergirl & Febreze for $6",
+      "es": "Walgreens Shopping Trip! Get $73 worth of Nexxus, Covergirl & Febreze for $6"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "Check out this great shopping trip at Walgreens! This week we’re combining sales, high-value digital coupons, In-store rewards, digital rebates, and the Variable Booster, (Spend $50 get $10 W Cash rewards for this order)! Final cost was $6.21 for $73 in products!! This was done in-store. Note: I also paid with $10 in previously-earned In-store... Read More"
+      ],
+      "es": [
+        "Check out this great shopping trip at Walgreens! This week we’re combining sales, high-value digital coupons, In-store rewards, digital rebates, and the Variable Booster, (Spend $50 get $10 W Cash rewards for this order)! Final cost was $6.21 for $73 in products!! This was done in-store. Note: I also paid with $10 in previously-earned In-store... Read More"
+      ]
+    },
+    "retail_price": 73,
+    "coupons_total": 0,
+    "oop_cost": 73,
+    "rewards_back": 10,
+    "rewards_type": "Walgreens Cash",
+    "net_cost": 63,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/walgreens-shopping-trip-get-73-worth-of-nexxus-covergirl-febreze-for-6-rebates.html"
+  }
+]
