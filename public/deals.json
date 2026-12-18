@@ -1062,10 +1062,10 @@
   {
     "id": "walgreens-5-free-4x6-photo-prints",
     "store": "walgreens",
-    "category": "household",
+    "category": "personal",
     "title": {
       "en": "5 Free 4x6 Photo Prints",
-      "es": "5 impresiones de fotos de 4x6 gratis"
+      "es": "5 impresiones de fotos 4x6 gratis"
     },
     "size": {
       "en": "4x6",
@@ -1073,16 +1073,16 @@
     },
     "steps": {
       "en": [
-        "Go to Walgreens.com",
-        "Add 5 4x6 photo prints to your cart",
+        "Upload 5 photos to the Walgreens photo website",
+        "Select 4x6 size for your prints",
         "Use promo code GET5 at checkout",
-        "Select free same-day store pickup"
+        "Select free store pickup to avoid shipping costs"
       ],
       "es": [
-        "Ve a Walgreens.com",
-        "Agrega 5 impresiones de fotos de 4x6 a tu carrito",
+        "Sube 5 fotos al sitio web de fotos de Walgreens",
+        "Selecciona el tamaño 4x6 para tus impresiones",
         "Usa el código promocional GET5 al pagar",
-        "Selecciona la opción de recoger en tienda el mismo día gratis"
+        "Selecciona recoger en tienda gratis para evitar costos de envío"
       ]
     },
     "retail_price": 1.95,
@@ -1093,10 +1093,10 @@
     "net_cost": 0,
     "is_digital_only": true,
     "requires_app": false,
-    "expires_at": "2026-12-18",
+    "expires_at": "2026-12-25",
     "added_at": "2026-12-18",
     "needs_review": true,
-    "source_url": "https://hip2save.com/deals/walgreens-photo-prints/"
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/5-free-4x6-photo-prints-at-walgreens-15.html"
   },
   {
     "id": "cvs-secret-deodorant",
@@ -1337,35 +1337,35 @@
       "es": "Detergente líquido para ropa Tide"
     },
     "size": {
-      "en": "92 to 100 fl oz",
-      "es": "92 a 100 onzas líquidas"
+      "en": "29-Oz",
+      "es": "29 onzas"
     },
     "steps": {
       "en": [
-        "Clip the $3 off digital coupon in the app",
-        "Add Tide liquid detergent priced at $15.99 to cart",
+        "Clip the $1.00 digital coupon on the product page",
+        "Add the 29-Oz Tide Liquid Laundry Detergent to your cart",
         "Apply promo code MERRY20 at checkout",
-        "Pay $10.39"
+        "Ensure your order total is at least $10 for free pickup"
       ],
       "es": [
-        "Recorta el cupón digital de $3 en la aplicación",
-        "Agrega el detergente líquido Tide con precio de $15.99 al carrito",
+        "Recorta el cupón digital de $1.00 en la página del producto",
+        "Agrega el detergente líquido Tide de 29 onzas a tu carrito",
         "Aplica el código promocional MERRY20 al pagar",
-        "Paga $10.39"
+        "Asegúrate de que el total de tu pedido sea de al menos $10 para recoger gratis"
       ]
     },
-    "retail_price": 15.99,
-    "coupons_total": 5.6,
-    "oop_cost": 10.39,
+    "retail_price": 4.19,
+    "coupons_total": 1,
+    "oop_cost": 3.19,
     "rewards_back": 0,
     "rewards_type": "",
-    "net_cost": 10.39,
+    "net_cost": 3.19,
     "is_digital_only": true,
     "requires_app": true,
     "expires_at": "2026-12-25",
     "added_at": "2026-12-18",
     "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20541855-10-39-acs-walgreens-pick-up-tide-laundry-detergent-liquid-92-to-100-0-fl-oz-and-tide-pods-43-57ct?utm_source=rss&utm_content=def&utm_medium=RSS2"
+    "source_url": "https://slickdeals.net/f/20544894-29-oz-tide-liquid-laundry-detergent-3-19-walgreens-w-store-pickup-on-10?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
     "id": "cvs-palmolive-dish-soap",
@@ -2022,14 +2022,14 @@
     },
     "steps": {
       "en": [
-        "Clip the $1 Walmart Cash offer in the Walmart app",
-        "Purchase 1 Barbie World Garden Playset for $4.97",
-        "Scan your Walmart app at checkout to receive $1 Walmart Cash"
+        "Clip the $1 Walmart Cash offer in the Walmart app.",
+        "Purchase one Barbie World Garden Playset for $4.97.",
+        "Receive $1 in Walmart Cash."
       ],
       "es": [
-        "Activa la oferta de $1 de Walmart Cash en la aplicación de Walmart",
-        "Compra 1 set de juego Barbie World Garden por $4.97",
-        "Escanea tu aplicación de Walmart al pagar para recibir $1 de Walmart Cash"
+        "Activa la oferta de $1 de Walmart Cash en la aplicación de Walmart.",
+        "Compra un set de juego Barbie World Garden por $4.97.",
+        "Recibe $1 en Walmart Cash."
       ]
     },
     "retail_price": 4.97,
@@ -2043,7 +2043,7 @@
     "expires_at": "2026-12-19",
     "added_at": "2026-12-18",
     "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20552109-1-wm-cash-barbie-world-garden-playset-with-12-pieces-including-planter-more-walmart-exclusive-4-97?utm_source=rss&utm_content=def&utm_medium=RSS2"
+    "source_url": "https://slickdeals.net/f/20552109-1-wm-cash-barbie-world-garden-playset-with-12-pieces-including-planter-more-walmart-exclusive-4-97?utm_source=rss&utm_content=ht&utm_medium=RSS2"
   },
   {
     "id": "walgreens-tide-pods",
@@ -2083,5 +2083,301 @@
     "added_at": "2026-12-18",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20541855-10-39-acs-walgreens-pick-up-tide-laundry-detergent-liquid-92-to-100-0-fl-oz-and-tide-pods-43-57ct?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walmart-party-size-lays-snacks",
+    "store": "walmart",
+    "category": "food",
+    "title": {
+      "en": "Party Size Lays Snacks",
+      "es": "Botanas Lays tamaño fiesta"
+    },
+    "size": {
+      "en": "Party Size",
+      "es": "Tamaño fiesta"
+    },
+    "steps": {
+      "en": [
+        "Open the Ibotta app and link your Walmart account.",
+        "Clip the $2.50/2 Lays offer in the app.",
+        "Purchase two bags of qualifying Party Size Lays snacks.",
+        "Submit your receipt or have the rebate credited automatically via linked account."
+      ],
+      "es": [
+        "Abre la aplicación Ibotta y vincula tu cuenta de Walmart.",
+        "Activa la oferta de $2.50/2 en Lays dentro de la aplicación.",
+        "Compra dos bolsas de botanas Lays tamaño fiesta que califiquen.",
+        "Envía tu recibo o recibe el reembolso automáticamente mediante tu cuenta vinculada."
+      ]
+    },
+    "retail_price": 9.95,
+    "coupons_total": 0,
+    "oop_cost": 9.95,
+    "rewards_back": 2.5,
+    "rewards_type": "Ibotta",
+    "net_cost": 7.45,
+    "is_digital_only": false,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20554494-2-9-95-get-2-50-ibotta-rebate-party-size-lays-snacks-at-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-today-only-custom-8-10-photo-book-at-cvs-w-free-same-day-pickup",
+    "store": "cvs",
+    "category": "household",
+    "title": {
+      "en": "Today Only: Custom 8×10 Photo Book at CVS w/ Free Same Day Pickup",
+      "es": "Today Only: Custom 8×10 Photo Book at CVS w/ Free Same Day Pickup"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "Today, December 17th only, head over to CVS and score an 8×10 photo book for just $8 with promo code 8DAYS at checkout. 8×10 Photo Book $19.99 Use promo code 8DAYS  Choose Same-Day Pickup Final cost ONLY $8! Now’s a great time to turn those favorite photos on your phone into beautiful photo books you can […]"
+      ],
+      "es": [
+        "Today, December 17th only, head over to CVS and score an 8×10 photo book for just $8 with promo code 8DAYS at checkout. 8×10 Photo Book $19.99 Use promo code 8DAYS  Choose Same-Day Pickup Final cost ONLY $8! Now’s a great time to turn those favorite photos on your phone into beautiful photo books you can […]"
+      ]
+    },
+    "retail_price": 19.99,
+    "coupons_total": 11.99,
+    "oop_cost": 8,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 8,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://hip2save.com/deals/cvs-photo-book/"
+  },
+  {
+    "id": "walmart-folgers-instant-coffee",
+    "store": "walmart",
+    "category": "food",
+    "title": {
+      "en": "Folgers Instant Coffee",
+      "es": "Café instantáneo Folgers"
+    },
+    "size": {
+      "en": "any variety",
+      "es": "cualquier variedad"
+    },
+    "steps": {
+      "en": [
+        "Go to Walmart",
+        "Find Folgers Instant Coffee on the shelf",
+        "Pay $10.97 at the register"
+      ],
+      "es": [
+        "Ve a Walmart",
+        "Busca el café instantáneo Folgers en el estante",
+        "Paga $10.97 en la caja"
+      ]
+    },
+    "retail_price": 10.97,
+    "coupons_total": 0,
+    "oop_cost": 10.97,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 10.97,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://www.freestufffinder.com/new-folgers-instant-coffee-10-97-at-walmart/"
+  },
+  {
+    "id": "walgreens-cremo-body-bars-for-men",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Cremo Body Bars for Men",
+      "es": "Jabones en barra Cremo para hombre"
+    },
+    "size": {
+      "en": "5oz",
+      "es": "5oz"
+    },
+    "steps": {
+      "en": [
+        "Add two Cremo Body Bars priced at $6.99 and $3.50 (BOGO 50% off) to your cart.",
+        "Clip the $4/1 digital coupon in the Walgreens app.",
+        "Apply promo code MERRY20 at checkout.",
+        "Select store pickup for orders over $10."
+      ],
+      "es": [
+        "Agrega dos jabones en barra Cremo de $6.99 y $3.50 (BOGO 50% de descuento) a tu carrito.",
+        "Aplica el cupón digital de $4/1 en la aplicación de Walgreens.",
+        "Usa el código promocional MERRY20 al pagar.",
+        "Selecciona recoger en tienda para pedidos mayores a $10."
+      ]
+    },
+    "retail_price": 10.49,
+    "coupons_total": 7.69,
+    "oop_cost": 2.8,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 2.8,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20541825-2-39-1-acs-walgreens-pu-at-10-cremo-body-bars-for-men-5oz?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-cottonelle-ultra-comfort-toilet-paper-12-mega-rolls",
+    "store": "walgreens",
+    "category": "household",
+    "title": {
+      "en": "Cottonelle Ultra Comfort Toilet Paper 12 Mega Rolls",
+      "es": "Papel higiénico Cottonelle Ultra Comfort 12 rollos mega"
+    },
+    "size": {
+      "en": "12 Mega Rolls",
+      "es": "12 rollos mega"
+    },
+    "steps": {
+      "en": [
+        "Add 2 packs of 12 Mega Rolls to your cart",
+        "Clip the $2/2 digital coupon",
+        "Apply promo code MERRY20 at checkout"
+      ],
+      "es": [
+        "Agrega 2 paquetes de 12 rollos mega a tu carrito",
+        "Aplica el cupón digital de $2/2",
+        "Usa el código promocional MERRY20 al pagar"
+      ]
+    },
+    "retail_price": 24,
+    "coupons_total": 6.52,
+    "oop_cost": 17.48,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 17.48,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20541801-walgreens-pick-up-17-48-24-mega-rolls-96-reg-cottonelle-ultra-comfort-strong-toilet-tissue-2-ply-mega-rolls-toilet-paper-2-x-12-0-ea?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-lysol-disinfectant-spray",
+    "store": "walgreens",
+    "category": "household",
+    "title": {
+      "en": "Lysol Disinfectant Spray",
+      "es": "Spray desinfectante Lysol"
+    },
+    "size": {
+      "en": "12.5 oz",
+      "es": "12.5 oz"
+    },
+    "steps": {
+      "en": [
+        "Clip the $1/1 digital coupon on the product page",
+        "Add the item to your cart",
+        "Apply promo code MERRY20 at checkout",
+        "Select store pickup to get the final price of $3.99"
+      ],
+      "es": [
+        "Recorta el cupón digital de $1/1 en la página del producto",
+        "Agrega el artículo a tu carrito",
+        "Aplica el código promocional MERRY20 al pagar",
+        "Selecciona recoger en tienda para obtener el precio final de $3.99"
+      ]
+    },
+    "retail_price": 8.99,
+    "coupons_total": 5,
+    "oop_cost": 3.99,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 3.99,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20541786-3-99-acs-walgreens-pick-up-10-lysol-disinfectant-spray-spring-waterfall-or-crisp-linen-12-5-oz?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-kellogg-s-raisin-bran-or-frosted-mini-wheats-cereal",
+    "store": "walgreens",
+    "category": "food",
+    "title": {
+      "en": "Kellogg's Raisin Bran or Frosted Mini Wheats Cereal",
+      "es": "Cereal Kellogg's Raisin Bran o Frosted Mini Wheats"
+    },
+    "size": {
+      "en": "20.9 oz",
+      "es": "20.9 oz"
+    },
+    "steps": {
+      "en": [
+        "Add two boxes of Kellogg's Raisin Bran or Frosted Mini Wheats 20.9 oz to your cart",
+        "Apply promo code MERRY20 at checkout"
+      ],
+      "es": [
+        "Agrega dos cajas de cereal Kellogg's Raisin Bran o Frosted Mini Wheats de 20.9 oz a tu carrito",
+        "Aplica el código promocional MERRY20 al pagar"
+      ]
+    },
+    "retail_price": 10,
+    "coupons_total": 4.15,
+    "oop_cost": 5.85,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 5.85,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20541924-2-5-85-walgreens-pick-up-at-10-kelloggs-large-size-raisin-bran-or-frosted-mini-wheats-cereal-original-20-9-oz?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-charmin-ultra-soft-toilet-paper",
+    "store": "walgreens",
+    "category": "household",
+    "title": {
+      "en": "Charmin Ultra Soft Toilet Paper",
+      "es": "Papel higiénico Charmin Ultra Soft"
+    },
+    "size": {
+      "en": "Mega XL Rolls, 12 pack",
+      "es": "Mega XL, paquete de 12"
+    },
+    "steps": {
+      "en": [
+        "Add Charmin Ultra Soft Mega XL 12 pack to cart for pickup",
+        "Clip the $3 off digital coupon",
+        "Apply promo code MERRY20 at checkout"
+      ],
+      "es": [
+        "Agrega el paquete de 12 Mega XL de Charmin Ultra Soft al carrito para recoger en tienda",
+        "Aplica el cupón digital de $3",
+        "Usa el código promocional MERRY20 al pagar"
+      ]
+    },
+    "retail_price": 19.99,
+    "coupons_total": 4.8,
+    "oop_cost": 15.19,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 15.19,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-18",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20541834-15-19-acs-walgreens-pick-up-charmin-toilet-paper-ultra-soft-mega-xl-rolls-312-0-ea-12-pack-72-reg?utm_source=rss&utm_content=def&utm_medium=RSS2"
   }
 ]
