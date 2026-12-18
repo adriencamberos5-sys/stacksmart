@@ -2,20 +2,21 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* Store-aisle palette: shelf grey-green page, shelf-tag yellow for prices, receipt-ink text. */
+/* Minimal, crisp grocery-fintech palette: calm warm alabaster surface, obsidian ink, refined tag gold, emerald savings. */
 @theme {
-  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
-  --color-shelf: #e9ede6;
-  --color-ink: #14201a;
-  --color-tag: #ffd43b;
-  --color-price: #0a7d4f;
-  --color-digital: #1d4ed8;
+  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --color-shelf: #f5f6f3;
+  --color-ink: #111915;
+  --color-tag: #facc15;
+  --color-price: #0b8052;
+  --color-digital: #2563eb;
 }
 
 html {
   -webkit-tap-highlight-color: transparent;
   -webkit-text-size-adjust: 100%;
   font-variant-numeric: tabular-nums;
+  scroll-behavior: smooth;
 }
 body {
   overscroll-behavior-y: none;
@@ -24,16 +25,79 @@ button, a, label, summary {
   touch-action: manipulation;
 }
 :focus-visible {
-  outline: 3px solid var(--color-digital);
+  outline: 2px solid var(--color-digital);
   outline-offset: 2px;
 }
 /* 16px+ inputs stop iOS from zooming the page on focus */
 input, select, textarea {
   font-size: max(16px, 1em);
 }
-dialog::backdrop {
-  background: rgb(0 0 0 / 0.5);
+
+/* Smooth keyframes for cards, tabs, toasts, and bottom-sheet dialogs */
+@keyframes ss-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
+
+@keyframes ss-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes ss-sheet-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ss-pop {
+  0% { transform: scale(0.9); }
+  60% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+.animate-card-in {
+  animation: ss-fade-up 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-view-in {
+  animation: ss-fade-in 200ms ease-out both;
+}
+
+.animate-toast {
+  animation: ss-fade-up 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-pop {
+  animation: ss-pop 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+dialog[open] {
+  animation: ss-sheet-up 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+dialog::backdrop {
+  background: rgb(10 15 12 / 0.45);
+  backdrop-filter: blur(4px);
+  animation: ss-fade-in 200ms ease-out both;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

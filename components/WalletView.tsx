@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { Clock, PiggyBank, Plus, Scissors, Trash2, X } from "lucide-react";
 import { STORES, STORE_NAMES, couponExpired, money, savingsSummary, type Store, type TripRecord, type WalletCoupon } from "@/lib/deals";
 import type { Dict } from "@/lib/i18n";
+import { StoreMark } from "./BrandLogo";
 
 type Draft = Omit<WalletCoupon, "id" | "active" | "items">;
 const BLANK: Draft = { store: "cvs", kind: "off", amount: 0, min: 0, label: "", expires_at: "" };
@@ -137,23 +138,30 @@ function CouponForm({ open, onClose, onSave, t }: { open: boolean; onClose: () =
   );
 }
 
-/** A clipped-coupon look: dashed cut line, amount in shelf-tag yellow. */
+/** A minimal clipped-coupon card with crisp dashed outline and refined tag badge. */
 export function CouponCard({ c, t, children }: { c: WalletCoupon; t: Dict; children?: React.ReactNode }) {
   const expired = couponExpired(c);
   return (
-    <div className={`relative rounded-2xl border-2 border-dashed border-ink/25 bg-white p-3 dark:border-neutral-600 dark:bg-neutral-900 ${expired ? "opacity-50" : ""}`}>
-      <Scissors size={16} className="absolute -top-2.5 left-4 rotate-90 bg-shelf text-ink/50 dark:bg-[#0e1411]" aria-hidden />
+    <div
+      className={`animate-card-in relative rounded-2xl border border-dashed border-ink/20 bg-white p-3.5 shadow-[0_1px_2px_rgb(0_0_0/0.03)] transition-all duration-200 dark:border-white/15 dark:bg-[#141a17] ${
+        expired ? "opacity-50" : ""
+      }`}
+    >
+      <Scissors size={14} className="absolute -top-2 left-4 rotate-90 bg-shelf text-ink/40 dark:bg-[#0b0f0d] dark:text-neutral-500" aria-hidden />
       <div className="flex items-center gap-3 pr-8">
-        <div className="flex min-w-20 flex-col items-center justify-center rounded-xl bg-tag px-2 py-2 text-ink">
-          <span className="text-2xl leading-none font-black">{money(c.amount).replace(".00", "")}</span>
-          <span className="text-xs font-bold">{c.kind === "off" ? t.kindOff : t.amountBack}</span>
+        <div className="flex min-w-20 flex-col items-center justify-center rounded-xl bg-tag px-2.5 py-2 text-ink">
+          <span className="text-xl leading-none font-black tracking-tight">{money(c.amount).replace(".00", "")}</span>
+          <span className="mt-0.5 text-[11px] font-bold">{c.kind === "off" ? t.kindOff : t.amountBack}</span>
         </div>
         <div className="min-w-0 flex-1">
-          <p className="font-bold leading-snug">{c.label || couponTitle(c, t)}</p>
-          <p className="text-sm text-ink/70 dark:text-neutral-400">
-            {c.label ? couponTitle(c, t) + ", " : ""}
-            {STORE_NAMES[c.store]}
-            {c.expires_at && `, ${expired ? t.expired : t.expires} ${c.expires_at.slice(5).replace("-", "/")}`}
+          <p className="leading-snug font-bold tracking-tight">{c.label || couponTitle(c, t)}</p>
+          <p className="mt-0.5 flex items-center gap-1.5 text-xs text-ink/60 dark:text-neutral-400">
+            <StoreMark store={c.store} size={13} />
+            <span>
+              {c.label ? couponTitle(c, t) + " · " : ""}
+              {STORE_NAMES[c.store]}
+              {c.expires_at && ` · ${expired ? t.expired : t.expires} ${c.expires_at.slice(5).replace("-", "/")}`}
+            </span>
           </p>
         </div>
       </div>
@@ -189,13 +197,19 @@ export default function WalletView({ coupons, setCoupons, history, t }: WalletPr
           <Clock size={18} className="mt-0.5 shrink-0" aria-hidden /> {t.expiringCoupons(soon.length)}
         </p>
       )}
-      <button onClick={() => setAdding(true)} className="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-ink font-bold text-white dark:bg-tag dark:text-ink">
-        <Plus size={20} aria-hidden /> {t.addCoupon}
+      <button
+        onClick={() => setAdding(true)}
+        className="flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-ink text-sm font-bold text-white shadow-sm transition-all duration-150 hover:bg-ink/90 active:scale-[0.98] dark:bg-tag dark:text-ink"
+      >
+        <Plus size={18} strokeWidth={2.5} aria-hidden /> {t.addCoupon}
       </button>
-      {coupons.length === 0 && <p className="px-2 text-center text-ink/70 dark:text-neutral-400">{t.walletEmpty}</p>}
+      {coupons.length === 0 && <p className="px-4 py-8 text-center text-sm text-ink/55 dark:text-neutral-400">{t.walletEmpty}</p>}
       {stores.map((s) => (
         <section key={s}>
-          <h2 className="mb-2 text-lg font-extrabold">{STORE_NAMES[s]}</h2>
+          <h2 className="mb-2.5 flex items-center gap-2 text-sm font-extrabold tracking-tight text-ink/80 dark:text-neutral-200">
+            <StoreMark store={s} size={16} />
+            {STORE_NAMES[s]}
+          </h2>
           <div className="space-y-3">
             {coupons
               .filter((c) => c.store === s)

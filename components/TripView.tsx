@@ -21,6 +21,7 @@ import {
 } from "@/lib/deals";
 import type { Dict } from "@/lib/i18n";
 import { Badges, NetPrice } from "./DealCard";
+import { StoreMark } from "./BrandLogo";
 import { CouponCard, couponTitle } from "./WalletView";
 import FinishTrip, { type RewardRow } from "./FinishTrip";
 
@@ -62,8 +63,8 @@ function Progress({ value, max }: { value: number; max: number }) {
   );
 }
 
-const chip = "flex min-h-11 items-center gap-2 rounded-xl px-4 font-bold";
-const quiet = "bg-white ring-1 ring-ink/10 dark:bg-neutral-900 dark:ring-neutral-800";
+const chip = "inline-flex min-h-10 items-center gap-1.5 rounded-xl px-3.5 text-xs font-bold transition-all duration-150 active:scale-95";
+const quiet = "border border-ink/[0.08] bg-white hover:border-ink/20 dark:border-white/[0.08] dark:bg-[#141a17] dark:hover:border-white/20";
 
 export default function TripView({ trip, setTrip, coupons, setCoupons, allDeals, history, setHistory, onAddCoupon, lang, t }: Props) {
   const items = Object.values(trip);
@@ -74,12 +75,18 @@ export default function TripView({ trip, setTrip, coupons, setCoupons, allDeals,
   const [finishing, setFinishing] = useState(false);
   const [toast, setToast] = useState("");
   useWakeLock(aisle);
+  const toastEl = toast && (
+    <div role="status" className="fixed inset-x-0 top-20 z-40 mx-auto w-fit max-w-[90vw] rounded-full bg-ink px-4 py-2 text-center text-sm font-semibold text-white">
+      {toast}
+    </div>
+  );
 
   const summary = savingsSummary(history);
 
   if (!store) {
     return (
       <div className="space-y-4 px-4 py-10">
+        {toastEl}
         {summary.trips > 0 && (
           <div className="rounded-2xl bg-white p-4 ring-1 ring-ink/10 dark:bg-neutral-900 dark:ring-neutral-800">
             <dl className="grid grid-cols-2 gap-3 text-center">
@@ -106,6 +113,7 @@ export default function TripView({ trip, setTrip, coupons, setCoupons, allDeals,
   const totals = tripTotals(activeDeals, storeCoupons);
   const expectedStoreRewards = earnedRewards(store, activeDeals, storeCoupons, totals.status);
   const appliedCoupons = storeCoupons.filter((c) => totals.status[c.id]?.applied);
+  const locked = storeCoupons.find((c) => c.min > 0 && totals.status[c.id] && !totals.status[c.id].unlocked);
 
   const showToast = (msg: string) => {
     setToast(msg);
@@ -183,11 +191,18 @@ export default function TripView({ trip, setTrip, coupons, setCoupons, allDeals,
   const storePool = allDeals.filter((d) => d.store === store && !trip[d.id]);
 
   return (
-    <div className="pb-56">
-      <div className="flex gap-2 overflow-x-auto px-4 py-3 [scrollbar-width:none]">
+    <div className="pb-64">
+      <div className="flex gap-1.5 overflow-x-auto px-4 py-3 [scrollbar-width:none]">
         {stores.map((s) => (
-          <button key={s} onClick={() => setPicked(s)} className={`min-h-11 shrink-0 rounded-full px-4 text-sm font-bold ${s === store ? "bg-ink text-white dark:bg-tag dark:text-ink" : quiet}`}>
-            {STORE_NAMES[s]} <span className="opacity-60">{items.filter((i) => i.deal.store === s).length}</span>
+          <button
+            key={s}
+            onClick={() => setPicked(s)}
+            className={`inline-flex min-h-9 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-xs font-bold transition-all duration-150 active:scale-95 ${
+              s === store ? "bg-ink text-white shadow-sm dark:bg-tag dark:text-ink" : quiet
+            }`}
+          >
+            <StoreMark store={s} size={14} />
+            {STORE_NAMES[s]} <span className="opacity-55">{items.filter((i) => i.deal.store === s).length}</span>
           </button>
         ))}
       </div>
@@ -199,9 +214,6 @@ export default function TripView({ trip, setTrip, coupons, setCoupons, allDeals,
         <button onClick={share} className={`${chip} ${quiet}`}>
           <Share2 size={18} aria-hidden /> {t.share}
         </button>
-        <button onClick={() => setFinishing(true)} className={`${chip} bg-ink text-white dark:bg-tag dark:text-ink`}>
-          <CheckCircle2 size={18} aria-hidden /> {t.doneShopping}
-        </button>
         {list.some((i) => i.checked) && (
           <button onClick={clearChecked} className="flex min-h-11 items-center gap-2 rounded-xl px-3 text-sm font-semibold text-ink/70 dark:text-neutral-400">
             <Trash2 size={16} aria-hidden /> {t.clearChecked}
@@ -209,18 +221,25 @@ export default function TripView({ trip, setTrip, coupons, setCoupons, allDeals,
         )}
       </div>
 
-      <ul className="mt-3 space-y-2 px-4">
+      <ul className="mt-3 space-y-2.5 px-4">
         {list.map(({ deal, checked, qty = 1, oos }) => (
-          <li key={deal.id} className={`rounded-2xl bg-white p-3 ring-1 ring-ink/10 dark:bg-neutral-900 dark:ring-neutral-800 ${checked || oos ? "opacity-55" : ""}`}>
+          <li
+            key={deal.id}
+            className={`animate-card-in rounded-2xl border border-ink/[0.07] bg-white p-3.5 shadow-[0_1px_2px_rgb(0_0_0/0.03)] transition-all duration-200 dark:border-white/[0.08] dark:bg-[#141a17] ${
+              checked || oos ? "opacity-55" : ""
+            }`}
+          >
             <div className="flex items-start gap-3">
               <button
                 onClick={() => toggle(deal.id)}
                 role="checkbox"
                 aria-checked={checked}
                 aria-label={deal.title[lang]}
-                className={`flex shrink-0 items-center justify-center rounded-xl border-2 ${aisle ? "size-14" : "size-11"} ${checked ? "border-price bg-price text-white" : "border-ink/30 dark:border-neutral-500"}`}
+                className={`flex shrink-0 items-center justify-center rounded-xl border-2 transition-all duration-150 active:scale-90 ${aisle ? "size-14" : "size-10"} ${
+                  checked ? "animate-pop border-price bg-price text-white" : "border-ink/25 dark:border-neutral-600"
+                }`}
               >
-                {checked && <Check size={aisle ? 32 : 24} strokeWidth={3} />}
+                {checked && <Check size={aisle ? 30 : 20} strokeWidth={3} />}
               </button>
               <div className="min-w-0 flex-1">
                 <p className={`leading-snug font-bold ${aisle ? "text-2xl" : "text-base"} ${checked || oos ? "line-through" : ""}`}>{deal.title[lang]}</p>
@@ -234,40 +253,54 @@ export default function TripView({ trip, setTrip, coupons, setCoupons, allDeals,
                         <li key={i}>{s}</li>
                       ))}
                     </ol>
-                    <div className="mt-2">
+                    <div className="mt-2 flex items-center justify-between gap-2">
                       <NetPrice deal={deal} t={t} big />
+                      <button
+                        type="button"
+                        onClick={() => toggleOos(deal.id)}
+                        aria-pressed={!!oos}
+                        className={`min-h-12 rounded-xl px-4 font-bold ${oos ? "bg-amber-200 text-amber-950" : "text-ink/60 ring-1 ring-ink/15 dark:text-neutral-400 dark:ring-neutral-700"}`}
+                      >
+                        {t.outOfStock}
+                      </button>
                     </div>
                   </>
                 ) : (
                   <div className="mt-1.5 flex flex-wrap items-center gap-2">
                     <Badges deal={deal} t={t} />
-                    <div className="inline-flex items-center rounded-lg bg-shelf/80 ring-1 ring-ink/10 dark:bg-neutral-800 dark:ring-neutral-700">
-                      <button type="button" onClick={() => changeQty(deal.id, -1)} aria-label={t.qtyLess} className="flex size-8 items-center justify-center">
-                        <Minus size={14} />
-                      </button>
-                      <span className="min-w-6 text-center text-xs font-bold">{qty}</span>
-                      <button type="button" onClick={() => changeQty(deal.id, 1)} aria-label={t.qtyMore} className="flex size-8 items-center justify-center">
-                        <Plus size={14} />
-                      </button>
-                    </div>
-                    <button
-                      type="button"
-                      onClick={() => toggleOos(deal.id)}
-                      aria-pressed={!!oos}
-                      className={`rounded-lg px-2 py-1 text-xs font-semibold ${oos ? "bg-amber-200 text-amber-950" : "text-ink/55 ring-1 ring-ink/10 dark:text-neutral-400 dark:ring-neutral-700"}`}
-                    >
-                      {t.outOfStock}
-                    </button>
                   </div>
                 )}
               </div>
-              <div className="flex flex-col items-end">
-                {!aisle && <NetPrice deal={deal} t={t} />}
-                <button onClick={() => remove(deal.id)} aria-label={t.remove} className="flex size-11 items-center justify-center rounded-lg text-ink/40 dark:text-neutral-500">
-                  <X size={18} />
-                </button>
-              </div>
+              {!aisle && (
+                <div className="flex flex-col items-end">
+                  <NetPrice deal={deal} t={t} />
+                  <button onClick={() => remove(deal.id)} aria-label={t.remove} className="flex size-11 items-center justify-center rounded-lg text-ink/40 dark:text-neutral-500">
+                    <X size={18} />
+                  </button>
+                </div>
+              )}
             </div>
+            {!aisle && (
+              <div className="mt-2 flex items-center gap-2 pl-14">
+                      <div className="inline-flex items-center rounded-lg bg-shelf/80 ring-1 ring-ink/10 dark:bg-neutral-800 dark:ring-neutral-700">
+                        <button type="button" onClick={() => changeQty(deal.id, -1)} aria-label={t.qtyLess} className="flex size-11 items-center justify-center">
+                          <Minus size={14} />
+                        </button>
+                        <span className="min-w-6 text-center text-sm font-bold">{qty}</span>
+                        <button type="button" onClick={() => changeQty(deal.id, 1)} aria-label={t.qtyMore} className="flex size-11 items-center justify-center">
+                          <Plus size={14} />
+                        </button>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => toggleOos(deal.id)}
+                        aria-pressed={!!oos}
+                        className={`min-h-11 rounded-lg px-3 text-sm font-semibold ${oos ? "bg-amber-200 text-amber-950" : "text-ink/55 ring-1 ring-ink/10 dark:text-neutral-400 dark:ring-neutral-700"}`}
+                      >
+                        {t.outOfStock}
+                      </button>
+              </div>
+            )}
           </li>
         ))}
       </ul>
@@ -350,9 +383,15 @@ export default function TripView({ trip, setTrip, coupons, setCoupons, allDeals,
         })}
       </section>
 
+      <div className="mt-6 px-4">
+        <button onClick={() => setFinishing(true)} className="flex min-h-14 w-full items-center justify-center gap-2 rounded-2xl bg-ink text-lg font-bold text-white dark:bg-tag dark:text-ink">
+          <CheckCircle2 size={22} aria-hidden /> {t.doneShopping}
+        </button>
+      </div>
+
       <section
         aria-label={t.oop}
-        className="fixed inset-x-0 bottom-[calc(4rem+env(safe-area-inset-bottom))] z-20 mx-auto max-w-xl border-t-2 border-dashed border-ink/20 bg-white px-4 pt-2.5 pb-3 dark:border-neutral-700 dark:bg-neutral-900"
+        className="fixed inset-x-0 bottom-[calc(4rem+env(safe-area-inset-bottom))] z-20 mx-auto max-w-xl border-t border-dashed border-ink/15 bg-white/90 px-4 pt-2.5 pb-3 backdrop-blur-xl dark:border-white/15 dark:bg-[#101613]/90"
       >
         <dl className="grid grid-cols-4 gap-1 text-center">
           <div>
@@ -372,6 +411,12 @@ export default function TripView({ trip, setTrip, coupons, setCoupons, allDeals,
             <dd className="text-lg leading-tight font-black">{money(totals.net)}</dd>
           </div>
         </dl>
+        {locked && (
+          <p className="mt-2 rounded-lg bg-tag/40 px-2 py-1 text-center text-sm font-bold">
+            {locked.label || couponTitle(locked, t)}:{" "}
+            {locked.kind === "off" ? t.addMore(money(totals.status[locked.id].toUnlock)) : t.addMoreSpend(money(totals.status[locked.id].toUnlock))}
+          </p>
+        )}
         <p className="mt-1.5 text-center text-xs text-ink/60 dark:text-neutral-400">
           <b className="text-price dark:text-emerald-400">
             {totals.pct}% {t.saved}
@@ -393,11 +438,7 @@ export default function TripView({ trip, setTrip, coupons, setCoupons, allDeals,
         t={t}
       />
 
-      {toast && (
-        <div role="status" className="fixed inset-x-0 top-20 z-40 mx-auto w-fit rounded-full bg-ink px-4 py-2 text-sm font-semibold text-white">
-          {toast}
-        </div>
-      )}
+      {toastEl}
     </div>
   );
 }

@@ -16,8 +16,8 @@ export const viewport: Viewport = {
   initialScale: 1,
   viewportFit: "cover",
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#0a0a0a" },
+    { media: "(prefers-color-scheme: light)", color: "#f5f6f3" },
+    { media: "(prefers-color-scheme: dark)", color: "#0b0f0d" },
   ],
 };
 
@@ -28,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* apply saved dark mode before paint to avoid a white flash */}
         <script dangerouslySetInnerHTML={{ __html: `if(localStorage.getItem("ss-dark")==="true")document.documentElement.classList.add("dark")` }} />
       </head>
-      <body className="bg-shelf font-sans text-ink antialiased dark:bg-[#0e1411] dark:text-neutral-100">{children}</body>
+      <body className="bg-shelf font-sans text-ink antialiased selection:bg-tag/50 dark:bg-[#0b0f0d] dark:text-neutral-100">{children}</body>
     </html>
   );
 }

@@ -40,7 +40,7 @@ export default function InstallTip({ t }: { t: Dict }) {
           {t.installBtn}
         </button>
       )}
-      <button onClick={() => setDismissed(true)} aria-label="Dismiss" className="flex size-10 items-center justify-center text-neutral-500">
+      <button onClick={() => setDismissed(true)} aria-label={t.dismiss} className="flex size-10 items-center justify-center text-neutral-500">
         <X size={18} />
       </button>
     </div>

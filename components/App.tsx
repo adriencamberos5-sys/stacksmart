@@ -19,6 +19,7 @@ import {
 } from "@/lib/deals";
 import { DICT } from "@/lib/i18n";
 import { useLocal } from "@/lib/useLocal";
+import { BrandLogo, StoreMark } from "./BrandLogo";
 import DealCard from "./DealCard";
 import TripView from "./TripView";
 import AddDealModal from "./AddDealModal";
@@ -42,9 +43,12 @@ const SORTS = {
 type Sort = keyof typeof SORTS;
 
 const pill = (on: boolean) =>
-  `min-h-11 shrink-0 rounded-full px-4 text-sm font-bold whitespace-nowrap ${
-    on ? "bg-ink text-white dark:bg-tag dark:text-ink" : "bg-white ring-1 ring-ink/10 dark:bg-neutral-900 dark:ring-neutral-800"
+  `inline-flex min-h-9 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-xs font-bold whitespace-nowrap transition-all duration-150 active:scale-95 ${
+    on
+      ? "bg-ink text-white shadow-sm dark:bg-tag dark:text-ink"
+      : "border border-ink/[0.08] bg-white text-ink/80 hover:border-ink/20 dark:border-white/[0.08] dark:bg-[#141a17] dark:text-neutral-300 dark:hover:border-white/20"
   }`;
+
 const VIEWS = [
   { id: "deals", icon: Tag },
   { id: "wallet", icon: Ticket },
@@ -111,6 +115,12 @@ export default function App() {
     document.documentElement.lang = lang;
   }, [dark, lang]);
 
+  useEffect(() => {
+    if (!liveStatus) return;
+    const id = setTimeout(() => setLiveStatus(""), 3500);
+    return () => clearTimeout(id);
+  }, [liveStatus]);
+
   async function findLiveDeals() {
     if (findingLive) return;
     setFindingLive(true);
@@ -170,134 +180,150 @@ export default function App() {
   const tripCount = Object.keys(trip).length;
 
   return (
-    <div className="mx-auto min-h-dvh max-w-xl pb-[calc(5rem+env(safe-area-inset-bottom))]">
-      <header className="sticky top-0 z-30 flex items-center gap-2 bg-shelf/95 px-4 pt-[env(safe-area-inset-top)] backdrop-blur dark:bg-[#0e1411]/95">
-        <h1 className="flex flex-1 items-center gap-2 py-3 text-xl font-black tracking-tight">
-          <span className="flex size-8 items-center justify-center rounded-lg bg-tag text-ink" aria-hidden>
-            <Tag size={18} strokeWidth={2.5} />
-          </span>
-          StackSmart
+    <div className="mx-auto min-h-dvh max-w-xl pb-[calc(5.25rem+env(safe-area-inset-bottom))]">
+      <header className="sticky top-0 z-30 flex items-center gap-2 border-b border-ink/[0.05] bg-shelf/85 px-4 py-2.5 pt-[calc(0.625rem+env(safe-area-inset-top))] backdrop-blur-xl dark:border-white/[0.06] dark:bg-[#0b0f0d]/85">
+        <h1 className="flex flex-1 items-center gap-2.5 text-lg font-black tracking-tight">
+          <BrandLogo size={30} />
+          <span>StackSmart</span>
         </h1>
         <button
           onClick={() => setLang(lang === "en" ? "es" : "en")}
-          className="min-h-11 shrink-0 rounded-full bg-white px-3 text-sm font-black whitespace-nowrap ring-1 ring-ink/10 dark:bg-neutral-800 dark:ring-0"
+          className="min-h-9 shrink-0 rounded-full border border-ink/[0.08] bg-white px-2.5 text-xs font-extrabold whitespace-nowrap transition-all duration-150 hover:border-ink/20 active:scale-95 dark:border-white/[0.08] dark:bg-[#141a17]"
           aria-label="Language / Idioma"
         >
-          <span className={lang === "en" ? "" : "opacity-40"}>EN</span> / <span className={lang === "es" ? "" : "opacity-40"}>ES</span>
+          <span className={lang === "en" ? "" : "opacity-35"}>EN</span>
+          <span className="mx-0.5 opacity-25">/</span>
+          <span className={lang === "es" ? "" : "opacity-35"}>ES</span>
         </button>
-        <button onClick={() => setDark(!dark)} aria-label={t.dark} aria-pressed={dark} className="flex size-11 items-center justify-center rounded-full bg-white ring-1 ring-ink/10 dark:bg-neutral-800 dark:ring-0">
-          {dark ? <Sun size={20} /> : <Moon size={20} />}
+        <button
+          onClick={() => setDark(!dark)}
+          aria-label={t.dark}
+          aria-pressed={dark}
+          className="flex size-9 items-center justify-center rounded-full border border-ink/[0.08] bg-white transition-all duration-150 hover:border-ink/20 active:scale-95 dark:border-white/[0.08] dark:bg-[#141a17]"
+        >
+          {dark ? <Sun size={16} /> : <Moon size={16} />}
         </button>
-        <button onClick={() => setAdding(true)} aria-label={t.addCustom} className="flex size-11 items-center justify-center rounded-full bg-ink text-white dark:bg-tag dark:text-ink">
-          <Plus size={22} />
+        <button
+          onClick={() => setAdding(true)}
+          aria-label={t.addCustom}
+          className="flex size-9 items-center justify-center rounded-full bg-ink text-white shadow-sm transition-all duration-150 hover:bg-ink/90 active:scale-95 dark:bg-tag dark:text-ink"
+        >
+          <Plus size={18} strokeWidth={2.5} />
         </button>
       </header>
 
       {offline && (
-        <p className="flex items-center justify-center gap-2 bg-neutral-800 py-1.5 text-sm font-semibold text-white">
-          <WifiOff size={16} aria-hidden /> {t.offline}
+        <p className="flex items-center justify-center gap-2 bg-neutral-900 py-1.5 text-xs font-semibold text-white">
+          <WifiOff size={14} aria-hidden /> {t.offline}
         </p>
       )}
 
       {view === "deals" ? (
-        <main>
+        <main key="deals" className="animate-view-in">
           <InstallTip t={t} />
 
-          <div className="px-4 pt-3">
-            <div className="relative flex items-center">
-              <Search size={18} className="pointer-events-none absolute left-3.5 text-ink/45 dark:text-neutral-400" aria-hidden />
+          {/* Unified minimal search + live refresh */}
+          <div className="flex items-center gap-2 px-4 pt-3.5">
+            <div className="relative flex flex-1 items-center">
+              <Search size={16} className="pointer-events-none absolute left-3.5 text-ink/40 dark:text-neutral-500" aria-hidden />
               <input
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder={t.searchPlaceholder}
-                className="min-h-11 w-full rounded-2xl bg-white py-2 pr-10 pl-10 text-sm font-medium ring-1 ring-ink/10 placeholder:text-ink/45 dark:bg-neutral-900 dark:ring-neutral-800 dark:placeholder:text-neutral-500"
+                className="min-h-10 w-full rounded-xl border border-ink/[0.08] bg-white py-2 pr-9 pl-9 text-sm font-medium transition-all duration-150 placeholder:text-ink/40 focus:border-ink/25 focus:outline-none dark:border-white/[0.08] dark:bg-[#141a17] dark:placeholder:text-neutral-500 dark:focus:border-white/25"
               />
               {query && (
                 <button
                   type="button"
                   onClick={() => setQuery("")}
                   aria-label={t.clearSearch}
-                  className="absolute right-1 flex size-9 items-center justify-center rounded-full text-ink/50 dark:text-neutral-400"
+                  className="absolute right-1 flex size-8 items-center justify-center rounded-full text-ink/45 transition-colors hover:text-ink dark:text-neutral-400"
                 >
-                  <X size={16} />
+                  <X size={15} />
                 </button>
               )}
             </div>
-          </div>
-
-          <nav aria-label={t.store} className="flex gap-2 overflow-x-auto px-4 pt-3 [scrollbar-width:none]">
-            <button onClick={() => setStore("all")} className={pill(store === "all")}>
-              {t.all} <span className="opacity-60">{filtered.length}</span>
-            </button>
-            {STORES.map((s) => (
-              <button key={s} onClick={() => setStore(s)} className={pill(store === s)}>
-                {STORE_NAMES[s]} <span className="opacity-60">{filtered.filter((d) => d.store === s).length}</span>
-              </button>
-            ))}
-          </nav>
-
-          {store !== "all" && (
-            <div className="px-4 pt-2">
-              <a
-                href={STORE_COUPON_URLS[store]}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-10 items-center gap-1.5 rounded-xl bg-white px-3.5 text-sm font-bold text-digital ring-1 ring-ink/10 hover:underline dark:bg-neutral-900 dark:text-blue-400 dark:ring-neutral-800"
-              >
-                {t.clipAtStore(STORE_NAMES[store])}
-                <ExternalLink size={14} aria-hidden />
-              </a>
-            </div>
-          )}
-
-          <div className="flex gap-2 overflow-x-auto px-4 pt-2 [scrollbar-width:none]">
-            {QUICK.map((q) => (
-              <button key={q} onClick={() => toggleQuick(q)} aria-pressed={quick.includes(q)} className={pill(quick.includes(q))}>
-                {t[q]}
-              </button>
-            ))}
-            {CATEGORIES.map((c) => (
-              <button key={c} onClick={() => setCategory(category === c ? null : c)} aria-pressed={category === c} className={pill(category === c)}>
-                {t[c]}
-              </button>
-            ))}
-          </div>
-
-          <div className="flex flex-wrap items-center justify-between gap-2 px-4 pt-2">
             <button
               type="button"
               onClick={findLiveDeals}
               disabled={findingLive || offline}
-              className="inline-flex min-h-10 items-center gap-1.5 rounded-xl bg-white px-3 text-sm font-bold text-price ring-1 ring-price/25 disabled:opacity-45 dark:bg-neutral-900 dark:text-emerald-400 dark:ring-emerald-800"
+              aria-label={t.findLive}
+              title={t.findLive}
+              className="inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-xl border border-price/20 bg-white px-3 text-xs font-bold text-price transition-all duration-150 hover:bg-price/5 active:scale-95 disabled:opacity-45 dark:border-emerald-500/25 dark:bg-[#141a17] dark:text-emerald-400"
             >
-              <RefreshCw size={15} className={findingLive ? "animate-spin" : ""} aria-hidden />
-              {findingLive ? t.findingLive : t.findLive}
+              <RefreshCw size={14} className={findingLive ? "animate-spin" : ""} aria-hidden />
+              <span className="hidden sm:inline">{findingLive ? t.findingLive : t.findLive}</span>
             </button>
-            <label className="flex items-center gap-2 text-sm font-semibold text-ink/70 dark:text-neutral-400">
-              {t.sortBy}
-              <select value={sort} onChange={(e) => setSort(e.target.value as Sort)} className="rounded-lg bg-white px-2 py-1.5 ring-1 ring-ink/10 dark:bg-neutral-900 dark:ring-neutral-800">
-                {(Object.keys(SORTS) as Sort[]).map((s) => (
-                  <option key={s} value={s}>
-                    {t[s]}
-                  </option>
-                ))}
-              </select>
-            </label>
           </div>
 
-          {liveStatus && (
-            <p role="status" className="mx-4 mt-2 rounded-xl bg-emerald-50 px-3 py-2 text-sm font-semibold text-emerald-900 ring-1 ring-emerald-200 dark:bg-emerald-950/60 dark:text-emerald-200 dark:ring-emerald-900">
-              {liveStatus}
-            </p>
+          {/* Store strip with minimal vector marks */}
+          <nav aria-label={t.store} className="flex gap-1.5 overflow-x-auto px-4 pt-3 [scrollbar-width:none]">
+            <button onClick={() => setStore("all")} className={pill(store === "all")}>
+              {t.all} <span className="opacity-55">{filtered.length}</span>
+            </button>
+            {STORES.map((s) => (
+              <button key={s} onClick={() => setStore(s)} className={pill(store === s)}>
+                <StoreMark store={s} size={14} />
+                <span>{STORE_NAMES[s]}</span>
+                <span className="opacity-55">{filtered.filter((d) => d.store === s).length}</span>
+              </button>
+            ))}
+          </nav>
+
+          {/* Compact filter + sort bar */}
+          <div className="flex items-center gap-2 px-4 pt-2.5">
+            <div className="flex flex-1 gap-1.5 overflow-x-auto [scrollbar-width:none]">
+              {QUICK.map((q) => (
+                <button key={q} onClick={() => toggleQuick(q)} aria-pressed={quick.includes(q)} className={pill(quick.includes(q))}>
+                  {t[q]}
+                </button>
+              ))}
+              {CATEGORIES.map((c) => (
+                <button key={c} onClick={() => setCategory(category === c ? null : c)} aria-pressed={category === c} className={pill(category === c)}>
+                  {t[c]}
+                </button>
+              ))}
+            </div>
+            <select
+              aria-label={t.sortBy}
+              value={sort}
+              onChange={(e) => setSort(e.target.value as Sort)}
+              className="min-h-9 shrink-0 rounded-full border border-ink/[0.08] bg-white px-2.5 text-xs font-bold text-ink/75 transition-colors hover:border-ink/20 dark:border-white/[0.08] dark:bg-[#141a17] dark:text-neutral-300"
+            >
+              {(Object.keys(SORTS) as Sort[]).map((s) => (
+                <option key={s} value={s}>
+                  {t[s]}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          {store !== "all" && (
+            <div className="animate-view-in px-4 pt-2.5">
+              <a
+                href={STORE_COUPON_URLS[store]}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-digital transition-opacity hover:opacity-80 dark:text-blue-400"
+              >
+                <StoreMark store={store} size={14} />
+                {t.clipAtStore(STORE_NAMES[store])}
+                <ExternalLink size={12} aria-hidden />
+              </a>
+            </div>
           )}
 
           <div className="space-y-3 p-4">
             {loadingDeals && all.length === 0 ? (
-              <p className="py-16 text-center text-ink/60 dark:text-neutral-400">{t.loadingDeals}</p>
+              <div className="space-y-3">
+                {[0, 1, 2].map((n) => (
+                  <div key={n} className="h-36 animate-pulse rounded-2xl bg-white/70 dark:bg-[#141a17]" />
+                ))}
+              </div>
             ) : (
               <>
-                {shown.map((d) => (
+                {shown.map((d, i) => (
                   <DealCard
                     key={d.id}
                     deal={d}
@@ -306,19 +332,20 @@ export default function App() {
                     inTrip={!!trip[d.id]}
                     onToggle={() => toggleTrip(d)}
                     onDelete={d.custom ? () => deleteCustom(d.id) : undefined}
+                    index={i}
                   />
                 ))}
-                {!loadingDeals && shown.length === 0 && <p className="py-16 text-center text-ink/60 dark:text-neutral-400">{t.noDeals}</p>}
+                {!loadingDeals && shown.length === 0 && <p className="py-16 text-center text-sm text-ink/55 dark:text-neutral-400">{t.noDeals}</p>}
               </>
             )}
           </div>
         </main>
       ) : view === "wallet" ? (
-        <main>
+        <main key="wallet" className="animate-view-in">
           <WalletView coupons={coupons} setCoupons={setCoupons} history={history} t={t} />
         </main>
       ) : (
-        <main>
+        <main key="trip" className="animate-view-in">
           <TripView
             trip={trip}
             setTrip={setTrip}
@@ -334,21 +361,38 @@ export default function App() {
         </main>
       )}
 
-      <nav className="fixed inset-x-0 bottom-0 z-30 mx-auto grid max-w-xl grid-cols-3 border-t border-ink/10 bg-white pb-[env(safe-area-inset-bottom)] dark:border-neutral-800 dark:bg-[#0e1411]">
+      {liveStatus && (
+        <div
+          role="status"
+          className="animate-toast fixed inset-x-0 bottom-[calc(5rem+env(safe-area-inset-bottom))] z-40 mx-auto w-fit rounded-full bg-ink px-4 py-2 text-xs font-bold text-white shadow-lg dark:bg-tag dark:text-ink"
+        >
+          {liveStatus}
+        </div>
+      )}
+
+      <nav className="fixed inset-x-0 bottom-0 z-30 mx-auto grid max-w-xl grid-cols-3 border-t border-ink/[0.07] bg-white/85 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl dark:border-white/[0.08] dark:bg-[#0b0f0d]/85">
         {VIEWS.map(({ id, icon: Icon }) => {
+          const active = view === id;
           const count = id === "trip" ? tripCount : id === "wallet" ? coupons.length : 0;
           return (
             <button
               key={id}
               onClick={() => setView(id)}
-              aria-current={view === id ? "page" : undefined}
-              className={`relative flex h-16 flex-col items-center justify-center gap-0.5 text-sm font-bold ${view === id ? "text-ink dark:text-tag" : "text-ink/50 dark:text-neutral-500"}`}
+              aria-current={active ? "page" : undefined}
+              className={`relative flex h-16 flex-col items-center justify-center gap-1 text-xs font-bold transition-colors duration-150 active:scale-95 ${
+                active ? "text-ink dark:text-tag" : "text-ink/45 hover:text-ink/75 dark:text-neutral-500 dark:hover:text-neutral-300"
+              }`}
             >
-              {view === id && <span className="absolute top-0 h-1 w-10 rounded-b-full bg-tag" aria-hidden />}
-              <Icon size={22} aria-hidden />
-              <span>
+              <span
+                className={`flex items-center justify-center rounded-full px-3 py-1 transition-all duration-200 ${
+                  active ? "bg-tag/90 text-ink dark:bg-tag/20 dark:text-tag" : ""
+                }`}
+              >
+                <Icon size={19} strokeWidth={active ? 2.4 : 2} aria-hidden />
+              </span>
+              <span className="flex items-center gap-1">
                 {id === "deals" ? t.deals : id === "wallet" ? t.wallet : t.trip}
-                {count > 0 && <span className="ml-1 rounded-full bg-tag px-1.5 text-xs text-ink">{count}</span>}
+                {count > 0 && <span className="rounded-full bg-ink px-1.5 py-0.2 text-[10px] text-white dark:bg-tag dark:text-ink">{count}</span>}
               </span>
             </button>
           );
