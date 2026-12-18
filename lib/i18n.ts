@@ -113,7 +113,8 @@ const en = {
   install: "Install StackSmart: tap Share, then “Add to Home Screen”.",
   installBtn: "Install",
   dismiss: "Dismiss",
-  disclaimer: "Deals are summarized from public coupon sources for personal convenience. Prices, digital coupons, and store policies vary by location and may change without notice. Not affiliated with any listed retailer.",
+  disclaimer:
+    "Deals are summarized from public coupon sources for personal convenience. Prices, digital coupons, and store policies vary by location and may change without notice. Not affiliated with any listed retailer. Some rebate links may earn a referral bonus at no cost to you.",
   offline: "Offline: showing saved deals",
   dark: "Dark mode",
   shareTitle: (store: string) => `StackSmart · ${store} trip`,
@@ -255,7 +256,8 @@ const es: Dict = {
   install: "Instala StackSmart: toca Compartir y luego “Agregar a inicio”.",
   installBtn: "Instalar",
   dismiss: "Cerrar",
-  disclaimer: "Las ofertas se resumen de fuentes públicas de cupones para tu comodidad. Los precios, cupones digitales y políticas de cada tienda varían según el lugar y pueden cambiar sin aviso. No estamos afiliados con ninguna de las tiendas.",
+  disclaimer:
+    "Las ofertas se resumen de fuentes públicas de cupones para tu comodidad. Los precios, cupones digitales y políticas de cada tienda varían según el lugar y pueden cambiar sin aviso. No estamos afiliados con ninguna de las tiendas. Algunos enlaces de reembolso pueden generar un bono de referido sin costo adicional para ti.",
   offline: "Sin conexión: mostrando ofertas guardadas",
   dark: "Modo oscuro",
   shareTitle: (store) => `StackSmart · Viaje a ${store}`,
