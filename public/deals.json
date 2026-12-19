@@ -2533,21 +2533,19 @@
       "es": "Productos para incontinencia Always Discreet"
     },
     "size": {
-      "en": "Always Discreet Underwear, Always Discreet Maxi Protect Underwear (26 ct)",
-      "es": "Always Discreet Underwear, Always Discreet Maxi Protect Underwear (26 unidades)"
+      "en": "Underwear (26 ct)",
+      "es": "Ropa interior (26 unidades)"
     },
     "steps": {
       "en": [
-        "Buy 2 Always Discreet products priced at $23.49 each",
-        "Spend $30 or more to qualify for the reward",
-        "Pay at the register",
-        "Receive $5 Walgreens Cash"
+        "Buy 2 Always Discreet Maxi Protect Underwear (26 ct) at $23.49 each",
+        "Pay $46.98 at the register",
+        "Receive $5 Walgreens Cash for spending $30 or more"
       ],
       "es": [
-        "Compra 2 productos Always Discreet a $23.49 cada uno",
-        "Gasta $30 o más para calificar para la recompensa",
-        "Paga en la caja",
-        "Recibe $5 en Walgreens Cash"
+        "Compra 2 paquetes de ropa interior Always Discreet Maxi Protect (26 unidades) a $23.49 cada uno",
+        "Paga $46.98 en la caja",
+        "Recibe $5 en Walgreens Cash por gastar $30 o más"
       ]
     },
     "retail_price": 46.98,
@@ -2558,10 +2556,10 @@
     "net_cost": 41.98,
     "is_digital_only": false,
     "requires_app": false,
-    "expires_at": "2026-12-26",
+    "expires_at": "2026-12-19",
     "added_at": "2026-12-19",
     "needs_review": true,
-    "source_url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
+    "source_url": "https://www.southernsavers.com/walgreens-ad-coupons-12-13-12-19/"
   },
   {
     "id": "walgreens-advil-ibuprofen-tablets",
@@ -2837,5 +2835,42 @@
     "added_at": "2026-12-19",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20558001-4-99-ac-walgreens-pick-up-gold-bond-lotion-vanilla-dream-14-0-oz-or-cherry-crush?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walmart-yaya-toddler-my-first-travel-tumblers",
+    "store": "walmart",
+    "category": "household",
+    "title": {
+      "en": "YAYA Toddler My First Travel Tumblers",
+      "es": "Vasos de viaje para niños pequeños YAYA My First"
+    },
+    "size": {
+      "en": "Christmas styles",
+      "es": "estilos navideños"
+    },
+    "steps": {
+      "en": [
+        "Purchase one YAYA Toddler My First Travel Tumbler for $11.97",
+        "Scan your Walmart app at checkout",
+        "Receive $1 Walmart Cash"
+      ],
+      "es": [
+        "Compra un vaso de viaje para niños pequeños YAYA My First por $11.97",
+        "Escanea tu aplicación de Walmart al pagar",
+        "Recibe $1 en Walmart Cash"
+      ]
+    },
+    "retail_price": 11.97,
+    "coupons_total": 0,
+    "oop_cost": 11.97,
+    "rewards_back": 1,
+    "rewards_type": "Walmart Cash",
+    "net_cost": 10.97,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-20",
+    "added_at": "2026-12-19",
+    "needs_review": true,
+    "source_url": "https://hip2save.com/deals/yaya-tumblers/"
   }
 ]
