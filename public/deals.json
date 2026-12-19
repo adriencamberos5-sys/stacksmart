@@ -799,18 +799,18 @@
       "es": "Pasta dental Colgate Optic White Advanced o Total"
     },
     "size": {
-      "en": "3.2 oz or 3 oz",
-      "es": "3.2 oz o 3 oz"
+      "en": "3 oz or larger",
+      "es": "3 oz o más grande"
     },
     "steps": {
       "en": [
-        "Clip the $6 off 2 digital coupon in the CVS app",
+        "Clip the $6 off 2 Colgate digital coupon in the CVS app",
         "Buy 2 Colgate Optic White Advanced or Total toothpastes for $5.99 each",
         "Pay $5.98 at the register",
         "Receive $5 ExtraBucks"
       ],
       "es": [
-        "Corta el cupón digital de $6 de descuento en 2 en la aplicación de CVS",
+        "Recorta el cupón digital de $6 en 2 Colgate en la aplicación de CVS",
         "Compra 2 pastas dentales Colgate Optic White Advanced o Total por $5.99 cada una",
         "Paga $5.98 en la caja",
         "Recibe $5 en ExtraBucks"
@@ -824,10 +824,10 @@
     "net_cost": 0.98,
     "is_digital_only": true,
     "requires_app": true,
-    "expires_at": "2026-12-19",
-    "added_at": "2026-12-18",
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-19",
     "needs_review": true,
-    "source_url": "https://www.iheartcvs.com/2026/12/1213-1219.html"
+    "source_url": "https://www.iheartcvs.com/2026/12/1213-1226.html"
   },
   {
     "id": "cvs-crest-or-oral-b-dental-care",
@@ -874,22 +874,22 @@
     "category": "personal",
     "title": {
       "en": "Schick or Skintimate Disposable Razors",
-      "es": "Rasuradoras desechables Schick o Skintimate"
+      "es": "Rastrillos desechables Schick o Skintimate"
     },
     "size": {
-      "en": "4-12 ct",
-      "es": "4-12 unidades"
+      "en": "4 ct or 12 ct",
+      "es": "4 unidades o 12 unidades"
     },
     "steps": {
       "en": [
-        "Clip the $3 digital coupon in the CVS app",
-        "Buy 2 Schick or Skintimate disposable razors for $14 total",
+        "Clip the $3 off Schick/Skintimate digital coupon in the CVS app",
+        "Buy 2 packs of Schick or Skintimate disposable razors for $14 total",
         "Pay $11 at the register",
         "Receive $4 ExtraBucks"
       ],
       "es": [
-        "Corta el cupón digital de $3 en la aplicación de CVS",
-        "Compra 2 rasuradoras desechables Schick o Skintimate por $14 en total",
+        "Recorta el cupón digital de $3 para Schick/Skintimate en la aplicación de CVS",
+        "Compra 2 paquetes de rastrillos desechables Schick o Skintimate por $14 en total",
         "Paga $11 en la caja",
         "Recibe $4 en ExtraBucks"
       ]
@@ -903,9 +903,9 @@
     "is_digital_only": true,
     "requires_app": true,
     "expires_at": "2026-12-26",
-    "added_at": "2026-12-18",
+    "added_at": "2026-12-19",
     "needs_review": true,
-    "source_url": "https://www.iheartcvs.com/2026/12/1213-1219.html"
+    "source_url": "https://www.iheartcvs.com/2026/12/1213-1226.html"
   },
   {
     "id": "cvs-the-creme-shop-cosmetics",
@@ -1058,45 +1058,6 @@
     "added_at": "2026-12-18",
     "needs_review": true,
     "source_url": "https://www.livingrichwithcoupons.com/2026/12/get-12-poppi-prebiotic-soda-mini-cans-for-free-at-target-reg-1-each-just-use-your-phone-fetch.html"
-  },
-  {
-    "id": "walgreens-5-free-4x6-photo-prints",
-    "store": "walgreens",
-    "category": "personal",
-    "title": {
-      "en": "5 Free 4x6 Photo Prints",
-      "es": "5 impresiones de fotos 4x6 gratis"
-    },
-    "size": {
-      "en": "4x6",
-      "es": "4x6"
-    },
-    "steps": {
-      "en": [
-        "Go to Walgreens.com",
-        "Add 5 4x6 photo prints to your cart",
-        "Use promo code GET5 at checkout",
-        "Select free same-day store pickup"
-      ],
-      "es": [
-        "Ve a Walgreens.com",
-        "Agrega 5 impresiones de fotos 4x6 a tu carrito",
-        "Usa el código promocional GET5 al pagar",
-        "Selecciona la opción de recoger en tienda gratis el mismo día"
-      ]
-    },
-    "retail_price": 1.95,
-    "coupons_total": 1.95,
-    "oop_cost": 0,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 0,
-    "is_digital_only": true,
-    "requires_app": false,
-    "expires_at": "2026-12-18",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://hip2save.com/deals/walgreens-photo-prints/"
   },
   {
     "id": "cvs-secret-deodorant",
@@ -2562,5 +2523,313 @@
     "added_at": "2026-12-18",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20556096-great-value-french-fried-onions-salad-topping-6-oz-resealable-bag-more-1-walmart-free-pickup-or-delivery-with-walmart-35-order?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-always-discreet-incontinence-products",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Always Discreet Incontinence Products",
+      "es": "Productos para incontinencia Always Discreet"
+    },
+    "size": {
+      "en": "Underwear (26 ct)",
+      "es": "Ropa interior (26 unidades)"
+    },
+    "steps": {
+      "en": [
+        "Buy 2 Always Discreet Maxi Protect Underwear (26 ct) at $23.49 each",
+        "Pay $46.98 at the register",
+        "Receive $5 Walgreens Cash for spending $30 or more"
+      ],
+      "es": [
+        "Compra 2 paquetes de ropa interior Always Discreet Maxi Protect (26 unidades) a $23.49 cada uno",
+        "Paga $46.98 en la caja",
+        "Recibe $5 en Walgreens Cash por gastar $30 o más"
+      ]
+    },
+    "retail_price": 46.98,
+    "coupons_total": 0,
+    "oop_cost": 46.98,
+    "rewards_back": 5,
+    "rewards_type": "Walgreens Cash",
+    "net_cost": 41.98,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-19",
+    "added_at": "2026-12-19",
+    "needs_review": true,
+    "source_url": "https://www.southernsavers.com/walgreens-ad-coupons-12-13-12-19/"
+  },
+  {
+    "id": "walgreens-advil-ibuprofen-tablets",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Advil Ibuprofen Tablets",
+      "es": "Tabletas de ibuprofeno Advil"
+    },
+    "size": {
+      "en": "200 mg, 50 count",
+      "es": "200 mg, 50 unidades"
+    },
+    "steps": {
+      "en": [
+        "Add Advil 50 count to cart for pickup",
+        "Clip the $3.50 digital manufacturer coupon",
+        "Apply promo code MERRY20",
+        "Complete pickup order",
+        "Click the link in your email to claim the $3.50 Paypal rebate"
+      ],
+      "es": [
+        "Agrega Advil de 50 unidades al carrito para recoger en tienda",
+        "Aplica el cupón digital del fabricante de $3.50",
+        "Usa el código promocional MERRY20",
+        "Completa tu pedido de recolección",
+        "Haz clic en el enlace de tu correo electrónico para reclamar el reembolso de $3.50 por Paypal"
+      ]
+    },
+    "retail_price": 4.39,
+    "coupons_total": 3.5,
+    "oop_cost": 0.89,
+    "rewards_back": 3.5,
+    "rewards_type": "Paypal",
+    "net_cost": -2.61,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-19",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20557839-89c-walgreens-pu-ac-s-and-3-50-paypal-rebate-advil-ibuprofen-pain-reliever-fever-reducer-tablets-200-mg-50-ea?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walmart-royal-purple-hmx-5w-20-high-mileage-motor-oil",
+    "store": "walmart",
+    "category": "household",
+    "title": {
+      "en": "Royal Purple HMX 5W-20 High Mileage Motor Oil",
+      "es": "Aceite de motor de alto kilometraje Royal Purple HMX 5W-20"
+    },
+    "size": {
+      "en": "5 Quarts",
+      "es": "5 cuartos"
+    },
+    "steps": {
+      "en": [
+        "Check the box on the product page to activate the offer",
+        "Purchase the 5 quart jug of Royal Purple HMX 5W-20 motor oil",
+        "Receive $10 in Walmart Cash"
+      ],
+      "es": [
+        "Marca la casilla en la página del producto para activar la oferta",
+        "Compra el galón de 5 cuartos de aceite de motor Royal Purple HMX 5W-20",
+        "Recibe $10 en Walmart Cash"
+      ]
+    },
+    "retail_price": 42.88,
+    "coupons_total": 0,
+    "oop_cost": 42.88,
+    "rewards_back": 10,
+    "rewards_type": "Walmart Cash",
+    "net_cost": 32.88,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-19",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20556921-as-low-as-42-88-10-walmart-cash-5-quart-jugs-royal-purple-synthetic-motor-oil-walmart?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+  },
+  {
+    "id": "walmart-royal-purple-high-performance-motor-oil-5w-30",
+    "store": "walmart",
+    "category": "household",
+    "title": {
+      "en": "Royal Purple High Performance Motor Oil 5W-30",
+      "es": "Aceite de motor de alto rendimiento Royal Purple 5W-30"
+    },
+    "size": {
+      "en": "5 Quarts",
+      "es": "5 cuartos"
+    },
+    "steps": {
+      "en": [
+        "Check the box on the product page to activate the offer",
+        "Purchase the 5 quart jug of Royal Purple High Performance Motor Oil 5W-30",
+        "Receive $10 in Walmart Cash"
+      ],
+      "es": [
+        "Marca la casilla en la página del producto para activar la oferta",
+        "Compra el galón de 5 cuartos de aceite de motor de alto rendimiento Royal Purple 5W-30",
+        "Recibe $10 en Walmart Cash"
+      ]
+    },
+    "retail_price": 46.97,
+    "coupons_total": 0,
+    "oop_cost": 46.97,
+    "rewards_back": 10,
+    "rewards_type": "Walmart Cash",
+    "net_cost": 36.97,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-19",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20556921-as-low-as-42-88-10-walmart-cash-5-quart-jugs-royal-purple-synthetic-motor-oil-walmart?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-aveeno-skin-relief-moisturizing-lotion",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Aveeno Skin Relief Moisturizing Lotion",
+      "es": "Loción hidratante Aveeno Skin Relief"
+    },
+    "size": {
+      "en": "18.0 fl oz",
+      "es": "18.0 onzas líquidas"
+    },
+    "steps": {
+      "en": [
+        "Clip the $1 off digital coupon in the Walgreens app",
+        "Find the Aveeno Skin Relief Moisturizing Lotion 18 oz in store",
+        "Purchase the item for $6.49 after coupon"
+      ],
+      "es": [
+        "Recorta el cupón digital de $1 en la aplicación de Walgreens",
+        "Busca la loción hidratante Aveeno Skin Relief de 18 oz en la tienda",
+        "Compra el producto por $6.49 después del cupón"
+      ]
+    },
+    "retail_price": 7.49,
+    "coupons_total": 1,
+    "oop_cost": 6.49,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 6.49,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-19",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20557749-6-49ac-clearance-walgreens-pick-up-10min-aveeno-skin-relief-moisturizing-lotion-for-very-dry-skin-fragrance-free-18-0-fl-oz?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-e-l-f-makeup-tools",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "E.L.F. Makeup Tools",
+      "es": "Herramientas de maquillaje E.L.F."
+    },
+    "size": {
+      "en": "$3 each",
+      "es": "$3 cada una"
+    },
+    "steps": {
+      "en": [
+        "Add two E.L.F. makeup tools priced at $3 each to your cart",
+        "Clip the $3 Paypal rebate offer in the app",
+        "Apply promo code MERRY20 at checkout",
+        "Complete your order for store pickup",
+        "Follow the emailed link after pickup to claim your $3 Paypal reward"
+      ],
+      "es": [
+        "Agrega dos herramientas de maquillaje E.L.F. de $3 cada una a tu carrito",
+        "Aplica el cupón de reembolso de $3 de Paypal en la aplicación",
+        "Usa el código promocional MERRY20 al pagar",
+        "Completa tu pedido para recoger en tienda",
+        "Sigue el enlace enviado por correo electrónico después de recoger para reclamar tu recompensa de $3 de Paypal"
+      ]
+    },
+    "retail_price": 6,
+    "coupons_total": 1.2,
+    "oop_cost": 4.8,
+    "rewards_back": 3,
+    "rewards_type": "Paypal",
+    "net_cost": 1.8,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-19",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20557893-2-4-80-ac-get-3-paypal-rebate-walgreens-pick-up-e-l-f-make-up-tools-priced-3-ea-10-pick-up-min?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-axe-men-s-body-wash",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Axe Men's Body Wash",
+      "es": "Gel de baño para hombre Axe"
+    },
+    "size": {
+      "en": "16oz",
+      "es": "16oz"
+    },
+    "steps": {
+      "en": [
+        "Add 2 Axe Body Wash 16oz to cart",
+        "Clip the $5/2 digital coupon",
+        "Apply promo code MERRY20 at checkout",
+        "Pay $3.19 total"
+      ],
+      "es": [
+        "Agrega 2 geles de baño Axe de 16oz al carrito",
+        "Aplica el cupón digital de $5/2",
+        "Usa el código promocional MERRY20 al pagar",
+        "Paga $3.19 en total"
+      ]
+    },
+    "retail_price": 11.98,
+    "coupons_total": 8.79,
+    "oop_cost": 3.19,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 3.19,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-19",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20558181-2-3-19-ac-pick-up-walgreens-axe-mens-body-wash-16oz-3-scent-options?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-gold-bond-lotion",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Gold Bond Lotion",
+      "es": "Loción Gold Bond"
+    },
+    "size": {
+      "en": "14.0 oz",
+      "es": "14.0 oz"
+    },
+    "steps": {
+      "en": [
+        "Add Gold Bond Lotion 14.0 oz to cart for store pickup",
+        "Clip the $7 off 1 digital coupon",
+        "Apply promo code MERRY20 at checkout",
+        "Pay $4.99 plus tax"
+      ],
+      "es": [
+        "Agrega la loción Gold Bond de 14.0 oz al carrito para recoger en tienda",
+        "Aplica el cupón digital de $7 de descuento en 1",
+        "Usa el código promocional MERRY20 al pagar",
+        "Paga $4.99 más impuestos"
+      ]
+    },
+    "retail_price": 12.99,
+    "coupons_total": 8,
+    "oop_cost": 4.99,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 4.99,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-19",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20558001-4-99-ac-walgreens-pick-up-gold-bond-lotion-vanilla-dream-14-0-oz-or-cherry-crush?utm_source=rss&utm_content=def&utm_medium=RSS2"
   }
 ]
