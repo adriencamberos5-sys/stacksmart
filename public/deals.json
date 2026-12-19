@@ -2533,19 +2533,21 @@
       "es": "Productos para incontinencia Always Discreet"
     },
     "size": {
-      "en": "Underwear (26 ct)",
-      "es": "Ropa interior (26 unidades)"
+      "en": "Always Discreet Underwear, Always Discreet Maxi Protect Underwear (26 ct)",
+      "es": "Always Discreet Underwear, Always Discreet Maxi Protect Underwear (26 unidades)"
     },
     "steps": {
       "en": [
-        "Buy 2 Always Discreet Maxi Protect Underwear (26 ct) at $23.49 each",
-        "Pay $46.98 at the register",
-        "Receive $5 Walgreens Cash for spending $30 or more"
+        "Buy 2 Always Discreet products priced at $23.49 each",
+        "Spend $30 or more to qualify for the reward",
+        "Pay at the register",
+        "Receive $5 Walgreens Cash"
       ],
       "es": [
-        "Compra 2 paquetes de ropa interior Always Discreet Maxi Protect (26 unidades) a $23.49 cada uno",
-        "Paga $46.98 en la caja",
-        "Recibe $5 en Walgreens Cash por gastar $30 o más"
+        "Compra 2 productos Always Discreet a $23.49 cada uno",
+        "Gasta $30 o más para calificar para la recompensa",
+        "Paga en la caja",
+        "Recibe $5 en Walgreens Cash"
       ]
     },
     "retail_price": 46.98,
@@ -2556,10 +2558,10 @@
     "net_cost": 41.98,
     "is_digital_only": false,
     "requires_app": false,
-    "expires_at": "2026-12-19",
+    "expires_at": "2026-12-26",
     "added_at": "2026-12-19",
     "needs_review": true,
-    "source_url": "https://www.southernsavers.com/walgreens-ad-coupons-12-13-12-19/"
+    "source_url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
   },
   {
     "id": "walgreens-advil-ibuprofen-tablets",
@@ -2872,5 +2874,44 @@
     "added_at": "2026-12-19",
     "needs_review": true,
     "source_url": "https://hip2save.com/deals/yaya-tumblers/"
+  },
+  {
+    "id": "walmart-kinder-chocolate-milk-chocolate-bar",
+    "store": "walmart",
+    "category": "food",
+    "title": {
+      "en": "Kinder Chocolate Milk Chocolate Bar",
+      "es": "Barra de chocolate con leche Kinder"
+    },
+    "size": {
+      "en": "1.8 oz",
+      "es": "1.8 oz"
+    },
+    "steps": {
+      "en": [
+        "Log in to your Walmart account",
+        "Clip the Walmart Cash offer for the Kinder Chocolate bar",
+        "Purchase the 1.8 oz bar for $1.27",
+        "Receive $1.27 back in Walmart Cash"
+      ],
+      "es": [
+        "Inicia sesión en tu cuenta de Walmart",
+        "Activa la oferta de Walmart Cash para la barra de chocolate Kinder",
+        "Compra la barra de 1.8 oz por $1.27",
+        "Recibe $1.27 de regreso en Walmart Cash"
+      ]
+    },
+    "retail_price": 1.27,
+    "coupons_total": 0,
+    "oop_cost": 1.27,
+    "rewards_back": 1.27,
+    "rewards_type": "Walmart Cash",
+    "net_cost": 0,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-19",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20560848-select-store-1-27-walmart-cash-kinder-chocolate-milk-chocolate-bar-1-8-oz-1-27?utm_source=rss&utm_content=def&utm_medium=RSS2"
   }
 ]
