@@ -2533,19 +2533,21 @@
       "es": "Productos para incontinencia Always Discreet"
     },
     "size": {
-      "en": "Underwear (26 ct)",
-      "es": "Ropa interior (26 unidades)"
+      "en": "Always Discreet Underwear, Always Discreet Maxi Protect Underwear (26 ct)",
+      "es": "Always Discreet Underwear, Always Discreet Maxi Protect Underwear (26 unidades)"
     },
     "steps": {
       "en": [
-        "Buy 2 Always Discreet Maxi Protect Underwear (26 ct) at $23.49 each",
-        "Pay $46.98 at the register",
-        "Receive $5 Walgreens Cash for spending $30 or more"
+        "Buy 2 Always Discreet products priced at $23.49 each",
+        "Spend $30 or more to qualify for the reward",
+        "Pay at the register",
+        "Receive $5 Walgreens Cash"
       ],
       "es": [
-        "Compra 2 paquetes de ropa interior Always Discreet Maxi Protect (26 unidades) a $23.49 cada uno",
-        "Paga $46.98 en la caja",
-        "Recibe $5 en Walgreens Cash por gastar $30 o más"
+        "Compra 2 productos Always Discreet a $23.49 cada uno",
+        "Gasta $30 o más para calificar para la recompensa",
+        "Paga en la caja",
+        "Recibe $5 en Walgreens Cash"
       ]
     },
     "retail_price": 46.98,
@@ -2556,10 +2558,10 @@
     "net_cost": 41.98,
     "is_digital_only": false,
     "requires_app": false,
-    "expires_at": "2026-12-19",
+    "expires_at": "2026-12-26",
     "added_at": "2026-12-19",
     "needs_review": true,
-    "source_url": "https://www.southernsavers.com/walgreens-ad-coupons-12-13-12-19/"
+    "source_url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
   },
   {
     "id": "walgreens-advil-ibuprofen-tablets",
@@ -2612,17 +2614,19 @@
     },
     "size": {
       "en": "5 Quarts",
-      "es": "5 cuartos"
+      "es": "5 cuartos de galón"
     },
     "steps": {
       "en": [
-        "Check the box on the product page to activate the offer",
-        "Purchase the 5 quart jug of Royal Purple HMX 5W-20 motor oil",
+        "Locate Royal Purple HMX 5W-20 High Mileage Motor Oil 5 quart jug at Walmart",
+        "Check the box on the product page in the app to activate the $10 Walmart Cash offer",
+        "Purchase the item for $42.88",
         "Receive $10 in Walmart Cash"
       ],
       "es": [
-        "Marca la casilla en la página del producto para activar la oferta",
-        "Compra el galón de 5 cuartos de aceite de motor Royal Purple HMX 5W-20",
+        "Busca el aceite de motor de alto kilometraje Royal Purple HMX 5W-20 de 5 cuartos en Walmart",
+        "Marca la casilla en la página del producto en la aplicación para activar la oferta de $10 en Walmart Cash",
+        "Compra el artículo por $42.88",
         "Recibe $10 en Walmart Cash"
       ]
     },
@@ -2637,7 +2641,7 @@
     "expires_at": "2026-12-26",
     "added_at": "2026-12-19",
     "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20556921-as-low-as-42-88-10-walmart-cash-5-quart-jugs-royal-purple-synthetic-motor-oil-walmart?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    "source_url": "https://slickdeals.net/f/20556921-as-low-as-42-88-10-walmart-cash-5-quart-jugs-royal-purple-synthetic-motor-oil-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
     "id": "walmart-royal-purple-high-performance-motor-oil-5w-30",
@@ -2649,17 +2653,19 @@
     },
     "size": {
       "en": "5 Quarts",
-      "es": "5 cuartos"
+      "es": "5 cuartos de galón"
     },
     "steps": {
       "en": [
-        "Check the box on the product page to activate the offer",
-        "Purchase the 5 quart jug of Royal Purple High Performance Motor Oil 5W-30",
+        "Locate Royal Purple High Performance Motor Oil 5W-30 5 quart jug at Walmart",
+        "Check the box on the product page in the app to activate the $10 Walmart Cash offer",
+        "Purchase the item for $46.97",
         "Receive $10 in Walmart Cash"
       ],
       "es": [
-        "Marca la casilla en la página del producto para activar la oferta",
-        "Compra el galón de 5 cuartos de aceite de motor de alto rendimiento Royal Purple 5W-30",
+        "Busca el aceite de motor de alto rendimiento Royal Purple 5W-30 de 5 cuartos en Walmart",
+        "Marca la casilla en la página del producto en la aplicación para activar la oferta de $10 en Walmart Cash",
+        "Compra el artículo por $46.97",
         "Recibe $10 en Walmart Cash"
       ]
     },
@@ -2674,7 +2680,7 @@
     "expires_at": "2026-12-26",
     "added_at": "2026-12-19",
     "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20556921-as-low-as-42-88-10-walmart-cash-5-quart-jugs-royal-purple-synthetic-motor-oil-walmart?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    "source_url": "https://slickdeals.net/f/20556921-as-low-as-42-88-10-walmart-cash-5-quart-jugs-royal-purple-synthetic-motor-oil-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
     "id": "walgreens-aveeno-skin-relief-moisturizing-lotion",
