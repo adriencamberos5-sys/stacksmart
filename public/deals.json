@@ -1111,37 +1111,39 @@
     "store": "cvs",
     "category": "personal",
     "title": {
-      "en": "L’Oreal Elvive Shampoo or Conditioner",
-      "es": "Shampoo o Acondicionador L’Oreal Elvive"
+      "en": "L'Oreal Elvive Shampoo or Conditioner",
+      "es": "Shampoo o acondicionador L'Oreal Elvive"
     },
     "size": {
-      "en": "12.6 Oz",
-      "es": "12.6 onzas"
+      "en": "standard size",
+      "es": "tamaño estándar"
     },
     "steps": {
       "en": [
-        "Buy 2 L’Oreal Elvive Shampoo or Conditioner 12.6 Oz at $5.49 each",
-        "Pay $10.98 at the register",
-        "Receive $3 ExtraBucks"
+        "Clip the $3/2 digital coupon in the CVS app.",
+        "Buy 2 L'Oreal Elvive Shampoo or Conditioner products.",
+        "Pay at the register.",
+        "Receive $3 ExtraBucks."
       ],
       "es": [
-        "Compra 2 Shampoo o Acondicionador L’Oreal Elvive de 12.6 onzas a $5.49 cada uno",
-        "Paga $10.98 en la caja",
-        "Recibe $3 en ExtraBucks"
+        "Recorta el cupón digital de $3/2 en la aplicación de CVS.",
+        "Compra 2 productos de shampoo o acondicionador L'Oreal Elvive.",
+        "Paga en la caja.",
+        "Recibe $3 en ExtraBucks."
       ]
     },
     "retail_price": 10.98,
-    "coupons_total": 0,
-    "oop_cost": 10.98,
+    "coupons_total": 3,
+    "oop_cost": 7.98,
     "rewards_back": 3,
     "rewards_type": "ExtraBucks",
-    "net_cost": 7.98,
-    "is_digital_only": false,
-    "requires_app": false,
+    "net_cost": 4.98,
+    "is_digital_only": true,
+    "requires_app": true,
     "expires_at": "2026-12-26",
-    "added_at": "2026-12-18",
+    "added_at": "2026-12-20",
     "needs_review": true,
-    "source_url": "https://www.southernsavers.com/1-09-loreal-elvive-haircare-at-cvs/"
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/loreal-elvive-shampoo-conditioner-only-2-49-each-at-cvs-reg-7-69-just-use-your-phone.html"
   },
   {
     "id": "cvs-neutrogena-makeup-remover-cleansing-towelettes",
@@ -2835,5 +2837,278 @@
     "added_at": "2026-12-20",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20562627-walgreens-trash-bags-4-8-gallon-various-3-for-4-79-1-60-each?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walmart-kinder-chocolate-bar",
+    "store": "walmart",
+    "category": "food",
+    "title": {
+      "en": "Kinder Chocolate Bar",
+      "es": "Barra de chocolate Kinder"
+    },
+    "size": {
+      "en": "1.8oz",
+      "es": "1.8 onzas"
+    },
+    "steps": {
+      "en": [
+        "Clip the Walmart Cash offer in the Walmart app.",
+        "Purchase one Kinder Chocolate 1.8oz bar for $1.27.",
+        "Scan your Walmart app at checkout to receive $1.27 back."
+      ],
+      "es": [
+        "Activa la oferta de Walmart Cash en la aplicación de Walmart.",
+        "Compra una barra de chocolate Kinder de 1.8 onzas por $1.27.",
+        "Escanea tu aplicación de Walmart al pagar para recibir $1.27 de reembolso."
+      ]
+    },
+    "retail_price": 1.27,
+    "coupons_total": 0,
+    "oop_cost": 1.27,
+    "rewards_back": 1.27,
+    "rewards_type": "Walmart Cash",
+    "net_cost": 0,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-27",
+    "added_at": "2026-12-20",
+    "needs_review": true,
+    "source_url": "https://hip2save.com/deals/kinder-chocolate/"
+  },
+  {
+    "id": "walgreens-pepsi-products-12pk-12oz-cans",
+    "store": "walgreens",
+    "category": "food",
+    "title": {
+      "en": "Pepsi Products 12pk 12oz cans",
+      "es": "Productos Pepsi latas de 12oz paquete de 12"
+    },
+    "size": {
+      "en": "12pk 12oz cans",
+      "es": "paquete de 12 latas de 12oz"
+    },
+    "steps": {
+      "en": [
+        "Clip the $3/4 digital coupon in the Walgreens app",
+        "Add 4 Pepsi products to your cart",
+        "Pay $16.99 at checkout"
+      ],
+      "es": [
+        "Recorta el cupón digital de $3/4 en la aplicación de Walgreens",
+        "Agrega 4 productos Pepsi a tu carrito",
+        "Paga $16.99 al finalizar la compra"
+      ]
+    },
+    "retail_price": 19.99,
+    "coupons_total": 3,
+    "oop_cost": 16.99,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 16.99,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-27",
+    "added_at": "2026-12-20",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20563182-17-four-x-pepsi-family-12pk-12oz-cans-free-pick-up-walgreens-ac-4-25-ea?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "target-target-beauty-gift-sets-bogo-half-off-byoma-bubble-more",
+    "store": "target",
+    "category": "personal",
+    "title": {
+      "en": "Target Beauty Gift Sets BOGO Half Off! Byoma, Bubble, & MORE",
+      "es": "Target Beauty Gift Sets BOGO Half Off! Byoma, Bubble, & MORE"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "I have been waiting for these Target Beauty Gift Sets to go on sale!! There are some amazing Target deals that you won’t want to miss out on! These make great stocking stuffers, gifts for your teen or friend or a treat for yourself. I buy a few as hostess gifts too!",
+        "Target has Beauty Gift Sets Buy 1, Get 1 Half Off, and they make awesome gifts for the Holidays! I am seeing haircare, makeup, and skincare from some of my all-time favorite brands! Don’t forget to use your Target REDcard to save an additional 5% off.",
+        "Get the popular Byoma Lab Kit for $15 in the BOGO 50% off sale!"
+      ],
+      "es": [
+        "I have been waiting for these Target Beauty Gift Sets to go on sale!! There are some amazing Target deals that you won’t want to miss out on! These make great stocking stuffers, gifts for your teen or friend or a treat for yourself. I buy a few as hostess gifts too!",
+        "Target has Beauty Gift Sets Buy 1, Get 1 Half Off, and they make awesome gifts for the Holidays! I am seeing haircare, makeup, and skincare from some of my all-time favorite brands! Don’t forget to use your Target REDcard to save an additional 5% off.",
+        "Get the popular Byoma Lab Kit for $15 in the BOGO 50% off sale!"
+      ]
+    },
+    "retail_price": 40,
+    "coupons_total": 10,
+    "oop_cost": 30,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 30,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-27",
+    "added_at": "2026-12-20",
+    "needs_review": true,
+    "source_url": "https://www.passionforsavings.com/online/target-beauty-gift-sets/"
+  },
+  {
+    "id": "walgreens-charmin-ultra-strong-or-soft-12-mega-rolls",
+    "store": "walgreens",
+    "category": "household",
+    "title": {
+      "en": "Charmin Ultra Strong or Soft 12 Mega Rolls",
+      "es": "Charmin Ultra Strong o Soft 12 Mega Rollos"
+    },
+    "size": {
+      "en": "12 Mega Rolls",
+      "es": "12 Mega Rollos"
+    },
+    "steps": {
+      "en": [
+        "Add 3 packs of Charmin Ultra Strong or Soft 12 Mega rolls to your cart",
+        "Add a small filler item to reach a $50 subtotal",
+        "Select store pickup for your order",
+        "Pay $51.73 at checkout",
+        "Receive $25 in Walgreens Cash",
+        "Submit your receipt for the $15 P&G Visa rebate"
+      ],
+      "es": [
+        "Agrega 3 paquetes de Charmin Ultra Strong o Soft de 12 Mega rollos a tu carrito",
+        "Agrega un artículo pequeño de relleno para alcanzar un subtotal de $50",
+        "Selecciona retiro en tienda para tu pedido",
+        "Paga $51.73 al finalizar la compra",
+        "Recibe $25 en Walgreens Cash",
+        "Envía tu recibo para el reembolso de $15 Visa de P&G"
+      ]
+    },
+    "retail_price": 51.73,
+    "coupons_total": 0,
+    "oop_cost": 51.73,
+    "rewards_back": 40,
+    "rewards_type": "Walgreens Cash and P&G Rebate",
+    "net_cost": 11.73,
+    "is_digital_only": false,
+    "requires_app": true,
+    "expires_at": "2026-12-27",
+    "added_at": "2026-12-20",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20563095-51-73-walgreens-pick-up-earn-25-wags-cash-and-15-p-g-rebate-3-x-charmin-ultra-strong-or-soft-12-mega-72-rolls-filler?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-crest-or-oral-b-dental-care",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Crest or Oral-B Dental Care",
+      "es": "Cuidado dental Crest u Oral-B"
+    },
+    "size": {
+      "en": "Select varieties",
+      "es": "Variedades seleccionadas"
+    },
+    "steps": {
+      "en": [
+        "Clip the digital coupon in the Walgreens app",
+        "Buy 3 select Crest or Oral-B products priced at $4 each",
+        "Pay $7 at the register",
+        "Receive $6 Register Rewards"
+      ],
+      "es": [
+        "Aplica el cupón digital en la aplicación de Walgreens",
+        "Compra 3 productos Crest u Oral-B seleccionados a $4 cada uno",
+        "Paga $7 en la caja",
+        "Recibe $6 en Register Rewards"
+      ]
+    },
+    "retail_price": 12,
+    "coupons_total": 5,
+    "oop_cost": 7,
+    "rewards_back": 6,
+    "rewards_type": "Register Rewards",
+    "net_cost": 1,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-20",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/crest-oral-b-as-low-as-1-for-3-at-walgreens-just-use-your-phone.html"
+  },
+  {
+    "id": "walgreens-neutrogena-cleansers-or-towelettes",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Neutrogena Cleansers or Towelettes",
+      "es": "Limpiadores o toallitas Neutrogena"
+    },
+    "size": {
+      "en": "select varieties",
+      "es": "variedades seleccionadas"
+    },
+    "steps": {
+      "en": [
+        "Clip the $4/2 digital coupon in the Walgreens app.",
+        "Buy 2 Neutrogena Cleansers or Towelettes priced at $5.99 each.",
+        "Pay $7.98 at the register.",
+        "Receive $7 in Walgreens Cash."
+      ],
+      "es": [
+        "Aplica el cupón digital de $4/2 en la aplicación de Walgreens.",
+        "Compra 2 limpiadores o toallitas Neutrogena a $5.99 cada uno.",
+        "Paga $7.98 en la caja.",
+        "Recibe $7 en Walgreens Cash."
+      ]
+    },
+    "retail_price": 11.98,
+    "coupons_total": 4,
+    "oop_cost": 7.98,
+    "rewards_back": 7,
+    "rewards_type": "Walgreens Cash",
+    "net_cost": 0.98,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-20",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/neutrogena-makeup-wipes-as-low-as-0-49-each-at-walgreens-just-use-your-phone-5.html"
+  },
+  {
+    "id": "walgreens-braun-series-3-electric-shaver-and-bounty-paper-towels",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Braun Series 3 Electric Shaver and Bounty Paper Towels",
+      "es": "Afeitadora eléctrica Braun Series 3 y toallas de papel Bounty"
+    },
+    "size": {
+      "en": "1 set and 6 pack",
+      "es": "1 set y paquete de 6"
+    },
+    "steps": {
+      "en": [
+        "Clip the spend $45 on P&G earn $15 Walgreens Cash offer",
+        "Clip the booster offer to earn $10 Walgreens Cash on $50 spend",
+        "Clip the $2/1 digital coupon for Bounty paper towels",
+        "Add Braun Series 3 Shaver and Bounty Select-A-Size 6 pack to cart",
+        "Complete purchase for pickup or shipping"
+      ],
+      "es": [
+        "Activa la oferta de gastar $45 en productos P&G y recibe $15 en Walgreens Cash",
+        "Activa el cupón de refuerzo para ganar $10 en Walgreens Cash al gastar $50",
+        "Activa el cupón digital de $2/1 para las toallas de papel Bounty",
+        "Agrega la afeitadora Braun Series 3 y el paquete de 6 Bounty Select-A-Size al carrito",
+        "Completa la compra para recoger en tienda o envío"
+      ]
+    },
+    "retail_price": 51,
+    "coupons_total": 2,
+    "oop_cost": 49,
+    "rewards_back": 25,
+    "rewards_type": "Walgreens Cash",
+    "net_cost": 24,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-27",
+    "added_at": "2026-12-20",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20563122-51-xx-wags-pick-up-get-25-wags-cash-braun-series-3-rechargeable-wet-dry-men-s-electric-shaver-1-0-set-15-reg-rolls-of-bounty?utm_source=rss&utm_content=def&utm_medium=RSS2"
   }
 ]
