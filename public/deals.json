@@ -1112,38 +1112,36 @@
     "category": "personal",
     "title": {
       "en": "L'Oreal Elvive Shampoo or Conditioner",
-      "es": "Shampoo o acondicionador L'Oreal Elvive"
+      "es": "Champú o acondicionador L'Oreal Elvive"
     },
     "size": {
-      "en": "standard size",
-      "es": "tamaño estándar"
+      "en": "12.6 Oz",
+      "es": "12.6 onzas"
     },
     "steps": {
       "en": [
-        "Clip the $3/2 digital coupon in the CVS app.",
-        "Buy 2 L'Oreal Elvive Shampoo or Conditioner products.",
-        "Pay at the register.",
-        "Receive $3 ExtraBucks."
+        "Buy 2 L'Oreal Elvive Shampoo or Conditioner 12.6 Oz at $5.49 each",
+        "Pay $10.98 at the register",
+        "Receive $3 ExtraBucks"
       ],
       "es": [
-        "Recorta el cupón digital de $3/2 en la aplicación de CVS.",
-        "Compra 2 productos de shampoo o acondicionador L'Oreal Elvive.",
-        "Paga en la caja.",
-        "Recibe $3 en ExtraBucks."
+        "Compra 2 champús o acondicionadores L'Oreal Elvive de 12.6 onzas a $5.49 cada uno",
+        "Paga $10.98 en la caja",
+        "Recibe $3 en ExtraBucks"
       ]
     },
     "retail_price": 10.98,
-    "coupons_total": 3,
-    "oop_cost": 7.98,
+    "coupons_total": 0,
+    "oop_cost": 10.98,
     "rewards_back": 3,
     "rewards_type": "ExtraBucks",
-    "net_cost": 4.98,
-    "is_digital_only": true,
-    "requires_app": true,
+    "net_cost": 7.98,
+    "is_digital_only": false,
+    "requires_app": false,
     "expires_at": "2026-12-26",
     "added_at": "2026-12-20",
     "needs_review": true,
-    "source_url": "https://www.livingrichwithcoupons.com/2026/12/loreal-elvive-shampoo-conditioner-only-2-49-each-at-cvs-reg-7-69-just-use-your-phone.html"
+    "source_url": "https://www.southernsavers.com/1-09-loreal-elvive-haircare-at-cvs/"
   },
   {
     "id": "cvs-neutrogena-makeup-remover-cleansing-towelettes",
@@ -3086,15 +3084,17 @@
       "en": [
         "Clip the spend $45 on P&G earn $15 Walgreens Cash offer",
         "Clip the booster offer to earn $10 Walgreens Cash on $50 spend",
-        "Clip the $2/1 digital coupon for Bounty paper towels",
-        "Add Braun Series 3 Shaver and Bounty Select-A-Size 6 pack to cart",
+        "Add Braun Series 3 Shaver to cart",
+        "Add Bounty Select-A-Size Paper Towels 6 pack to cart",
+        "Clip the $2/1 digital coupon for Bounty",
         "Complete purchase for pickup or shipping"
       ],
       "es": [
-        "Activa la oferta de gastar $45 en productos P&G y recibe $15 en Walgreens Cash",
-        "Activa el cupón de refuerzo para ganar $10 en Walgreens Cash al gastar $50",
-        "Activa el cupón digital de $2/1 para las toallas de papel Bounty",
-        "Agrega la afeitadora Braun Series 3 y el paquete de 6 Bounty Select-A-Size al carrito",
+        "Activa la oferta de gastar $45 en productos P&G para ganar $15 en Walgreens Cash",
+        "Activa el cupón de refuerzo (booster) para ganar $10 en Walgreens Cash al gastar $50",
+        "Agrega la afeitadora Braun Series 3 al carrito",
+        "Agrega el paquete de 6 toallas de papel Bounty Select-A-Size al carrito",
+        "Activa el cupón digital de $2/1 para Bounty",
         "Completa la compra para recoger en tienda o envío"
       ]
     },
@@ -3109,6 +3109,80 @@
     "expires_at": "2026-12-27",
     "added_at": "2026-12-20",
     "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20563122-51-xx-wags-pick-up-get-25-wags-cash-braun-series-3-rechargeable-wet-dry-men-s-electric-shaver-1-0-set-15-reg-rolls-of-bounty?utm_source=rss&utm_content=def&utm_medium=RSS2"
+    "source_url": "https://slickdeals.net/f/20563122-51-xx-wags-pick-up-get-25-wags-cash-braun-series-3-rechargeable-wet-dry-men-s-electric-shaver-1-0-set-15-reg-rolls-of-bounty?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+  },
+  {
+    "id": "family-dollar-nestle-tollhouse-baking-chips",
+    "store": "family-dollar",
+    "category": "food",
+    "title": {
+      "en": "Nestle Tollhouse Baking Chips",
+      "es": "Chispas de chocolate para hornear Nestle Tollhouse"
+    },
+    "size": {
+      "en": "4 bags",
+      "es": "4 bolsas"
+    },
+    "steps": {
+      "en": [
+        "Clip the $5 off $15 baking goods digital coupon in the Family Dollar app",
+        "Buy 4 bags of Nestle Tollhouse baking chips",
+        "Pay at the register"
+      ],
+      "es": [
+        "Guarda el cupón digital de $5 de descuento en $15 en productos de repostería en la aplicación de Family Dollar",
+        "Compra 4 bolsas de chispas para hornear Nestle Tollhouse",
+        "Paga en la caja"
+      ]
+    },
+    "retail_price": 16,
+    "coupons_total": 5,
+    "oop_cost": 11,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 11,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-27",
+    "added_at": "2026-12-20",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20564580-hershey-and-nestle-tollhouse-milk-chocolate-or-semi-sweet-baking-chips-4-for-11-dollar-general-and-family-dollar?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "dollar-general-hershey-baking-chips",
+    "store": "dollar-general",
+    "category": "food",
+    "title": {
+      "en": "Hershey Baking Chips",
+      "es": "Chispas de chocolate para hornear Hershey"
+    },
+    "size": {
+      "en": "4 bags",
+      "es": "4 bolsas"
+    },
+    "steps": {
+      "en": [
+        "Log in to your Dollar General account",
+        "Buy 4 bags of Hershey baking chips",
+        "The $5 discount will apply automatically at checkout"
+      ],
+      "es": [
+        "Inicia sesión en tu cuenta de Dollar General",
+        "Compra 4 bolsas de chispas para hornear Hershey",
+        "El descuento de $5 se aplicará automáticamente al pagar"
+      ]
+    },
+    "retail_price": 16,
+    "coupons_total": 5,
+    "oop_cost": 11,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 11,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-27",
+    "added_at": "2026-12-20",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20564580-hershey-and-nestle-tollhouse-milk-chocolate-or-semi-sweet-baking-chips-4-for-11-dollar-general-and-family-dollar?utm_source=rss&utm_content=def&utm_medium=RSS2"
   }
 ]
