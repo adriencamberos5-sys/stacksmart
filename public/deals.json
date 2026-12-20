@@ -2656,5 +2656,184 @@
     "added_at": "2026-12-20",
     "needs_review": true,
     "source_url": "https://www.iheartcvs.com/2026/08/cvs-vaccine-coupon-2026.html"
+  },
+  {
+    "id": "walgreens-bounty-charmin-and-puffs-paper-products",
+    "store": "walgreens",
+    "category": "household",
+    "title": {
+      "en": "Bounty, Charmin, and Puffs Paper Products",
+      "es": "Productos de papel Bounty, Charmin y Puffs"
+    },
+    "size": {
+      "en": "Select varieties",
+      "es": "Variedades seleccionadas"
+    },
+    "steps": {
+      "en": [
+        "Clip the $1 digital coupons for Charmin, Bounty, and Puffs in the app",
+        "Buy 4 qualifying products priced at $5.49 each",
+        "Pay $18.96 at the register",
+        "Receive $5 in Walgreens Cash"
+      ],
+      "es": [
+        "Recorta los cupones digitales de $1 para Charmin, Bounty y Puffs en la aplicación",
+        "Compra 4 productos participantes a $5.49 cada uno",
+        "Paga $18.96 en la caja",
+        "Recibe $5 en Walgreens Cash"
+      ]
+    },
+    "retail_price": 21.96,
+    "coupons_total": 3,
+    "oop_cost": 18.96,
+    "rewards_back": 5,
+    "rewards_type": "Walgreens Cash",
+    "net_cost": 13.96,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-20",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20562858-walgreens-select-bounty-charmin-puffs-paper-products-3-49-each-after-rewards-free-store-pickup-where-available?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-spend-50-on-select-gift-cards-get-10-extrabucks",
+    "store": "cvs",
+    "category": "household",
+    "title": {
+      "en": "Spend $50 on select gift cards, get $10 ExtraBucks",
+      "es": "Gasta $50 en tarjetas de regalo seleccionadas y recibe $10 en ExtraBucks"
+    },
+    "size": {
+      "en": "Fandango, LL Bean, Regal, Bath and Body Works",
+      "es": "Fandango, LL Bean, Regal, Bath and Body Works"
+    },
+    "steps": {
+      "en": [
+        "Purchase $50 worth of participating gift cards including Fandango, LL Bean, Regal, or Bath and Body Works",
+        "Receive $10 ExtraBucks at checkout"
+      ],
+      "es": [
+        "Compra $50 en tarjetas de regalo participantes, incluyendo Fandango, LL Bean, Regal o Bath and Body Works",
+        "Recibe $10 en ExtraBucks al pagar"
+      ]
+    },
+    "retail_price": 50,
+    "coupons_total": 0,
+    "oop_cost": 50,
+    "rewards_back": 10,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 40,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-20",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20562483-cvs-in-store-12-20-12-26-spend-50gc-get-10-ecb-fandango-ll-bean-regal-bath-and-body-works-more?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-walgreens-plastic-wrap",
+    "store": "walgreens",
+    "category": "household",
+    "title": {
+      "en": "Walgreens Plastic Wrap",
+      "es": "Papel film Walgreens"
+    },
+    "size": {
+      "en": "200 sq ft",
+      "es": "200 pies cuadrados"
+    },
+    "steps": {
+      "en": [
+        "Buy 2 Walgreens Plastic Wrap 200 sq ft",
+        "Pay at register"
+      ],
+      "es": [
+        "Compra 2 rollos de papel film Walgreens de 200 pies cuadrados",
+        "Paga en la caja"
+      ]
+    },
+    "retail_price": 3.03,
+    "coupons_total": 0,
+    "oop_cost": 3.03,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 3.03,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-27",
+    "added_at": "2026-12-20",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20562819-walgreens-plastic-wrap-200-sq-ft-2-for-3-03-1-52-each-more?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-walgreens-aluminum-foil",
+    "store": "walgreens",
+    "category": "household",
+    "title": {
+      "en": "Walgreens Aluminum Foil",
+      "es": "Papel aluminio Walgreens"
+    },
+    "size": {
+      "en": "25 sq ft",
+      "es": "25 pies cuadrados"
+    },
+    "steps": {
+      "en": [
+        "Buy 2 Walgreens Aluminum Foil 25 sq ft",
+        "Pay at register"
+      ],
+      "es": [
+        "Compra 2 rollos de papel aluminio Walgreens de 25 pies cuadrados",
+        "Paga en la caja"
+      ]
+    },
+    "retail_price": 3.03,
+    "coupons_total": 0,
+    "oop_cost": 3.03,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 3.03,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-27",
+    "added_at": "2026-12-20",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20562819-walgreens-plastic-wrap-200-sq-ft-2-for-3-03-1-52-each-more?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-walgreens-trash-bags",
+    "store": "walgreens",
+    "category": "household",
+    "title": {
+      "en": "Walgreens Trash Bags",
+      "es": "Bolsas de basura Walgreens"
+    },
+    "size": {
+      "en": "8 Gallon, 18 count",
+      "es": "8 galones, 18 unidades"
+    },
+    "steps": {
+      "en": [
+        "Mix and match 3 packs of Walgreens trash bags",
+        "Pay $4.79 at the register"
+      ],
+      "es": [
+        "Combina 3 paquetes de bolsas de basura Walgreens",
+        "Paga $4.79 en la caja"
+      ]
+    },
+    "retail_price": 5.99,
+    "coupons_total": 1.2,
+    "oop_cost": 4.79,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 4.79,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-27",
+    "added_at": "2026-12-20",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20562627-walgreens-trash-bags-4-8-gallon-various-3-for-4-79-1-60-each?utm_source=rss&utm_content=def&utm_medium=RSS2"
   }
 ]
