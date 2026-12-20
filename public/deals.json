@@ -1,40 +1,5 @@
 [
   {
-    "id": "cvs-tide-pods",
-    "store": "cvs",
-    "category": "laundry",
-    "title": {
-      "en": "Tide PODS 2-pack ExtraBucks stack",
-      "es": "Combo de 2 Tide PODS con ExtraBucks"
-    },
-    "size": {
-      "en": "16–20 ct bags only. Not the 42 ct tub.",
-      "es": "Solo bolsas de 16–20 unidades. No el bote de 42."
-    },
-    "steps": {
-      "en": [
-        "Clip the $2 off Tide PODS CVS digital coupon (use it twice).",
-        "Buy 2 bags of Tide PODS 16–20 ct.",
-        "Get $5 ExtraBucks printed on your receipt."
-      ],
-      "es": [
-        "Recorta el cupón digital de CVS de $2 en Tide PODS (úsalo dos veces).",
-        "Compra 2 bolsas de Tide PODS de 16–20 unidades.",
-        "Recibe $5 en ExtraBucks en tu recibo."
-      ]
-    },
-    "retail_price": 13.98,
-    "coupons_total": 4,
-    "oop_cost": 9.98,
-    "rewards_back": 5,
-    "rewards_type": "ExtraBucks",
-    "net_cost": 4.98,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-19",
-    "added_at": "2026-12-14"
-  },
-  {
     "id": "cvs-colgate",
     "store": "cvs",
     "category": "personal",
@@ -542,39 +507,6 @@
     "added_at": "2026-12-17"
   },
   {
-    "id": "tgt-up-up",
-    "store": "target",
-    "category": "household",
-    "title": {
-      "en": "up&up trash bags gift card deal",
-      "es": "Bolsas de basura up&up con tarjeta de regalo"
-    },
-    "size": {
-      "en": "13 gal, 90 ct Flex.",
-      "es": "13 gal, 90 unidades Flex."
-    },
-    "steps": {
-      "en": [
-        "Buy 1 up&up 13 gal 90 ct box as part of the 'spend $25 get $5' household event (split shown per item).",
-        "Gift card prints after checkout."
-      ],
-      "es": [
-        "Compra 1 caja up&up de 13 gal y 90 unidades dentro del evento de hogar 'gasta $25 y recibe $5' (dividido por artículo).",
-        "La tarjeta de regalo se imprime al pagar."
-      ]
-    },
-    "retail_price": 11.99,
-    "coupons_total": 0,
-    "oop_cost": 11.99,
-    "rewards_back": 2,
-    "rewards_type": "Target gift card",
-    "net_cost": 9.99,
-    "is_digital_only": true,
-    "requires_app": false,
-    "expires_at": "2026-12-19",
-    "added_at": "2026-12-14"
-  },
-  {
     "id": "wmt-fetch-chips",
     "store": "walmart",
     "category": "food",
@@ -828,45 +760,6 @@
     "added_at": "2026-12-19",
     "needs_review": true,
     "source_url": "https://www.iheartcvs.com/2026/12/1213-1226.html"
-  },
-  {
-    "id": "cvs-crest-or-oral-b-dental-care",
-    "store": "cvs",
-    "category": "personal",
-    "title": {
-      "en": "Crest or Oral-B Dental Care",
-      "es": "Cuidado dental Crest u Oral-B"
-    },
-    "size": {
-      "en": "Select varieties",
-      "es": "Variedades seleccionadas"
-    },
-    "steps": {
-      "en": [
-        "Clip the $3 off 2 digital coupon in the CVS app",
-        "Buy 2 participating Crest or Oral-B products for $8 total",
-        "Pay $5 at the register",
-        "Receive $3 ExtraBucks"
-      ],
-      "es": [
-        "Corta el cupón digital de $3 de descuento en 2 en la aplicación de CVS",
-        "Compra 2 productos participantes Crest u Oral-B por $8 en total",
-        "Paga $5 en la caja",
-        "Recibe $3 en ExtraBucks"
-      ]
-    },
-    "retail_price": 8,
-    "coupons_total": 3,
-    "oop_cost": 5,
-    "rewards_back": 3,
-    "rewards_type": "ExtraBucks",
-    "net_cost": 2,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-19",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://www.iheartcvs.com/2026/12/1213-1219.html"
   },
   {
     "id": "cvs-schick-or-skintimate-disposable-razors",
@@ -1368,82 +1261,6 @@
     "source_url": "https://www.southernsavers.com/66%c2%a2-palmolive-cvs-unadvertised-deal/"
   },
   {
-    "id": "cvs-aleve-soft-grip-arthritis-cap-naproxen-sodium-caplets",
-    "store": "cvs",
-    "category": "personal",
-    "title": {
-      "en": "Aleve Soft Grip Arthritis Cap Naproxen Sodium Caplets",
-      "es": "Aleve Soft Grip Arthritis Cap Naproxen Sodium Caplets"
-    },
-    "size": {
-      "en": "50 count",
-      "es": "50 unidades"
-    },
-    "steps": {
-      "en": [
-        "Add two Aleve 50 count bottles to your cart",
-        "Clip the $3 off digital coupon",
-        "Complete your purchase for store pickup",
-        "Receive $10 ExtraBucks after pickup"
-      ],
-      "es": [
-        "Agrega dos frascos de Aleve de 50 unidades a tu carrito",
-        "Aplica el cupón digital de $3 de descuento",
-        "Completa tu compra para recoger en tienda",
-        "Recibe $10 en ExtraBucks después de recoger tu pedido"
-      ]
-    },
-    "retail_price": 22.38,
-    "coupons_total": 3,
-    "oop_cost": 19.38,
-    "rewards_back": 10,
-    "rewards_type": "ExtraBucks",
-    "net_cost": 9.38,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-19",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20515899-cvs-pick-up-12-13-19-19-38ac-get-10-ecb-s-2-x-aleve-soft-grip-arthritis-cap-naproxen-sodium-caplets-50-count?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "cvs-ferrero-rocher-collection-chocolates",
-    "store": "cvs",
-    "category": "food",
-    "title": {
-      "en": "Ferrero Rocher Collection Chocolates",
-      "es": "Chocolates Ferrero Rocher Collection"
-    },
-    "size": {
-      "en": "not specified",
-      "es": "no especificado"
-    },
-    "steps": {
-      "en": [
-        "Buy 2 Ferrero Rocher Collection Chocolates at $9.79 each",
-        "Pay $14.69 at the register",
-        "Submit receipt to Fetch for $2 rebate per item (limit 3)"
-      ],
-      "es": [
-        "Compra 2 chocolates Ferrero Rocher Collection a $9.79 cada uno",
-        "Paga $14.69 en la caja",
-        "Envía tu recibo a Fetch para obtener un reembolso de $2 por artículo (límite 3)"
-      ]
-    },
-    "retail_price": 14.69,
-    "coupons_total": 0,
-    "oop_cost": 14.69,
-    "rewards_back": 4,
-    "rewards_type": "Fetch",
-    "net_cost": 10.69,
-    "is_digital_only": false,
-    "requires_app": true,
-    "expires_at": "2026-12-19",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://www.livingrichwithcoupons.com/2026/12/ferrero-rocher-collection-chocolates-as-low-as-5-34-each-at-cvs-reg-9-79-just-use-your-phone-fetch.html"
-  },
-  {
     "id": "cvs-essie-nail-polish-or-care",
     "store": "cvs",
     "category": "personal",
@@ -1516,43 +1333,6 @@
     "added_at": "2026-12-18",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20528811-cvs-2-x-l-oreal-paris-elvive-shampoo-or-conditioner-12-6-ounces-3-ecb-7-98ac?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "dollar-general-mountain-dew-multipacks",
-    "store": "dollar-general",
-    "category": "food",
-    "title": {
-      "en": "Mountain Dew Multipacks",
-      "es": "Paquetes múltiples de Mountain Dew"
-    },
-    "size": {
-      "en": "multipacks",
-      "es": "paquetes múltiples"
-    },
-    "steps": {
-      "en": [
-        "Clip the $5 off $25 digital coupon in the Dollar General app",
-        "Buy $44 worth of Mountain Dew multipacks",
-        "Enter your phone number at checkout"
-      ],
-      "es": [
-        "Guarda el cupón digital de $5 de descuento en $25 en la aplicación de Dollar General",
-        "Compra $44 en paquetes múltiples de Mountain Dew",
-        "Ingresa tu número de teléfono al pagar"
-      ]
-    },
-    "retail_price": 44,
-    "coupons_total": 5,
-    "oop_cost": 39,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 39,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-19",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://www.livingrichwithcoupons.com/2026/12/new-5-25-dollar-general-coupon-pay-22-for-44-in-mountain-dew-multipacks-just-use-your-phone-12-19-only.html"
   },
   {
     "id": "cvs-neutrogena-makeup-remover-cleansing-wipes",
@@ -1894,45 +1674,6 @@
     "source_url": "https://slickdeals.net/f/20543721-2-1-60-ac-walgreens-pick-up-10-all-hershey-family-king-size-candy-bars-at-link-no-limit?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
-    "id": "cvs-buy-50-in-select-merchant-gift-cards-get-10-extrabucks",
-    "store": "cvs",
-    "category": "household",
-    "title": {
-      "en": "Buy $50 in select merchant gift cards, get $10 ExtraBucks",
-      "es": "Compra $50 en tarjetas de regalo seleccionadas y recibe $10 en ExtraBucks"
-    },
-    "size": {
-      "en": "$50 worth of gift cards",
-      "es": "$50 en tarjetas de regalo"
-    },
-    "steps": {
-      "en": [
-        "Visit CVS in-store between 12/13 and 12/19",
-        "Purchase $50 worth of participating gift cards",
-        "Scan your ExtraCare card at checkout",
-        "Receive $10 ExtraBucks"
-      ],
-      "es": [
-        "Visita CVS en la tienda entre el 13 y el 19 de diciembre",
-        "Compra $50 en tarjetas de regalo participantes",
-        "Escanea tu tarjeta ExtraCare al pagar",
-        "Recibe $10 en ExtraBucks"
-      ]
-    },
-    "retail_price": 50,
-    "coupons_total": 0,
-    "oop_cost": 50,
-    "rewards_back": 10,
-    "rewards_type": "ExtraBucks",
-    "net_cost": 40,
-    "is_digital_only": false,
-    "requires_app": false,
-    "expires_at": "2026-12-19",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20519691-cvs-b-m-12-13-19-buy-50-of-select-merchant-gift-cards-get-10-extra-bucks-plus-possible-10-50-back-on-capital-one-credit-card?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
     "id": "walgreens-tide-laundry-detergent",
     "store": "walgreens",
     "category": "laundry",
@@ -1968,43 +1709,6 @@
     "added_at": "2026-12-18",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20541867-7-99-acs-walgreens-pick-up-at-10-tide-laundry-detergent-73-84-oz?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "walmart-barbie-world-garden-playset",
-    "store": "walmart",
-    "category": "household",
-    "title": {
-      "en": "Barbie World Garden Playset",
-      "es": "Set de juego Barbie World Garden"
-    },
-    "size": {
-      "en": "1 ct",
-      "es": "1 unidad"
-    },
-    "steps": {
-      "en": [
-        "Clip the $1 Walmart Cash offer in the Walmart app.",
-        "Purchase one Barbie World Garden Playset for $4.97.",
-        "Receive $1 in Walmart Cash."
-      ],
-      "es": [
-        "Activa la oferta de $1 de Walmart Cash en la aplicación de Walmart.",
-        "Compra un set de juego Barbie World Garden por $4.97.",
-        "Recibe $1 en Walmart Cash."
-      ]
-    },
-    "retail_price": 4.97,
-    "coupons_total": 0,
-    "oop_cost": 4.97,
-    "rewards_back": 1,
-    "rewards_type": "Walmart Cash",
-    "net_cost": 3.97,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-19",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20552109-1-wm-cash-barbie-world-garden-playset-with-12-pieces-including-planter-more-walmart-exclusive-4-97?utm_source=rss&utm_content=ht&utm_medium=RSS2"
   },
   {
     "id": "walgreens-tide-pods",
@@ -2913,5 +2617,44 @@
     "added_at": "2026-12-19",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20560848-select-store-1-27-walmart-cash-kinder-chocolate-milk-chocolate-bar-1-8-oz-1-27?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-5-off-20-cvs-vaccine-coupon",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "$5 off $20 CVS vaccine coupon",
+      "es": "Cupón de $5 de descuento en $20 por vacuna en CVS"
+    },
+    "size": {
+      "en": "spend $20",
+      "es": "gastar $20"
+    },
+    "steps": {
+      "en": [
+        "Schedule a vaccine appointment online",
+        "Receive the coupon after vaccination",
+        "Spend $20 after other discounts",
+        "Present ExtraCare card at checkout"
+      ],
+      "es": [
+        "Programa una cita para la vacuna en línea",
+        "Recibe el cupón después de la vacunación",
+        "Gasta $20 después de otros descuentos",
+        "Presenta tu tarjeta ExtraCare al pagar"
+      ]
+    },
+    "retail_price": 20,
+    "coupons_total": 5,
+    "oop_cost": 15,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 15,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-31",
+    "added_at": "2026-12-20",
+    "needs_review": true,
+    "source_url": "https://www.iheartcvs.com/2026/08/cvs-vaccine-coupon-2026.html"
   }
 ]
