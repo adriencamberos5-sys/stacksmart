@@ -1,40 +1,5 @@
 [
   {
-    "id": "cvs-colgate",
-    "store": "cvs",
-    "category": "personal",
-    "title": {
-      "en": "Colgate Optic White toothpaste FREE",
-      "es": "Pasta dental Colgate Optic White GRATIS"
-    },
-    "size": {
-      "en": "3.0–4.2 oz. Excludes travel size.",
-      "es": "3.0–4.2 oz. Excluye tamaño de viaje."
-    },
-    "steps": {
-      "en": [
-        "Clip $1.50 Colgate digital coupon in the CVS app.",
-        "Buy 1 Colgate Optic White 3–4.2 oz.",
-        "Get $4 ExtraBucks back."
-      ],
-      "es": [
-        "Recorta el cupón digital de Colgate de $1.50 en la app de CVS.",
-        "Compra 1 Colgate Optic White de 3–4.2 oz.",
-        "Recibe $4 en ExtraBucks."
-      ]
-    },
-    "retail_price": 5.49,
-    "coupons_total": 1.5,
-    "oop_cost": 3.99,
-    "rewards_back": 4,
-    "rewards_type": "ExtraBucks",
-    "net_cost": -0.01,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-20",
-    "added_at": "2026-12-16"
-  },
-  {
     "id": "cvs-bounty",
     "store": "cvs",
     "category": "household",
@@ -68,107 +33,6 @@
     "requires_app": true,
     "expires_at": "2026-12-26",
     "added_at": "2026-12-15"
-  },
-  {
-    "id": "dg-gain",
-    "store": "dollar-general",
-    "category": "laundry",
-    "title": {
-      "en": "Gain liquid detergent digital deal",
-      "es": "Detergente líquido Gain oferta digital"
-    },
-    "size": {
-      "en": "65 oz (48 loads). Original or Moonlight Breeze.",
-      "es": "65 oz (48 cargas). Original o Moonlight Breeze."
-    },
-    "steps": {
-      "en": [
-        "Clip $2 off Gain digital coupon in the DG app.",
-        "Buy 1 Gain 65 oz.",
-        "Counts toward the Saturday $5 off $25."
-      ],
-      "es": [
-        "Recorta el cupón digital de $2 en Gain en la app de DG.",
-        "Compra 1 Gain de 65 oz.",
-        "Cuenta para el $5 de descuento en $25 del sábado."
-      ]
-    },
-    "retail_price": 7.95,
-    "coupons_total": 2,
-    "oop_cost": 5.95,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 5.95,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-20",
-    "added_at": "2026-12-17"
-  },
-  {
-    "id": "dg-charmin",
-    "store": "dollar-general",
-    "category": "household",
-    "title": {
-      "en": "Charmin Ultra Soft Mega rolls",
-      "es": "Charmin Ultra Soft rollos Mega"
-    },
-    "size": {
-      "en": "6 Mega Rolls only. Not the 4-pack.",
-      "es": "Solo 6 rollos Mega. No el paquete de 4."
-    },
-    "steps": {
-      "en": [
-        "Clip $1.50 Charmin DG digital coupon.",
-        "Buy 1 Charmin Ultra Soft 6 Mega Rolls."
-      ],
-      "es": [
-        "Recorta el cupón digital de DG de $1.50 en Charmin.",
-        "Compra 1 Charmin Ultra Soft de 6 rollos Mega."
-      ]
-    },
-    "retail_price": 8.5,
-    "coupons_total": 1.5,
-    "oop_cost": 7,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 7,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-20",
-    "added_at": "2026-12-17"
-  },
-  {
-    "id": "dg-dawn",
-    "store": "dollar-general",
-    "category": "household",
-    "title": {
-      "en": "Dawn Ultra dish soap",
-      "es": "Jabón para platos Dawn Ultra"
-    },
-    "size": {
-      "en": "18–19.4 oz bottle.",
-      "es": "Botella de 18–19.4 oz."
-    },
-    "steps": {
-      "en": [
-        "Clip $1 off Dawn DG digital coupon.",
-        "Buy 1 Dawn Ultra 18–19.4 oz."
-      ],
-      "es": [
-        "Recorta el cupón digital de DG de $1 en Dawn.",
-        "Compra 1 Dawn Ultra de 18–19.4 oz."
-      ]
-    },
-    "retail_price": 3.5,
-    "coupons_total": 1,
-    "oop_cost": 2.5,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 2.5,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-20",
-    "added_at": "2026-12-16"
   },
   {
     "id": "dg-pampers",
@@ -334,41 +198,6 @@
     "requires_app": true,
     "expires_at": "2026-12-29",
     "added_at": "2026-12-16"
-  },
-  {
-    "id": "wag-dove",
-    "store": "walgreens",
-    "category": "personal",
-    "title": {
-      "en": "Dove body wash Register Rewards moneymaker",
-      "es": "Gel de baño Dove, ganancia con Register Rewards"
-    },
-    "size": {
-      "en": "20–22 oz. Excludes Men+Care.",
-      "es": "20–22 oz. Excluye Men+Care."
-    },
-    "steps": {
-      "en": [
-        "Clip the $2 off Dove digital coupon in the Walgreens app.",
-        "Buy 1 Dove body wash 20–22 oz.",
-        "Get $7 Register Rewards at checkout."
-      ],
-      "es": [
-        "Recorta el cupón digital de $2 en Dove en la app de Walgreens.",
-        "Compra 1 gel de baño Dove de 20–22 oz.",
-        "Recibe $7 en Register Rewards al pagar."
-      ]
-    },
-    "retail_price": 8.99,
-    "coupons_total": 2,
-    "oop_cost": 6.99,
-    "rewards_back": 7,
-    "rewards_type": "Register Rewards",
-    "net_cost": -0.01,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-20",
-    "added_at": "2026-12-15"
   },
   {
     "id": "wag-advil",
@@ -2543,43 +2372,6 @@
     "source_url": "https://slickdeals.net/f/20558001-4-99-ac-walgreens-pick-up-gold-bond-lotion-vanilla-dream-14-0-oz-or-cherry-crush?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
-    "id": "walmart-yaya-toddler-my-first-travel-tumblers",
-    "store": "walmart",
-    "category": "household",
-    "title": {
-      "en": "YAYA Toddler My First Travel Tumblers",
-      "es": "Vasos de viaje para niños pequeños YAYA My First"
-    },
-    "size": {
-      "en": "Christmas styles",
-      "es": "estilos navideños"
-    },
-    "steps": {
-      "en": [
-        "Purchase one YAYA Toddler My First Travel Tumbler for $11.97",
-        "Scan your Walmart app at checkout",
-        "Receive $1 Walmart Cash"
-      ],
-      "es": [
-        "Compra un vaso de viaje para niños pequeños YAYA My First por $11.97",
-        "Escanea tu aplicación de Walmart al pagar",
-        "Recibe $1 en Walmart Cash"
-      ]
-    },
-    "retail_price": 11.97,
-    "coupons_total": 0,
-    "oop_cost": 11.97,
-    "rewards_back": 1,
-    "rewards_type": "Walmart Cash",
-    "net_cost": 10.97,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-20",
-    "added_at": "2026-12-19",
-    "needs_review": true,
-    "source_url": "https://hip2save.com/deals/yaya-tumblers/"
-  },
-  {
     "id": "walmart-kinder-chocolate-milk-chocolate-bar",
     "store": "walmart",
     "category": "food",
@@ -3184,5 +2976,163 @@
     "added_at": "2026-12-20",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20564580-hershey-and-nestle-tollhouse-milk-chocolate-or-semi-sweet-baking-chips-4-for-11-dollar-general-and-family-dollar?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-pampers-diapers",
+    "store": "cvs",
+    "category": "baby",
+    "title": {
+      "en": "Pampers Diapers",
+      "es": "Pañales Pampers"
+    },
+    "size": {
+      "en": "bagged swaddlers, baby dry, cruisers 360 or easy ups",
+      "es": "bolsas de swaddlers, baby dry, cruisers 360 o easy ups"
+    },
+    "steps": {
+      "en": [
+        "Buy 3 Pampers bagged diapers for $33",
+        "Pay at register",
+        "Receive $10 ExtraBucks"
+      ],
+      "es": [
+        "Compra 3 bolsas de pañales Pampers por $33",
+        "Paga en caja",
+        "Recibe $10 en ExtraBucks"
+      ]
+    },
+    "retail_price": 33,
+    "coupons_total": 0,
+    "oop_cost": 33,
+    "rewards_back": 10,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 23,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://www.iheartcvs.com/2026/12/1129-1212.html"
+  },
+  {
+    "id": "cvs-aleve-soft-grip-arthritis-cap-naproxen-sodium-caplets",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Aleve Soft Grip Arthritis Cap Naproxen Sodium Caplets",
+      "es": "Aleve Soft Grip Arthritis Cap Naproxen Sodium Caplets"
+    },
+    "size": {
+      "en": "50 count",
+      "es": "50 unidades"
+    },
+    "steps": {
+      "en": [
+        "Add two Aleve 50 count bottles to your cart",
+        "Clip the $3 off digital coupon",
+        "Complete your purchase for pickup",
+        "Receive $10 ExtraBucks after pickup"
+      ],
+      "es": [
+        "Agrega dos frascos de Aleve de 50 unidades a tu carrito",
+        "Aplica el cupón digital de $3 de descuento",
+        "Completa tu compra para recoger en tienda",
+        "Recibe $10 en ExtraBucks después de recoger tu pedido"
+      ]
+    },
+    "retail_price": 19.38,
+    "coupons_total": 3,
+    "oop_cost": 16.38,
+    "rewards_back": 10,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 6.38,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20515899-cvs-pick-up-12-13-19-19-38ac-get-10-ecb-s-2-x-aleve-soft-grip-arthritis-cap-naproxen-sodium-caplets-50-count?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-l-oreal-elvive-shampoo-conditioner",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "L'Oreal Elvive Shampoo & Conditioner",
+      "es": "Champú y acondicionador L'Oreal Elvive"
+    },
+    "size": {
+      "en": "2 items",
+      "es": "2 artículos"
+    },
+    "steps": {
+      "en": [
+        "Clip the $3/2 digital coupon in the CVS app.",
+        "Buy 2 L'Oreal Elvive Shampoo or Conditioner products for $5.49 each.",
+        "Pay $7.98 at the register.",
+        "Receive $3 ExtraBucks."
+      ],
+      "es": [
+        "Aplica el cupón digital de $3/2 en la aplicación de CVS.",
+        "Compra 2 productos de champú o acondicionador L'Oreal Elvive por $5.49 cada uno.",
+        "Paga $7.98 en la caja.",
+        "Recibe $3 en ExtraBucks."
+      ]
+    },
+    "retail_price": 10.98,
+    "coupons_total": 3,
+    "oop_cost": 7.98,
+    "rewards_back": 3,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 4.98,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/loreal-elvive-shampoo-conditioner-only-2-49-each-at-cvs-reg-7-69-just-use-your-phone.html"
+  },
+  {
+    "id": "walgreens-braun-series-3-electric-shaver",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Braun Series 3 Electric Shaver",
+      "es": "Afeitadora eléctrica Braun Series 3"
+    },
+    "size": {
+      "en": "1 count",
+      "es": "1 unidad"
+    },
+    "steps": {
+      "en": [
+        "Clip the spend $45 on P&G earn $15 Walgreens Cash offer",
+        "Clip the booster offer to earn $10 Walgreens Cash on $50 spend",
+        "Add Braun Series 3 Shaver to cart",
+        "Add Bounty Paper Towels to cart",
+        "Clip the $2/1 Bounty coupon",
+        "Complete purchase for pickup or shipping"
+      ],
+      "es": [
+        "Activa la oferta de gastar $45 en productos P&G para ganar $15 en Walgreens Cash",
+        "Activa el cupón de refuerzo para ganar $10 en Walgreens Cash al gastar $50",
+        "Agrega la afeitadora Braun Series 3 al carrito",
+        "Agrega las toallas de papel Bounty al carrito",
+        "Activa el cupón de $2/1 para Bounty",
+        "Completa la compra para recoger en tienda o envío"
+      ]
+    },
+    "retail_price": 51,
+    "coupons_total": 2,
+    "oop_cost": 49,
+    "rewards_back": 25,
+    "rewards_type": "Walgreens Cash",
+    "net_cost": 24,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20563122-51-xx-wags-pick-up-get-25-wags-cash-braun-series-3-rechargeable-wet-dry-men-s-electric-shaver-1-0-set-15-reg-rolls-of-bounty?utm_source=rss&utm_content=def&utm_medium=RSS2"
   }
 ]
