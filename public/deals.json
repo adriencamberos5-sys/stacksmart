@@ -2912,17 +2912,17 @@
       "es": "Chispas de chocolate para hornear Nestle Tollhouse"
     },
     "size": {
-      "en": "4 bags",
-      "es": "4 bolsas"
+      "en": "Milk Chocolate or Semi Sweet",
+      "es": "Chocolate con leche o semiamargo"
     },
     "steps": {
       "en": [
-        "Clip the $5 off $15 baking goods digital coupon in the Family Dollar app",
+        "Clip the $5 off $15 baking goods digital coupon in the app",
         "Buy 4 bags of Nestle Tollhouse baking chips",
         "Pay at the register"
       ],
       "es": [
-        "Guarda el cupón digital de $5 de descuento en $15 en productos de repostería en la aplicación de Family Dollar",
+        "Guarda el cupón digital de $5 de descuento en $15 en productos para hornear en la aplicación",
         "Compra 4 bolsas de chispas para hornear Nestle Tollhouse",
         "Paga en la caja"
       ]
@@ -2935,10 +2935,10 @@
     "net_cost": 11,
     "is_digital_only": true,
     "requires_app": true,
-    "expires_at": "2026-12-27",
-    "added_at": "2026-12-20",
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
     "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20564580-hershey-and-nestle-tollhouse-milk-chocolate-or-semi-sweet-baking-chips-4-for-11-dollar-general-and-family-dollar?utm_source=rss&utm_content=def&utm_medium=RSS2"
+    "source_url": "https://slickdeals.net/f/20564580-hershey-and-nestle-tollhouse-milk-chocolate-or-semi-sweet-baking-chips-4-for-11-dollar-general-and-family-dollar?utm_source=rss&utm_content=ht&utm_medium=RSS2"
   },
   {
     "id": "dollar-general-hershey-baking-chips",
@@ -2949,8 +2949,8 @@
       "es": "Chispas de chocolate para hornear Hershey"
     },
     "size": {
-      "en": "4 bags",
-      "es": "4 bolsas"
+      "en": "Milk Chocolate or Semi Sweet",
+      "es": "Chocolate con leche o semiamargo"
     },
     "steps": {
       "en": [
@@ -2972,10 +2972,10 @@
     "net_cost": 11,
     "is_digital_only": true,
     "requires_app": true,
-    "expires_at": "2026-12-27",
-    "added_at": "2026-12-20",
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
     "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20564580-hershey-and-nestle-tollhouse-milk-chocolate-or-semi-sweet-baking-chips-4-for-11-dollar-general-and-family-dollar?utm_source=rss&utm_content=def&utm_medium=RSS2"
+    "source_url": "https://slickdeals.net/f/20564580-hershey-and-nestle-tollhouse-milk-chocolate-or-semi-sweet-baking-chips-4-for-11-dollar-general-and-family-dollar?utm_source=rss&utm_content=ht&utm_medium=RSS2"
   },
   {
     "id": "cvs-pampers-diapers",
@@ -3340,15 +3340,15 @@
     },
     "steps": {
       "en": [
-        "Buy 3 packs of Charmin Mega XL 12-ct for $51.75",
+        "Buy 3 packs of Charmin Mega XL 12-Ct for $51.75",
         "Add a small filler item to reach $50 subtotal",
         "Complete order with free store pickup",
         "Earn $25 in Walgreens Cash"
       ],
       "es": [
         "Compra 3 paquetes de Charmin Mega XL de 12 unidades por $51.75",
-        "Agrega un artículo pequeño para alcanzar un subtotal de $50",
-        "Completa la orden con retiro gratuito en tienda",
+        "Agrega un artículo pequeño para alcanzar el subtotal de $50",
+        "Completa la orden con recogida gratuita en tienda",
         "Recibe $25 en Walgreens Cash"
       ]
     },
@@ -3363,7 +3363,7 @@
     "expires_at": "2026-12-28",
     "added_at": "2026-12-21",
     "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20563095-51-73-walgreens-pick-up-earn-25-wags-cash-and-15-p-g-rebate-3-x-charmin-ultra-strong-or-soft-12-mega-72-rolls-filler?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    "source_url": "https://slickdeals.net/f/20563095-12-ct-charmin-mega-xl-toilet-paper-rolls-ultra-strong-soft-earn-25-wg-cash-3-for-51-75-free-pickup?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
     "id": "walgreens-schick-disposable-razors",
@@ -3508,5 +3508,340 @@
     "added_at": "2026-12-21",
     "needs_review": true,
     "source_url": "https://www.freestufffinder.com/nivea-body-wash-3-50-each-at-cvs/"
+  },
+  {
+    "id": "target-beauty-and-health-gift-sets",
+    "store": "target",
+    "category": "personal",
+    "title": {
+      "en": "Beauty and Health Gift Sets",
+      "es": "Sets de regalo de belleza y salud"
+    },
+    "size": {
+      "en": "select items",
+      "es": "artículos seleccionados"
+    },
+    "steps": {
+      "en": [
+        "Find select beauty and health gift sets",
+        "Buy 2 items",
+        "Get the second item for 50% off"
+      ],
+      "es": [
+        "Busca sets de regalo de belleza y salud seleccionados",
+        "Compra 2 artículos",
+        "Obtén el segundo artículo con un 50% de descuento"
+      ]
+    },
+    "retail_price": 30,
+    "coupons_total": 0,
+    "oop_cost": 30,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 30,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://www.southernsavers.com/target-bogo-50-off-beauty-gift-sets-get-2-for-30/"
+  },
+  {
+    "id": "walgreens-pepsi-mountain-dew-or-starry-12-pack-soda",
+    "store": "walgreens",
+    "category": "food",
+    "title": {
+      "en": "Pepsi, Mountain Dew or Starry 12-Pack Soda",
+      "es": "Refrescos Pepsi, Mountain Dew o Starry paquete de 12"
+    },
+    "size": {
+      "en": "12-oz cans, 12-pack",
+      "es": "latas de 12 oz, paquete de 12"
+    },
+    "steps": {
+      "en": [
+        "Add 4 Pepsi products to your cart",
+        "Clip the $3/4 digital coupon in the app",
+        "Pay $16.40 plus tax at checkout"
+      ],
+      "es": [
+        "Agrega 4 productos Pepsi a tu carrito",
+        "Aplica el cupón digital de $3/4 en la aplicación",
+        "Paga $16.40 más impuestos al pagar"
+      ]
+    },
+    "retail_price": 19.4,
+    "coupons_total": 3,
+    "oop_cost": 16.4,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 16.4,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20563182-17-four-x-pepsi-family-12pk-12oz-cans-free-pick-up-walgreens-ac-4-25-ea?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-old-spice-gillette-and-secret-deodorants",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Old Spice, Gillette, and Secret Deodorants",
+      "es": "Desodorantes Old Spice, Gillette y Secret"
+    },
+    "size": {
+      "en": "Select varieties",
+      "es": "Variedades seleccionadas"
+    },
+    "steps": {
+      "en": [
+        "Clip the $15 Walgreens Cash when you spend $45 P&G booster in the app",
+        "Add $71 worth of participating Old Spice, Gillette, and Secret deodorants to your cart",
+        "Ensure the BOGO 50% off sale is applied",
+        "Complete your pickup order",
+        "Submit your receipt to Ibotta for additional rebates"
+      ],
+      "es": [
+        "Activa el cupón de $15 en Walgreens Cash al gastar $45 en productos P&G en la aplicación",
+        "Agrega $71 en desodorantes participantes de Old Spice, Gillette y Secret a tu carrito",
+        "Asegúrate de que se aplique la oferta de compra uno y obtén el segundo al 50% de descuento",
+        "Completa tu pedido para recoger en tienda",
+        "Sube tu recibo a Ibotta para obtener reembolsos adicionales"
+      ]
+    },
+    "retail_price": 71,
+    "coupons_total": 0,
+    "oop_cost": 71,
+    "rewards_back": 19,
+    "rewards_type": "Walgreens Cash",
+    "net_cost": 52,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/stacking-deal-at-walgreens-get-71-in-pg-products-for-free-just-use-your-phone-ibotta.html"
+  },
+  {
+    "id": "cvs-cvs-photo-50-off-personalized-drinkware-11-ounce-mug-9-99-12-ounce-can-cooler-9",
+    "store": "cvs",
+    "category": "household",
+    "title": {
+      "en": "CVS Photo 50% Off Personalized Drinkware: 11-Ounce Mug $9.99, 12-Ounce Can Cooler $9",
+      "es": "CVS Photo 50% Off Personalized Drinkware: 11-Ounce Mug $9.99, 12-Ounce Can Cooler $9"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "Thumb Score: +43",
+        "CVS.com [ cvs.com ] offers 50% Off Select Personalized Drinkware w/ promo code CHEERS . Select free store pick-up",
+        "Example Deals: [LIST][*] Mugs [ cvs.com ] 11-Ounce $8.99",
+        "Ounce $9.99"
+      ],
+      "es": [
+        "Thumb Score: +43",
+        "CVS.com [ cvs.com ] offers 50% Off Select Personalized Drinkware w/ promo code CHEERS . Select free store pick-up",
+        "Example Deals: [LIST][*] Mugs [ cvs.com ] 11-Ounce $8.99",
+        "Ounce $9.99"
+      ]
+    },
+    "retail_price": 9.99,
+    "coupons_total": 5,
+    "oop_cost": 4.99,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 4.99,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20562660-cvs-photo-50-off-personalized-drinkware-11-ounce-mug-9-99-12-ounce-can-cooler-9-99-22-ounce-tumbler-14-99-free-store-pick-up-8-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "target-zebra-creative-travel-artist-markers-26pk",
+    "store": "target",
+    "category": "personal",
+    "title": {
+      "en": "Zebra Creative Travel Artist Markers 26pk",
+      "es": "Marcadores artísticos Zebra Creative Travel de 26 unidades"
+    },
+    "size": {
+      "en": "26pk",
+      "es": "26 unidades"
+    },
+    "steps": {
+      "en": [
+        "Buy one Zebra Creative Travel Artist Markers 26pk for $14.99",
+        "Pay $14.99 at the register",
+        "Submit receipt to Ibotta for $3 rebate"
+      ],
+      "es": [
+        "Compra un paquete de marcadores artísticos Zebra Creative Travel de 26 unidades por $14.99",
+        "Paga $14.99 en la caja",
+        "Envía tu recibo a Ibotta para obtener un reembolso de $3"
+      ]
+    },
+    "retail_price": 14.99,
+    "coupons_total": 0,
+    "oop_cost": 14.99,
+    "rewards_back": 3,
+    "rewards_type": "Ibotta",
+    "net_cost": 11.99,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/zebra-26pk-creative-travel-artist-markers-just-11-99-each-at-target-reg-29-99-just-use-your-phone-ibotta.html"
+  },
+  {
+    "id": "cvs-50-off-cvs-custom-photo-drinkware-w-free-same-day-pickup-gift-ideas-from-8-99",
+    "store": "cvs",
+    "category": "household",
+    "title": {
+      "en": "50% Off CVS Custom Photo Drinkware w/ Free Same-Day Pickup | Gift Ideas from $8.99",
+      "es": "50% Off CVS Custom Photo Drinkware w/ Free Same-Day Pickup | Gift Ideas from $8.99"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "Through December 26th, CVS Photo is offering 50% off same-day drinkware when you use the promo code CHEERS at checkout! Save on custom mugs, tumblers, and more that make easy, uniquely personal last-minute gifts. The sky’s the limit when it comes to designs, as they offer tons of premade collages and templates, or you can […]"
+      ],
+      "es": [
+        "Through December 26th, CVS Photo is offering 50% off same-day drinkware when you use the promo code CHEERS at checkout! Save on custom mugs, tumblers, and more that make easy, uniquely personal last-minute gifts. The sky’s the limit when it comes to designs, as they offer tons of premade collages and templates, or you can […]"
+      ]
+    },
+    "retail_price": 8.99,
+    "coupons_total": 4.5,
+    "oop_cost": 4.49,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 4.49,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://hip2save.com/deals/cvs-photo-drinkware/"
+  },
+  {
+    "id": "target-old-spice-holiday-gift-packs",
+    "store": "target",
+    "category": "personal",
+    "title": {
+      "en": "Old Spice Holiday Gift Packs",
+      "es": "Paquetes de regalo navideños Old Spice"
+    },
+    "size": {
+      "en": "Windborn Holiday Pack",
+      "es": "Paquete navideño Windborn"
+    },
+    "steps": {
+      "en": [
+        "Buy two Old Spice Windborn Holiday Packs for $15 each",
+        "Pay $22.50 at the register due to BOGO 50% off sale",
+        "Scan receipt into Ibotta app to claim $10 rebate"
+      ],
+      "es": [
+        "Compra dos paquetes de regalo Old Spice Windborn por $15 cada uno",
+        "Paga $22.50 en la caja gracias a la oferta de compra uno y obtén el segundo al 50% de descuento",
+        "Escanea tu recibo en la aplicación Ibotta para reclamar el reembolso de $10"
+      ]
+    },
+    "retail_price": 22.5,
+    "coupons_total": 0,
+    "oop_cost": 22.5,
+    "rewards_back": 10,
+    "rewards_type": "Ibotta",
+    "net_cost": 12.5,
+    "is_digital_only": false,
+    "requires_app": true,
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/old-spice-holiday-gift-packs-as-low-as-5-69-each-at-target-just-use-your-phone-ibotta.html"
+  },
+  {
+    "id": "walgreens-ferrero-rocher-premium-chocolates",
+    "store": "walgreens",
+    "category": "food",
+    "title": {
+      "en": "Ferrero Rocher Premium Chocolates",
+      "es": "Chocolates Ferrero Rocher Premium"
+    },
+    "size": {
+      "en": "not specified",
+      "es": "no especificado"
+    },
+    "steps": {
+      "en": [
+        "Add 4 Ferrero Rocher Premium Chocolates to your cart at $9.99 each",
+        "Apply promo code MERRY20 at checkout",
+        "Select free store pickup"
+      ],
+      "es": [
+        "Agrega 4 chocolates Ferrero Rocher Premium a tu carrito a $9.99 cada uno",
+        "Aplica el código promocional MERRY20 al pagar",
+        "Selecciona recolección gratuita en tienda"
+      ]
+    },
+    "retail_price": 39.96,
+    "coupons_total": 27.97,
+    "oop_cost": 11.99,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 11.99,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://hip2save.com/deals/walgreens-ferrero-rocher/"
+  },
+  {
+    "id": "target-milk-bone-dog-advent-calendars",
+    "store": "target",
+    "category": "household",
+    "title": {
+      "en": "Milk-Bone Dog Advent Calendars",
+      "es": "Calendarios de Adviento para perros Milk-Bone"
+    },
+    "size": {
+      "en": "select pet treats",
+      "es": "premios seleccionados para mascotas"
+    },
+    "steps": {
+      "en": [
+        "Buy two Milk-Bone Dog Advent Calendars at $7.49 each",
+        "Pay $14.98 at the register",
+        "Receive a $5 Target Gift Card for buying two"
+      ],
+      "es": [
+        "Compra dos calendarios de Adviento para perros Milk-Bone a $7.49 cada uno",
+        "Paga $14.98 en la caja",
+        "Recibe una tarjeta de regalo de Target de $5 por comprar dos"
+      ]
+    },
+    "retail_price": 14.98,
+    "coupons_total": 0,
+    "oop_cost": 14.98,
+    "rewards_back": 5,
+    "rewards_type": "Gift card",
+    "net_cost": 9.98,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://www.freestufffinder.com/milk-bone-dog-advent-calendar-6-99-at-target/"
   }
 ]
