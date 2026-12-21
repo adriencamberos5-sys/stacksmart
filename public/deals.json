@@ -3134,5 +3134,379 @@
     "added_at": "2026-12-21",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20563122-51-xx-wags-pick-up-get-25-wags-cash-braun-series-3-rechargeable-wet-dry-men-s-electric-shaver-1-0-set-15-reg-rolls-of-bounty?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-pepsi-family-12pk-12oz-cans",
+    "store": "walgreens",
+    "category": "food",
+    "title": {
+      "en": "Pepsi Family 12pk 12oz Cans",
+      "es": "Latas de Pepsi Family de 12oz en paquete de 12"
+    },
+    "size": {
+      "en": "12pk 12oz Cans",
+      "es": "Paquete de 12 latas de 12oz"
+    },
+    "steps": {
+      "en": [
+        "Clip the $3 off 4 select Pepsi products digital coupon in the Walgreens app",
+        "Purchase 7 select Pepsi Family 12pk 12oz cans",
+        "Pay at the register and receive $10 Walgreens Cash"
+      ],
+      "es": [
+        "Guarda el cupón digital de $3 de descuento en 4 productos Pepsi seleccionados en la aplicación de Walgreens",
+        "Compra 7 paquetes de 12 latas de 12oz de Pepsi Family seleccionados",
+        "Paga en la caja y recibe $10 en Walgreens Cash"
+      ]
+    },
+    "retail_price": 31.98,
+    "coupons_total": 3,
+    "oop_cost": 28.98,
+    "rewards_back": 10,
+    "rewards_type": "Walgreens Cash",
+    "net_cost": 18.98,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20566329-pepsi-family-12pk-12oz-cans-7-for-31-98-10-walgreens-cash?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walmart-kinder-chocolate-4-bars",
+    "store": "walmart",
+    "category": "food",
+    "title": {
+      "en": "Kinder Chocolate 4 Bars",
+      "es": "Kinder Chocolate 4 barras"
+    },
+    "size": {
+      "en": "4 bars",
+      "es": "4 barras"
+    },
+    "steps": {
+      "en": [
+        "Find Kinder Chocolate 4 bars at Walmart for $1.27",
+        "Clip the $1.27 Walmart Cash offer in the app",
+        "Purchase the item to receive the credit"
+      ],
+      "es": [
+        "Busca las barras de chocolate Kinder de 4 unidades en Walmart por $1.27",
+        "Aplica la oferta de $1.27 en Walmart Cash desde la aplicación",
+        "Compra el producto para recibir el crédito"
+      ]
+    },
+    "retail_price": 1.27,
+    "coupons_total": 1.27,
+    "oop_cost": 0,
+    "rewards_back": 0,
+    "rewards_type": "Walmart Cash",
+    "net_cost": 0,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://www.freestufffinder.com/free-kinder-chocolate-bar-at-walmart/"
+  },
+  {
+    "id": "walgreens-schick-razors",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Schick Razors",
+      "es": "Rastrillos Schick"
+    },
+    "size": {
+      "en": "Select varieties",
+      "es": "Variedades seleccionadas"
+    },
+    "steps": {
+      "en": [
+        "Clip the $2 off 1 digital coupon in the Walgreens app",
+        "Add 1 Men's Schick Razor priced at $10.99 to your cart",
+        "Add 1 Women's Schick Razor priced at $10.99 to your cart",
+        "Pay $19.98 at the register",
+        "Receive $10 Walgreens Cash"
+      ],
+      "es": [
+        "Recorta el cupón digital de $2 de descuento en la aplicación de Walgreens",
+        "Agrega 1 rastrillo Schick para hombre con precio de $10.99 a tu carrito",
+        "Agrega 1 rastrillo Schick para mujer con precio de $10.99 a tu carrito",
+        "Paga $19.98 en la caja",
+        "Recibe $10 en Walgreens Cash"
+      ]
+    },
+    "retail_price": 21.98,
+    "coupons_total": 2,
+    "oop_cost": 19.98,
+    "rewards_back": 10,
+    "rewards_type": "Walgreens Cash",
+    "net_cost": 9.98,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20566200-spend-20-on-select-schick-razors-earn-10-walgreens-cash?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-folgers-ground-medium-classic-roast-coffee",
+    "store": "walgreens",
+    "category": "food",
+    "title": {
+      "en": "Folgers Ground Medium Classic Roast Coffee",
+      "es": "Café molido Folgers Classic Roast"
+    },
+    "size": {
+      "en": "25.9oz",
+      "es": "25.9 onzas"
+    },
+    "steps": {
+      "en": [
+        "Clip the $2 manufacturer coupon on the product page.",
+        "Add the coffee to your cart.",
+        "Apply promo code MERRY20 at checkout for an additional 20% off.",
+        "Select free store pickup for orders of $10 or more."
+      ],
+      "es": [
+        "Recorta el cupón del fabricante de $2 en la página del producto.",
+        "Agrega el café a tu carrito.",
+        "Aplica el código promocional MERRY20 al pagar para obtener un 20% de descuento adicional.",
+        "Selecciona retiro gratuito en tienda para pedidos de $10 o más."
+      ]
+    },
+    "retail_price": 10.99,
+    "coupons_total": 3,
+    "oop_cost": 7.99,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 7.99,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20562855-folgers-ground-medium-classic-roast-coffee-25-9-oz-or-folgers-colombian-ground-coffee-22-6-oz-7-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-all-laundry-detergent-or-pods",
+    "store": "walgreens",
+    "category": "laundry",
+    "title": {
+      "en": "All Laundry Detergent or Pods",
+      "es": "Detergente para ropa o cápsulas All"
+    },
+    "size": {
+      "en": "30oz liquid or 19ct pods",
+      "es": "Líquido de 30oz o cápsulas de 19 unidades"
+    },
+    "steps": {
+      "en": [
+        "Add 2 All laundry products to cart for pickup",
+        "Clip the $1.50 off digital coupon",
+        "Apply promo code MERRY20 at checkout"
+      ],
+      "es": [
+        "Agrega 2 productos de lavandería All al carrito para recoger en tienda",
+        "Aplica el cupón digital de $1.50 de descuento",
+        "Usa el código promocional MERRY20 al pagar"
+      ]
+    },
+    "retail_price": 6,
+    "coupons_total": 2.7,
+    "oop_cost": 3.3,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 3.3,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20565876-2-6-acs-and-bogo-pick-up-walgreens-all-30oz-detergents-or-19-ct-pods-at-link?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-charmin-mega-xl-toilet-paper-rolls",
+    "store": "walgreens",
+    "category": "household",
+    "title": {
+      "en": "Charmin Mega XL Toilet Paper Rolls",
+      "es": "Papel higiénico Charmin Mega XL"
+    },
+    "size": {
+      "en": "12-Ct",
+      "es": "Paquete de 12 unidades"
+    },
+    "steps": {
+      "en": [
+        "Buy 3 packs of Charmin Mega XL 12-ct for $51.75",
+        "Add a small filler item to reach $50 subtotal",
+        "Complete order with free store pickup",
+        "Earn $25 in Walgreens Cash"
+      ],
+      "es": [
+        "Compra 3 paquetes de Charmin Mega XL de 12 unidades por $51.75",
+        "Agrega un artículo pequeño para alcanzar un subtotal de $50",
+        "Completa la orden con retiro gratuito en tienda",
+        "Recibe $25 en Walgreens Cash"
+      ]
+    },
+    "retail_price": 51.75,
+    "coupons_total": 0,
+    "oop_cost": 51.75,
+    "rewards_back": 25,
+    "rewards_type": "Walgreens Cash",
+    "net_cost": 26.75,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20563095-51-73-walgreens-pick-up-earn-25-wags-cash-and-15-p-g-rebate-3-x-charmin-ultra-strong-or-soft-12-mega-72-rolls-filler?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-schick-disposable-razors",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Schick Disposable Razors",
+      "es": "Rastrillos desechables Schick"
+    },
+    "size": {
+      "en": "Select varieties",
+      "es": "Variedades seleccionadas"
+    },
+    "steps": {
+      "en": [
+        "Add 2 Schick disposable razors priced at $8.99 to your cart",
+        "Clip the $3 off digital coupon",
+        "Apply promo code MERRY20 at checkout"
+      ],
+      "es": [
+        "Agrega 2 rastrillos desechables Schick con precio de $8.99 a tu carrito",
+        "Aplica el cupón digital de $3 de descuento",
+        "Usa el código promocional MERRY20 al pagar"
+      ]
+    },
+    "retail_price": 13.48,
+    "coupons_total": 4.79,
+    "oop_cost": 8.69,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 8.69,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20565903-2-8-40-select-schick-mens-or-womens-disposable-razors-ac-bogo50-walgreens-pick-up-10?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "target-brightroom-storage-organization",
+    "store": "target",
+    "category": "household",
+    "title": {
+      "en": "Brightroom Storage & Organization",
+      "es": "Almacenamiento y organización Brightroom"
+    },
+    "size": {
+      "en": "Select items",
+      "es": "Artículos seleccionados"
+    },
+    "steps": {
+      "en": [
+        "Visit Target store",
+        "Find Brightroom storage items on sale for 20% off"
+      ],
+      "es": [
+        "Visita la tienda Target",
+        "Busca artículos de almacenamiento Brightroom con un 20% de descuento"
+      ]
+    },
+    "retail_price": 5.6,
+    "coupons_total": 1.12,
+    "oop_cost": 4.48,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 4.48,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://www.freestufffinder.com/target-brightroom-storage/"
+  },
+  {
+    "id": "walgreens-ferrero-rocher-gourmet-hazelnut-milk-chocolate-gift-box",
+    "store": "walgreens",
+    "category": "food",
+    "title": {
+      "en": "Ferrero Rocher Gourmet Hazelnut Milk Chocolate Gift Box",
+      "es": "Caja de regalo de chocolates Ferrero Rocher Gourmet Hazelnut Milk Chocolate"
+    },
+    "size": {
+      "en": "24 count",
+      "es": "24 unidades"
+    },
+    "steps": {
+      "en": [
+        "Add 2 Ferrero Rocher 24 count boxes to your cart",
+        "Apply promo code MERRY20 at checkout",
+        "Select free store pickup"
+      ],
+      "es": [
+        "Agrega 2 cajas de Ferrero Rocher de 24 unidades a tu carrito",
+        "Aplica el código promocional MERRY20 al pagar",
+        "Selecciona retiro gratuito en tienda"
+      ]
+    },
+    "retail_price": 13.59,
+    "coupons_total": 2.72,
+    "oop_cost": 10.87,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 10.87,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-28",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20565999-select-ferrero-rocher-buy-1-get-1-free-extra-20-off-2x-24-count-for-13-59-and-more?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-nivea-body-wash",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Nivea Body Wash",
+      "es": "Gel de baño Nivea"
+    },
+    "size": {
+      "en": "20 oz",
+      "es": "20 oz"
+    },
+    "steps": {
+      "en": [
+        "Buy two 20 oz Nivea Body Wash bottles",
+        "The buy one get one free discount will apply automatically at checkout"
+      ],
+      "es": [
+        "Compra dos botellas de gel de baño Nivea de 20 oz",
+        "El descuento de compra uno y lleva otro gratis se aplicará automáticamente al pagar"
+      ]
+    },
+    "retail_price": 7,
+    "coupons_total": 3.5,
+    "oop_cost": 3.5,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 3.5,
+    "is_digital_only": true,
+    "requires_app": false,
+    "expires_at": "2027-01-02",
+    "added_at": "2026-12-21",
+    "needs_review": true,
+    "source_url": "https://www.freestufffinder.com/nivea-body-wash-3-50-each-at-cvs/"
   }
 ]
