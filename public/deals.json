@@ -981,35 +981,35 @@
       "es": "Toallitas desmaquillantes Neutrogena"
     },
     "size": {
-      "en": "25ct",
-      "es": "25 unidades"
+      "en": "2 pack",
+      "es": "paquete de 2"
     },
     "steps": {
       "en": [
-        "Clip the $4 digital coupon in the CVS app.",
-        "Buy 2 packs of Neutrogena Makeup Remover Cleansing Towelettes (25ct) priced at $6.99 each.",
-        "Pay $9.98 at the register.",
-        "Receive $7 ExtraBucks for buying 2."
+        "Clip the digital coupon in the CVS app",
+        "Add 2 packs of Neutrogena makeup remover wipes to your cart for pickup",
+        "Pay at the store",
+        "Receive $7 ExtraBucks"
       ],
       "es": [
-        "Aplica el cupón digital de $4 en la aplicación de CVS.",
-        "Compra 2 paquetes de toallitas desmaquillantes Neutrogena (25 unidades) a $6.99 cada uno.",
-        "Paga $9.98 en la caja.",
-        "Recibe $7 en ExtraBucks por la compra de 2."
+        "Corta el cupón digital en la aplicación de CVS",
+        "Agrega 2 paquetes de toallitas desmaquillantes Neutrogena a tu carrito para recoger en tienda",
+        "Paga en la tienda",
+        "Recibe $7 en ExtraBucks"
       ]
     },
-    "retail_price": 13.98,
-    "coupons_total": 4,
-    "oop_cost": 9.98,
+    "retail_price": 9.98,
+    "coupons_total": 7,
+    "oop_cost": 2.98,
     "rewards_back": 7,
     "rewards_type": "ExtraBucks",
-    "net_cost": 2.98,
+    "net_cost": -4.02,
     "is_digital_only": true,
     "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-22",
     "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20528793-cvs-2-x-neutrogena-makeup-remover-cleansing-towelettes-25ct-7-ecb-9-98ac?utm_source=rss&utm_content=def&utm_medium=RSS2"
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/neutrogena-makeup-remover-wipes-as-low-as-1-49-each-at-cvs-pick-up-deal-2.html"
   },
   {
     "id": "walgreens-tide-liquid-laundry-detergent",
@@ -3882,5 +3882,371 @@
     "added_at": "2026-12-22",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20563122-51-xx-wags-pick-up-get-25-wags-cash-braun-series-3-rechargeable-wet-dry-men-s-electric-shaver-1-0-set-15-reg-rolls-of-bounty?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-eucerin-eczema-relief-cream",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Eucerin Eczema Relief Cream",
+      "es": "Crema Eucerin Eczema Relief"
+    },
+    "size": {
+      "en": "select items",
+      "es": "artículos seleccionados"
+    },
+    "steps": {
+      "en": [
+        "Buy 2 Eucerin Eczema Relief Creams at $12.99 each",
+        "Pay $25.98 at the register",
+        "Receive $10 ExtraBucks for spending $20",
+        "Submit receipt to Ibotta for $6 back ($3 per item)"
+      ],
+      "es": [
+        "Compra 2 cremas Eucerin Eczema Relief a $12.99 cada una",
+        "Paga $25.98 en la caja",
+        "Recibe $10 en ExtraBucks por gastar $20",
+        "Envía tu recibo a Ibotta para recibir $6 de reembolso ($3 por artículo)"
+      ]
+    },
+    "retail_price": 25.98,
+    "coupons_total": 0,
+    "oop_cost": 25.98,
+    "rewards_back": 16,
+    "rewards_type": "ExtraBucks and Ibotta",
+    "net_cost": 9.98,
+    "is_digital_only": false,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-22",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/eucerin-eczema-relief-cream-as-low-as-4-99-each-at-cvs-reg-12-99-just-use-your-phone-ibotta.html"
+  },
+  {
+    "id": "target-vaseline-comfort-body-lotion",
+    "store": "target",
+    "category": "personal",
+    "title": {
+      "en": "Vaseline Comfort Body Lotion",
+      "es": "Loción corporal Vaseline Comfort"
+    },
+    "size": {
+      "en": "2 oz",
+      "es": "2 oz"
+    },
+    "steps": {
+      "en": [
+        "Find Vaseline Comfort Body Lotion 2 oz on the shelf",
+        "Apply the $2 off store discount at checkout"
+      ],
+      "es": [
+        "Busca la loción corporal Vaseline Comfort de 2 oz en el estante",
+        "Aplica el descuento de tienda de $2 al pagar"
+      ]
+    },
+    "retail_price": 2,
+    "coupons_total": 2,
+    "oop_cost": 0,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 0,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2027-01-02",
+    "added_at": "2026-12-22",
+    "needs_review": true,
+    "source_url": "https://www.freestufffinder.com/free-vaseline-body-lotion-at-target/"
+  },
+  {
+    "id": "cvs-cvs-b-m-12-13-19-buy-50-of-select-merchant-gift-cards-get-10-extra-bucks-plus-pos",
+    "store": "cvs",
+    "category": "household",
+    "title": {
+      "en": "CVS B&M 12/13-19 Buy $50 of select merchant Gift Cards, get $10 Extra Bucks plus pos",
+      "es": "CVS B&M 12/13-19 Buy $50 of select merchant Gift Cards, get $10 Extra Bucks plus pos"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "Deal is in store only starting sunday 12/13. Must use your extra care account to get the Extra Bucks print out."
+      ],
+      "es": [
+        "Deal is in store only starting sunday 12/13. Must use your extra care account to get the Extra Bucks print out."
+      ]
+    },
+    "retail_price": 50,
+    "coupons_total": 0,
+    "oop_cost": 50,
+    "rewards_back": 20.5,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 29.5,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-29",
+    "added_at": "2026-12-22",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20519691-cvs-b-m-12-13-19-buy-50-of-select-merchant-gift-cards-get-10-extra-bucks-plus-possible-10-50-back-on-capital-one-credit-card?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-garnier-fructis-shampoo-conditioner",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Garnier Fructis Shampoo & Conditioner",
+      "es": "Shampoo y Acondicionador Garnier Fructis"
+    },
+    "size": {
+      "en": "starting at $5.29",
+      "es": "desde $5.29"
+    },
+    "steps": {
+      "en": [
+        "Clip the $3 off 2 digital coupon in the CVS app",
+        "Add 2 Garnier Fructis products to your cart",
+        "Pay $7.58 at checkout",
+        "Receive $3 ExtraBucks"
+      ],
+      "es": [
+        "Aplica el cupón digital de $3 de descuento en 2 en la aplicación de CVS",
+        "Agrega 2 productos Garnier Fructis a tu carrito",
+        "Paga $7.58 al finalizar la compra",
+        "Recibe $3 en ExtraBucks"
+      ]
+    },
+    "retail_price": 10.58,
+    "coupons_total": 3,
+    "oop_cost": 7.58,
+    "rewards_back": 3,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 4.58,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-22",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/garnier-fructis-shampoo-conditioner-only-2-29-each-at-cvs-just-use-your-phone.html"
+  },
+  {
+    "id": "walgreens-last-chance-walgreens-custom-bottle-labels-easy-holiday-gift",
+    "store": "walgreens",
+    "category": "household",
+    "title": {
+      "en": "Last Chance! Walgreens Custom Bottle Labels (Easy Holiday Gift!)",
+      "es": "Last Chance! Walgreens Custom Bottle Labels (Easy Holiday Gift!)"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "Need an easy last-minute hostess or Christmas gift that doesn’t look last-minute? We’ve got you! Today, December 22nd, is the last day to scoot over to Walgreens to score 70% off Custom Bottle Labels when you use promo code BOTTLE12 at checkout! Even better, you can choose free in-store pickup! 🙌 Walgreens Custom Bottle Label $3.99 […]"
+      ],
+      "es": [
+        "Need an easy last-minute hostess or Christmas gift that doesn’t look last-minute? We’ve got you! Today, December 22nd, is the last day to scoot over to Walgreens to score 70% off Custom Bottle Labels when you use promo code BOTTLE12 at checkout! Even better, you can choose free in-store pickup! 🙌 Walgreens Custom Bottle Label $3.99 […]"
+      ]
+    },
+    "retail_price": 3.99,
+    "coupons_total": 2.99,
+    "oop_cost": 1,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 1,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-29",
+    "added_at": "2026-12-22",
+    "needs_review": true,
+    "source_url": "https://hip2save.com/deals/walgreens-custom-bottle-label/"
+  },
+  {
+    "id": "walgreens-e-l-f-make-up-accessories",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "e.l.f. Make Up Accessories",
+      "es": "Accesorios de maquillaje e.l.f."
+    },
+    "size": {
+      "en": "2 count",
+      "es": "2 unidades"
+    },
+    "steps": {
+      "en": [
+        "Mix and match two e.l.f. Make Up Accessories priced at $3 each",
+        "Clip the $3 off 2 rebate coupon on the product page",
+        "Pay $6 at the register",
+        "Follow email instructions to claim your $3 rebate via Paypal"
+      ],
+      "es": [
+        "Combina dos accesorios de maquillaje e.l.f. a $3 cada uno",
+        "Activa el cupón de reembolso de $3 en la compra de 2 en la página del producto",
+        "Paga $6 en la caja",
+        "Sigue las instrucciones del correo electrónico para reclamar tu reembolso de $3 vía Paypal"
+      ]
+    },
+    "retail_price": 6,
+    "coupons_total": 0,
+    "oop_cost": 6,
+    "rewards_back": 3,
+    "rewards_type": "Paypal",
+    "net_cost": 3,
+    "is_digital_only": true,
+    "requires_app": false,
+    "expires_at": "2026-12-29",
+    "added_at": "2026-12-22",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20572092-e-l-f-make-up-accessories-2-for-6-3-rebate-via-paypal?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-pepsi-12-packs-and-lay-s-chips",
+    "store": "walgreens",
+    "category": "food",
+    "title": {
+      "en": "Pepsi 12-packs and Lay's Chips",
+      "es": "Refrescos Pepsi de 12 latas y papas Lay's"
+    },
+    "size": {
+      "en": "12-pack soda and standard size chips",
+      "es": "Paquete de 12 refrescos y papas tamaño estándar"
+    },
+    "steps": {
+      "en": [
+        "Clip the $3/4 digital coupon in the Walgreens app",
+        "Buy 4 Pepsi 12-packs and 2 bags of Lay's chips to reach $30",
+        "Scan your myWalgreens account at checkout",
+        "Pay $27 and receive $10 in Walgreens Cash"
+      ],
+      "es": [
+        "Aplica el cupón digital de $3/4 en la aplicación de Walgreens",
+        "Compra 4 paquetes de 12 refrescos Pepsi y 2 bolsas de papas Lay's para alcanzar los $30",
+        "Escanea tu cuenta myWalgreens al pagar",
+        "Paga $27 y recibe $10 en Walgreens Cash"
+      ]
+    },
+    "retail_price": 30,
+    "coupons_total": 3,
+    "oop_cost": 27,
+    "rewards_back": 10,
+    "rewards_type": "Walgreens Cash",
+    "net_cost": 17,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-22",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/soda-chips-deal-pay-21-for-80-in-pepsi-lays-at-walgreens-just-use-your-phone.html"
+  },
+  {
+    "id": "walgreens-coca-cola-or-sprite-12-pack-soda",
+    "store": "walgreens",
+    "category": "food",
+    "title": {
+      "en": "Coca-Cola or Sprite 12-pack soda",
+      "es": "Refrescos Coca-Cola o Sprite de 12 latas"
+    },
+    "size": {
+      "en": "12 pack",
+      "es": "paquete de 12"
+    },
+    "steps": {
+      "en": [
+        "Buy 5 packs of Coca-Cola or Sprite 12-packs for $23.98",
+        "Pay $23.98 at the register",
+        "Submit receipt to Ibotta for $1.25 back on 2 Sprite packs"
+      ],
+      "es": [
+        "Compra 5 paquetes de 12 latas de Coca-Cola o Sprite por $23.98",
+        "Paga $23.98 en la caja",
+        "Sube tu recibo a Ibotta para recibir $1.25 de reembolso por 2 paquetes de Sprite"
+      ]
+    },
+    "retail_price": 23.98,
+    "coupons_total": 0,
+    "oop_cost": 23.98,
+    "rewards_back": 1.25,
+    "rewards_type": "Ibotta",
+    "net_cost": 22.73,
+    "is_digital_only": false,
+    "requires_app": true,
+    "expires_at": "2026-12-29",
+    "added_at": "2026-12-22",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/walgreens-soda-deal-get-coca-cola-sprite-12-packs-as-low-as-4-55-each-at-walgreens.html"
+  },
+  {
+    "id": "cvs-cvs-customized-photo-mug-9-great-gift",
+    "store": "cvs",
+    "category": "household",
+    "title": {
+      "en": "CVS Customized Photo Mug $9 | Great Gift",
+      "es": "CVS Customized Photo Mug $9 | Great Gift"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "Super deals for gifts at CVS! CVS Customized Photo Mug $9 (Reg. $17.99) | Great Gift! Once you have uploaded your photo and personalize and use coupon code CHEERS for 50% Off at checkout So many options     For Even More Awesome Online Deals"
+      ],
+      "es": [
+        "Super deals for gifts at CVS! CVS Customized Photo Mug $9 (Reg. $17.99) | Great Gift! Once you have uploaded your photo and personalize and use coupon code CHEERS for 50% Off at checkout So many options     For Even More Awesome Online Deals"
+      ]
+    },
+    "retail_price": 17.99,
+    "coupons_total": 8.99,
+    "oop_cost": 9,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 9,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-29",
+    "added_at": "2026-12-22",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/cvs-customized-photo-mug-9-reg-17-99-great-gift.html"
+  },
+  {
+    "id": "cvs-downy-and-puffs-household-deal",
+    "store": "cvs",
+    "category": "household",
+    "title": {
+      "en": "Downy and Puffs Household Deal",
+      "es": "Oferta en productos para el hogar Downy y Puffs"
+    },
+    "size": {
+      "en": "Select varieties",
+      "es": "Variedades seleccionadas"
+    },
+    "steps": {
+      "en": [
+        "Clip digital coupons in the CVS app",
+        "Buy $33 worth of participating Downy and Puffs products",
+        "Scan your CVS card at checkout",
+        "Receive $10 ExtraBucks"
+      ],
+      "es": [
+        "Recorta los cupones digitales en la aplicación de CVS",
+        "Compra $33 en productos participantes de Downy y Puffs",
+        "Escanea tu tarjeta de CVS al pagar",
+        "Recibe $10 en ExtraBucks"
+      ]
+    },
+    "retail_price": 33,
+    "coupons_total": 0,
+    "oop_cost": 33,
+    "rewards_back": 10,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 23,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-22",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/pay-10-for-33-in-downy-puffs-at-cvs-just-use-your-phone.html"
   }
 ]
