@@ -2909,7 +2909,7 @@
     "category": "food",
     "title": {
       "en": "Nestle Tollhouse Baking Chips",
-      "es": "Chispas de chocolate para hornear Nestle Tollhouse"
+      "es": "Chispas para hornear Nestle Tollhouse"
     },
     "size": {
       "en": "Milk Chocolate or Semi Sweet",
@@ -2935,10 +2935,10 @@
     "net_cost": 11,
     "is_digital_only": true,
     "requires_app": true,
-    "expires_at": "2026-12-28",
-    "added_at": "2026-12-21",
+    "expires_at": "2026-12-29",
+    "added_at": "2026-12-22",
     "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20564580-hershey-and-nestle-tollhouse-milk-chocolate-or-semi-sweet-baking-chips-4-for-11-dollar-general-and-family-dollar?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    "source_url": "https://slickdeals.net/f/20564580-hershey-and-nestle-tollhouse-milk-chocolate-or-semi-sweet-baking-chips-4-for-11-dollar-general-and-family-dollar?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
     "id": "dollar-general-hershey-baking-chips",
@@ -2946,7 +2946,7 @@
     "category": "food",
     "title": {
       "en": "Hershey Baking Chips",
-      "es": "Chispas de chocolate para hornear Hershey"
+      "es": "Chispas para hornear Hershey"
     },
     "size": {
       "en": "Milk Chocolate or Semi Sweet",
@@ -2972,10 +2972,10 @@
     "net_cost": 11,
     "is_digital_only": true,
     "requires_app": true,
-    "expires_at": "2026-12-28",
-    "added_at": "2026-12-21",
+    "expires_at": "2026-12-29",
+    "added_at": "2026-12-22",
     "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20564580-hershey-and-nestle-tollhouse-milk-chocolate-or-semi-sweet-baking-chips-4-for-11-dollar-general-and-family-dollar?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    "source_url": "https://slickdeals.net/f/20564580-hershey-and-nestle-tollhouse-milk-chocolate-or-semi-sweet-baking-chips-4-for-11-dollar-general-and-family-dollar?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
     "id": "cvs-pampers-diapers",
@@ -3093,49 +3093,6 @@
     "source_url": "https://www.livingrichwithcoupons.com/2026/12/loreal-elvive-shampoo-conditioner-only-2-49-each-at-cvs-reg-7-69-just-use-your-phone.html"
   },
   {
-    "id": "walgreens-braun-series-3-electric-shaver",
-    "store": "walgreens",
-    "category": "personal",
-    "title": {
-      "en": "Braun Series 3 Electric Shaver",
-      "es": "Afeitadora eléctrica Braun Series 3"
-    },
-    "size": {
-      "en": "1 count",
-      "es": "1 unidad"
-    },
-    "steps": {
-      "en": [
-        "Clip the spend $45 on P&G earn $15 Walgreens Cash offer",
-        "Clip the booster offer to earn $10 Walgreens Cash on $50 spend",
-        "Add Braun Series 3 Shaver to cart",
-        "Add Bounty Paper Towels to cart",
-        "Clip the $2/1 Bounty coupon",
-        "Complete purchase for pickup or shipping"
-      ],
-      "es": [
-        "Activa la oferta de gastar $45 en productos P&G para ganar $15 en Walgreens Cash",
-        "Activa el cupón de refuerzo para ganar $10 en Walgreens Cash al gastar $50",
-        "Agrega la afeitadora Braun Series 3 al carrito",
-        "Agrega las toallas de papel Bounty al carrito",
-        "Activa el cupón de $2/1 para Bounty",
-        "Completa la compra para recoger en tienda o envío"
-      ]
-    },
-    "retail_price": 51,
-    "coupons_total": 2,
-    "oop_cost": 49,
-    "rewards_back": 25,
-    "rewards_type": "Walgreens Cash",
-    "net_cost": 24,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-21",
-    "added_at": "2026-12-21",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20563122-51-xx-wags-pick-up-get-25-wags-cash-braun-series-3-rechargeable-wet-dry-men-s-electric-shaver-1-0-set-15-reg-rolls-of-bounty?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
     "id": "walgreens-pepsi-family-12pk-12oz-cans",
     "store": "walgreens",
     "category": "food",
@@ -3171,43 +3128,6 @@
     "added_at": "2026-12-21",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20566329-pepsi-family-12pk-12oz-cans-7-for-31-98-10-walgreens-cash?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "walmart-kinder-chocolate-4-bars",
-    "store": "walmart",
-    "category": "food",
-    "title": {
-      "en": "Kinder Chocolate 4 Bars",
-      "es": "Kinder Chocolate 4 barras"
-    },
-    "size": {
-      "en": "4 bars",
-      "es": "4 barras"
-    },
-    "steps": {
-      "en": [
-        "Find Kinder Chocolate 4 bars at Walmart for $1.27",
-        "Clip the $1.27 Walmart Cash offer in the app",
-        "Purchase the item to receive the credit"
-      ],
-      "es": [
-        "Busca las barras de chocolate Kinder de 4 unidades en Walmart por $1.27",
-        "Aplica la oferta de $1.27 en Walmart Cash desde la aplicación",
-        "Compra el producto para recibir el crédito"
-      ]
-    },
-    "retail_price": 1.27,
-    "coupons_total": 1.27,
-    "oop_cost": 0,
-    "rewards_back": 0,
-    "rewards_type": "Walmart Cash",
-    "net_cost": 0,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-21",
-    "added_at": "2026-12-21",
-    "needs_review": true,
-    "source_url": "https://www.freestufffinder.com/free-kinder-chocolate-bar-at-walmart/"
   },
   {
     "id": "walgreens-schick-razors",
@@ -3843,5 +3763,124 @@
     "added_at": "2026-12-21",
     "needs_review": true,
     "source_url": "https://www.freestufffinder.com/milk-bone-dog-advent-calendar-6-99-at-target/"
+  },
+  {
+    "id": "cvs-crest-3d-white-charcoal-teeth-whitening-toothpaste",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Crest 3D White Charcoal Teeth Whitening Toothpaste",
+      "es": "Pasta dental blanqueadora Crest 3D White Charcoal"
+    },
+    "size": {
+      "en": "2.4 ounces",
+      "es": "2.4 onzas"
+    },
+    "steps": {
+      "en": [
+        "Clip the $3 digital coupon in the CVS app.",
+        "Buy 2 Crest 3D White Charcoal toothpastes at $4 each.",
+        "Pay $5 at the register.",
+        "Receive $3 ExtraBucks."
+      ],
+      "es": [
+        "Recorta el cupón digital de $3 en la aplicación de CVS.",
+        "Compra 2 pastas dentales Crest 3D White Charcoal a $4 cada una.",
+        "Paga $5 en la caja.",
+        "Recibe $3 en ExtraBucks."
+      ]
+    },
+    "retail_price": 8,
+    "coupons_total": 3,
+    "oop_cost": 5,
+    "rewards_back": 3,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 2,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-29",
+    "added_at": "2026-12-22",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20570034-cvs-3-ecb-2-x-crest-3d-white-charcoal-teeth-whitening-toothpaste-2-4-ounces-5ac-1-each-after-coupon-ecb?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-lysol-power-toilet-bowl-cleaner",
+    "store": "cvs",
+    "category": "household",
+    "title": {
+      "en": "Lysol Power Toilet Bowl Cleaner",
+      "es": "Limpiador de inodoros Lysol Power"
+    },
+    "size": {
+      "en": "24 fl oz",
+      "es": "24 onzas líquidas"
+    },
+    "steps": {
+      "en": [
+        "Buy 2 Lysol Power Toilet Bowl Cleaner 24 fl oz",
+        "Pay $5.98 at the register",
+        "Receive $3 ExtraBucks"
+      ],
+      "es": [
+        "Compra 2 limpiadores de inodoros Lysol Power de 24 onzas líquidas",
+        "Paga $5.98 en la caja",
+        "Recibe $3 en ExtraBucks"
+      ]
+    },
+    "retail_price": 5.98,
+    "coupons_total": 0,
+    "oop_cost": 5.98,
+    "rewards_back": 3,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 2.98,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-29",
+    "added_at": "2026-12-22",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20570079-cvs-3ecb-2x-lysol-power-toilet-bowl-cleaner-atlantic-fresh-24-fl-oz-5-98-1-49-each-after-ecb?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-braun-series-3-rechargeable-wet-dry-men-s-electric-shaver",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Braun Series 3 Rechargeable Wet & Dry Men's Electric Shaver",
+      "es": "Afeitadora eléctrica para hombre Braun Series 3 recargable húmedo y seco"
+    },
+    "size": {
+      "en": "1.0 set",
+      "es": "1 set"
+    },
+    "steps": {
+      "en": [
+        "Clip the spend $45 on P&G earn $15 Walgreens Cash offer",
+        "Clip the booster in your account to earn $10 Walgreens Cash on $50 spend",
+        "Add the Braun shaver to your cart",
+        "Add the Bounty paper towels to your cart",
+        "Clip the $2/1 Bounty coupon",
+        "Complete your purchase for pickup or shipping"
+      ],
+      "es": [
+        "Activa la oferta de gastar $45 en productos P&G y recibe $15 en Walgreens Cash",
+        "Activa el cupón de refuerzo en tu cuenta para ganar $10 en Walgreens Cash al gastar $50",
+        "Agrega la afeitadora Braun a tu carrito",
+        "Agrega las toallas de papel Bounty a tu carrito",
+        "Activa el cupón de $2/1 para Bounty",
+        "Completa tu compra para recoger en tienda o envío"
+      ]
+    },
+    "retail_price": 51,
+    "coupons_total": 2,
+    "oop_cost": 49,
+    "rewards_back": 25,
+    "rewards_type": "Walgreens Cash",
+    "net_cost": 24,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-22",
+    "added_at": "2026-12-22",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20563122-51-xx-wags-pick-up-get-25-wags-cash-braun-series-3-rechargeable-wet-dry-men-s-electric-shaver-1-0-set-15-reg-rolls-of-bounty?utm_source=rss&utm_content=def&utm_medium=RSS2"
   }
 ]
