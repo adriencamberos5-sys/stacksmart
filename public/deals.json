@@ -981,35 +981,35 @@
       "es": "Toallitas desmaquillantes Neutrogena"
     },
     "size": {
-      "en": "2 pack",
-      "es": "paquete de 2"
+      "en": "25 count",
+      "es": "25 unidades"
     },
     "steps": {
       "en": [
-        "Clip the digital coupon in the CVS app",
-        "Add 2 packs of Neutrogena makeup remover wipes to your cart for pickup",
-        "Pay at the store",
+        "Buy 2 Neutrogena Makeup Remover Cleansing Towelettes 25ct at $6.99 each",
+        "Clip the $4 digital coupon in the CVS app",
+        "Pay $9.98 at the register",
         "Receive $7 ExtraBucks"
       ],
       "es": [
-        "Corta el cupón digital en la aplicación de CVS",
-        "Agrega 2 paquetes de toallitas desmaquillantes Neutrogena a tu carrito para recoger en tienda",
-        "Paga en la tienda",
+        "Compra 2 paquetes de toallitas desmaquillantes Neutrogena de 25 unidades a $6.99 cada uno",
+        "Aplica el cupón digital de $4 en la aplicación de CVS",
+        "Paga $9.98 en la caja",
         "Recibe $7 en ExtraBucks"
       ]
     },
-    "retail_price": 9.98,
-    "coupons_total": 7,
-    "oop_cost": 2.98,
+    "retail_price": 13.98,
+    "coupons_total": 4,
+    "oop_cost": 9.98,
     "rewards_back": 7,
     "rewards_type": "ExtraBucks",
-    "net_cost": -4.02,
+    "net_cost": 2.98,
     "is_digital_only": true,
     "requires_app": true,
-    "expires_at": "2026-12-26",
+    "expires_at": "2026-12-29",
     "added_at": "2026-12-22",
     "needs_review": true,
-    "source_url": "https://www.livingrichwithcoupons.com/2026/12/neutrogena-makeup-remover-wipes-as-low-as-1-49-each-at-cvs-pick-up-deal-2.html"
+    "source_url": "https://slickdeals.net/f/20528793-cvs-2-x-neutrogena-makeup-remover-cleansing-towelettes-25ct-7-ecb-9-98ac?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
     "id": "walgreens-tide-liquid-laundry-detergent",
@@ -4248,5 +4248,77 @@
     "added_at": "2026-12-22",
     "needs_review": true,
     "source_url": "https://www.livingrichwithcoupons.com/2026/12/pay-10-for-33-in-downy-puffs-at-cvs-just-use-your-phone.html"
+  },
+  {
+    "id": "walmart-colgate-kids-harry-potter-extra-soft-manual-toothbrushes",
+    "store": "walmart",
+    "category": "personal",
+    "title": {
+      "en": "Colgate Kids Harry Potter Extra Soft Manual Toothbrushes",
+      "es": "Cepillos de dientes manuales Colgate Kids Harry Potter de cerdas extra suaves"
+    },
+    "size": {
+      "en": "2-count",
+      "es": "paquete de 2"
+    },
+    "steps": {
+      "en": [
+        "Find the 2-count Colgate Kids Harry Potter Extra Soft Manual Toothbrushes priced at $3.96.",
+        "Purchase the item to receive $6 in Walmart Cash."
+      ],
+      "es": [
+        "Busca los cepillos de dientes manuales Colgate Kids Harry Potter de 2 unidades con un precio de $3.96.",
+        "Compra el artículo para recibir $6 en Walmart Cash."
+      ]
+    },
+    "retail_price": 3.96,
+    "coupons_total": 0,
+    "oop_cost": 3.96,
+    "rewards_back": 6,
+    "rewards_type": "Walmart Cash",
+    "net_cost": -2.04,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-29",
+    "added_at": "2026-12-22",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20574903-2-count-colgate-kids-harry-potter-extra-soft-manual-toothbrushes-6-walmart-cash-3-96-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-holiday-mini-beauty-product-gift-sets",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Holiday Mini Beauty Product Gift Sets",
+      "es": "Sets de regalo de productos de belleza mini para las fiestas"
+    },
+    "size": {
+      "en": "Various",
+      "es": "Varios"
+    },
+    "steps": {
+      "en": [
+        "Go to CVS store",
+        "Pick up two Holiday Mini Beauty Gift Sets",
+        "Pay at register for the BOGO 50% off discount"
+      ],
+      "es": [
+        "Ve a la tienda CVS",
+        "Toma dos sets de regalo de belleza mini para las fiestas",
+        "Paga en la caja para obtener el descuento de compra uno y lleva el segundo al 50% de descuento"
+      ]
+    },
+    "retail_price": 15,
+    "coupons_total": 3.75,
+    "oop_cost": 11.25,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 11.25,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-29",
+    "added_at": "2026-12-22",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20568945-cvs-buy-one-get-one-50-off-holiday-mini-beauty-product-gift-sets-various-from-2-for-15-free-pickup?utm_source=rss&utm_content=def&utm_medium=RSS2"
   }
 ]
