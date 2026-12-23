@@ -3778,12 +3778,12 @@
     },
     "steps": {
       "en": [
-        "Buy 2 Lysol Power Toilet Bowl Cleaner 24 fl oz",
+        "Buy 2 Lysol Power Toilet Bowl Cleaners (24 oz)",
         "Pay $5.98 at the register",
         "Receive $3 ExtraBucks"
       ],
       "es": [
-        "Compra 2 limpiadores de inodoros Lysol Power de 24 onzas líquidas",
+        "Compra 2 limpiadores de inodoros Lysol Power (24 oz)",
         "Paga $5.98 en la caja",
         "Recibe $3 en ExtraBucks"
       ]
@@ -3796,10 +3796,10 @@
     "net_cost": 2.98,
     "is_digital_only": false,
     "requires_app": false,
-    "expires_at": "2026-12-29",
-    "added_at": "2026-12-22",
+    "expires_at": "2026-12-30",
+    "added_at": "2026-12-23",
     "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20570079-cvs-3ecb-2x-lysol-power-toilet-bowl-cleaner-atlantic-fresh-24-fl-oz-5-98-1-49-each-after-ecb?utm_source=rss&utm_content=def&utm_medium=RSS2"
+    "source_url": "https://slickdeals.net/f/20570079-cvs-3ecb-2x-lysol-power-toilet-bowl-cleaner-atlantic-fresh-24-fl-oz-5-98-1-49-each-after-ecb?utm_source=rss&utm_content=fp&utm_medium=RSS2"
   },
   {
     "id": "cvs-eucerin-eczema-relief-cream",
@@ -4563,5 +4563,412 @@
     "added_at": "2026-12-23",
     "needs_review": true,
     "source_url": "https://www.freestufffinder.com/ferrero-rocher-gift-sets-50-off-12-count-just-4-49/"
+  },
+  {
+    "id": "cvs-head-shoulders-hair-care",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Head & Shoulders Hair Care",
+      "es": "Cuidado para el cabello Head & Shoulders"
+    },
+    "size": {
+      "en": "10.6-12.5 oz",
+      "es": "10.6-12.5 oz"
+    },
+    "steps": {
+      "en": [
+        "Buy 2 Head & Shoulders 10.6-12.5 oz bottles at $6.99 each",
+        "Pay $13.98 at the register",
+        "Receive $5 ExtraBucks"
+      ],
+      "es": [
+        "Compra 2 botellas de Head & Shoulders de 10.6-12.5 oz a $6.99 cada una",
+        "Paga $13.98 en la caja",
+        "Recibe $5 en ExtraBucks"
+      ]
+    },
+    "retail_price": 13.98,
+    "coupons_total": 0,
+    "oop_cost": 13.98,
+    "rewards_back": 5,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 8.98,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://www.southernsavers.com/pantene-bounty-charmin-deals-at-cvs/"
+  },
+  {
+    "id": "cvs-photo-ornament",
+    "store": "cvs",
+    "category": "household",
+    "title": {
+      "en": "Photo Ornament",
+      "es": "Adorno fotográfico"
+    },
+    "size": {
+      "en": "1 count",
+      "es": "1 unidad"
+    },
+    "steps": {
+      "en": [
+        "Order photo ornament online",
+        "Select same-day pickup at CVS",
+        "Pick up in store"
+      ],
+      "es": [
+        "Pide el adorno fotográfico en línea",
+        "Selecciona la opción de recoger el mismo día en CVS",
+        "Recógelo en la tienda"
+      ]
+    },
+    "retail_price": 3,
+    "coupons_total": 0,
+    "oop_cost": 3,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 3,
+    "is_digital_only": true,
+    "requires_app": false,
+    "expires_at": "2026-12-23",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://www.southernsavers.com/same-day-photo-gifts-at-cvs-walgreens-walmart-from-2/"
+  },
+  {
+    "id": "target-brightroom-30-inch-clear-vertical-wrapping-box",
+    "store": "target",
+    "category": "household",
+    "title": {
+      "en": "Brightroom 30 inch Clear Vertical Wrapping Box",
+      "es": "Caja vertical transparente para papel de regalo Brightroom de 30 pulgadas"
+    },
+    "size": {
+      "en": "30 inch",
+      "es": "30 pulgadas"
+    },
+    "steps": {
+      "en": [
+        "Go to Target store",
+        "Find the Brightroom 30 inch Clear Vertical Wrapping Box",
+        "Purchase for $9.60"
+      ],
+      "es": [
+        "Ve a la tienda Target",
+        "Busca la caja vertical transparente para papel de regalo Brightroom de 30 pulgadas",
+        "Compra por $9.60"
+      ]
+    },
+    "retail_price": 9.6,
+    "coupons_total": 0,
+    "oop_cost": 9.6,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 9.6,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-30",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://www.passionforsavings.com/online/target-storage-bins/"
+  },
+  {
+    "id": "target-brightroom-20gal-holiday-storage-totes",
+    "store": "target",
+    "category": "household",
+    "title": {
+      "en": "Brightroom 20gal Holiday Storage Totes",
+      "es": "Contenedores de almacenamiento navideño Brightroom de 20 galones"
+    },
+    "size": {
+      "en": "20 gallon",
+      "es": "20 galones"
+    },
+    "steps": {
+      "en": [
+        "Go to Target store",
+        "Find the 20gal Holiday Storage Totes",
+        "Purchase for $7.20"
+      ],
+      "es": [
+        "Ve a la tienda Target",
+        "Busca los contenedores de almacenamiento navideño de 20 galones",
+        "Compra por $7.20"
+      ]
+    },
+    "retail_price": 7.2,
+    "coupons_total": 0,
+    "oop_cost": 7.2,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 7.2,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-30",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://www.passionforsavings.com/online/target-storage-bins/"
+  },
+  {
+    "id": "target-brightroom-stackable-holiday-storage-boxes-6-pack",
+    "store": "target",
+    "category": "household",
+    "title": {
+      "en": "Brightroom Stackable Holiday Storage Boxes 6 pack",
+      "es": "Cajas de almacenamiento navideño apilables Brightroom paquete de 6"
+    },
+    "size": {
+      "en": "6 pack",
+      "es": "paquete de 6"
+    },
+    "steps": {
+      "en": [
+        "Go to Target store",
+        "Find the Stackable Holiday Storage Boxes 6 pack",
+        "Purchase for $5.60"
+      ],
+      "es": [
+        "Ve a la tienda Target",
+        "Busca las cajas de almacenamiento navideño apilables paquete de 6",
+        "Compra por $5.60"
+      ]
+    },
+    "retail_price": 5.6,
+    "coupons_total": 0,
+    "oop_cost": 5.6,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 5.6,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-30",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://www.passionforsavings.com/online/target-storage-bins/"
+  },
+  {
+    "id": "target-brightroom-2-tier-accessories-organizer",
+    "store": "target",
+    "category": "household",
+    "title": {
+      "en": "Brightroom 2-Tier Accessories Organizer",
+      "es": "Organizador de accesorios de 2 niveles Brightroom"
+    },
+    "size": {
+      "en": "2-Tier",
+      "es": "2 niveles"
+    },
+    "steps": {
+      "en": [
+        "Go to Target store",
+        "Find the 2-Tier Accessories Organizer",
+        "Purchase for $16.00"
+      ],
+      "es": [
+        "Ve a la tienda Target",
+        "Busca el organizador de accesorios de 2 niveles",
+        "Compra por $16.00"
+      ]
+    },
+    "retail_price": 16,
+    "coupons_total": 0,
+    "oop_cost": 16,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 16,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-30",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://www.passionforsavings.com/online/target-storage-bins/"
+  },
+  {
+    "id": "target-brightroom-christmas-tree-storage-bag-for-9-foot-tree",
+    "store": "target",
+    "category": "household",
+    "title": {
+      "en": "Brightroom Christmas Tree Storage Bag for 9 foot Tree",
+      "es": "Bolsa de almacenamiento para árbol de Navidad Brightroom para árbol de 9 pies"
+    },
+    "size": {
+      "en": "for 9 foot tree",
+      "es": "para árbol de 9 pies"
+    },
+    "steps": {
+      "en": [
+        "Go to Target store",
+        "Find the Christmas Tree Storage Bag for 9 foot Tree",
+        "Purchase for $9.60"
+      ],
+      "es": [
+        "Ve a la tienda Target",
+        "Busca la bolsa de almacenamiento para árbol de Navidad para árbol de 9 pies",
+        "Compra por $9.60"
+      ]
+    },
+    "retail_price": 9.6,
+    "coupons_total": 0,
+    "oop_cost": 9.6,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 9.6,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-30",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://www.passionforsavings.com/online/target-storage-bins/"
+  },
+  {
+    "id": "walmart-great-value-golden-sweet-whole-kernel-corn",
+    "store": "walmart",
+    "category": "food",
+    "title": {
+      "en": "Great Value Golden Sweet Whole Kernel Corn",
+      "es": "Maíz dulce en grano Great Value"
+    },
+    "size": {
+      "en": "15.25 oz",
+      "es": "15.25 oz"
+    },
+    "steps": {
+      "en": [
+        "Go to Walmart",
+        "Find Great Value Golden Sweet Whole Kernel Corn 15.25 oz",
+        "Pay $0.50 at the register"
+      ],
+      "es": [
+        "Ve a Walmart",
+        "Busca el maíz dulce en grano Great Value de 15.25 oz",
+        "Paga $0.50 en la caja"
+      ]
+    },
+    "retail_price": 0.5,
+    "coupons_total": 0,
+    "oop_cost": 0.5,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 0.5,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-30",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20579601-great-value-golden-sweet-whole-kernel-corn-15-25-oz-more-0-50-walmart-free-pickup-or-delivery-with-walmart-on-35-orders?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walmart-great-value-cut-green-beans",
+    "store": "walmart",
+    "category": "food",
+    "title": {
+      "en": "Great Value Cut Green Beans",
+      "es": "Ejotes cortados Great Value"
+    },
+    "size": {
+      "en": "14.5 oz can",
+      "es": "lata de 14.5 oz"
+    },
+    "steps": {
+      "en": [
+        "Go to the canned vegetable aisle at Walmart.",
+        "Pick up one 14.5 oz can of Great Value Cut Green Beans.",
+        "Pay $0.50 at the register."
+      ],
+      "es": [
+        "Ve al pasillo de vegetales enlatados en Walmart.",
+        "Toma una lata de 14.5 oz de ejotes cortados Great Value.",
+        "Paga $0.50 en la caja."
+      ]
+    },
+    "retail_price": 0.5,
+    "coupons_total": 0,
+    "oop_cost": 0.5,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 0.5,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-30",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20579553-great-value-cut-green-beans-14-5-oz-can-0-50-walmart-free-pickup-or-delivery-with-walmart-35-orders?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walmart-foot-care-3-piece-gift-set",
+    "store": "walmart",
+    "category": "personal",
+    "title": {
+      "en": "Foot Care 3-Piece Gift Set",
+      "es": "Set de regalo de 3 piezas para el cuidado de los pies"
+    },
+    "size": {
+      "en": "3-piece set",
+      "es": "set de 3 piezas"
+    },
+    "steps": {
+      "en": [
+        "Go to your local Walmart store",
+        "Find the Foot Care 3-Piece Gift Set in the personal care aisle",
+        "Pay $5 at the register"
+      ],
+      "es": [
+        "Ve a tu tienda Walmart local",
+        "Busca el set de regalo de 3 piezas para el cuidado de los pies en el pasillo de cuidado personal",
+        "Paga $5 en la caja"
+      ]
+    },
+    "retail_price": 5,
+    "coupons_total": 0,
+    "oop_cost": 5,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 5,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-23",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://hip2save.com/deals/walmart-gift-sets/"
+  },
+  {
+    "id": "target-beauty-personal-care-gift-sets",
+    "store": "target",
+    "category": "personal",
+    "title": {
+      "en": "Beauty & Personal Care Gift Sets",
+      "es": "Sets de regalo de belleza y cuidado personal"
+    },
+    "size": {
+      "en": "Select gift sets",
+      "es": "Sets de regalo seleccionados"
+    },
+    "steps": {
+      "en": [
+        "Find two beauty or personal care gift sets priced at $30 each",
+        "Add both to your cart",
+        "The discount will apply automatically at checkout"
+      ],
+      "es": [
+        "Busca dos sets de regalo de belleza o cuidado personal con un precio de $30 cada uno",
+        "Agrega ambos a tu carrito",
+        "El descuento se aplicará automáticamente al pagar"
+      ]
+    },
+    "retail_price": 45,
+    "coupons_total": 15,
+    "oop_cost": 30,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 30,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-24",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://hip2save.com/deals/target-beauty-gift-sets/"
   }
 ]
