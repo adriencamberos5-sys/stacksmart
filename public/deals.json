@@ -369,41 +369,6 @@
     "added_at": "2026-12-18"
   },
   {
-    "id": "wmt-ibotta-dawn",
-    "store": "walmart",
-    "category": "household",
-    "title": {
-      "en": "Dawn Powerwash spray Ibotta freebie",
-      "es": "Dawn Powerwash spray gratis con Ibotta"
-    },
-    "size": {
-      "en": "16 oz starter kit only (not refill).",
-      "es": "Solo el kit inicial de 16 oz (no el repuesto)."
-    },
-    "steps": {
-      "en": [
-        "Load the 'Free Dawn Powerwash' offer in the Ibotta app (link Walmart account).",
-        "Buy 1 Dawn Powerwash 16 oz starter kit at Walmart.",
-        "Ibotta credits $4.97 back."
-      ],
-      "es": [
-        "Carga la oferta 'Dawn Powerwash gratis' en Ibotta (vincula tu cuenta de Walmart).",
-        "Compra 1 kit inicial de Dawn Powerwash de 16 oz en Walmart.",
-        "Ibotta te devuelve $4.97."
-      ]
-    },
-    "retail_price": 4.97,
-    "coupons_total": 0,
-    "oop_cost": 4.97,
-    "rewards_back": 4.97,
-    "rewards_type": "Ibotta",
-    "net_cost": 0,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-22",
-    "added_at": "2026-12-17"
-  },
-  {
     "id": "wmt-baby-wipes",
     "store": "walmart",
     "category": "baby",
@@ -981,35 +946,35 @@
       "es": "Toallitas desmaquillantes Neutrogena"
     },
     "size": {
-      "en": "25 count",
-      "es": "25 unidades"
+      "en": "2 pack",
+      "es": "paquete de 2"
     },
     "steps": {
       "en": [
-        "Buy 2 Neutrogena Makeup Remover Cleansing Towelettes 25ct at $6.99 each",
-        "Clip the $4 digital coupon in the CVS app",
-        "Pay $9.98 at the register",
-        "Receive $7 ExtraBucks"
+        "Clip the digital coupon in the CVS app.",
+        "Add 2 packs of Neutrogena makeup remover wipes to your cart for pickup.",
+        "Pay at the register.",
+        "Receive $7 ExtraBucks."
       ],
       "es": [
-        "Compra 2 paquetes de toallitas desmaquillantes Neutrogena de 25 unidades a $6.99 cada uno",
-        "Aplica el cupón digital de $4 en la aplicación de CVS",
-        "Paga $9.98 en la caja",
-        "Recibe $7 en ExtraBucks"
+        "Aplica el cupón digital en la aplicación de CVS.",
+        "Agrega 2 paquetes de toallitas desmaquillantes Neutrogena a tu carrito para recoger en tienda.",
+        "Paga en la caja.",
+        "Recibe $7 en ExtraBucks."
       ]
     },
-    "retail_price": 13.98,
-    "coupons_total": 4,
-    "oop_cost": 9.98,
+    "retail_price": 9.98,
+    "coupons_total": 3,
+    "oop_cost": 6.98,
     "rewards_back": 7,
     "rewards_type": "ExtraBucks",
-    "net_cost": 2.98,
+    "net_cost": -0.02,
     "is_digital_only": true,
     "requires_app": true,
-    "expires_at": "2026-12-29",
-    "added_at": "2026-12-22",
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-23",
     "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20528793-cvs-2-x-neutrogena-makeup-remover-cleansing-towelettes-25ct-7-ecb-9-98ac?utm_source=rss&utm_content=def&utm_medium=RSS2"
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/neutrogena-makeup-remover-wipes-as-low-as-1-49-each-at-cvs-pick-up-deal-2.html"
   },
   {
     "id": "walgreens-tide-liquid-laundry-detergent",
@@ -2876,17 +2841,15 @@
       "en": [
         "Clip the spend $45 on P&G earn $15 Walgreens Cash offer",
         "Clip the booster offer to earn $10 Walgreens Cash on $50 spend",
-        "Add Braun Series 3 Shaver to cart",
-        "Add Bounty Select-A-Size Paper Towels 6 pack to cart",
-        "Clip the $2/1 digital coupon for Bounty",
+        "Clip the $2/1 Bounty coupon",
+        "Add Braun Series 3 Shaver and Bounty Select-A-Size 6 pack to cart",
         "Complete purchase for pickup or shipping"
       ],
       "es": [
-        "Activa la oferta de gastar $45 en productos P&G para ganar $15 en Walgreens Cash",
+        "Activa la oferta de gastar $45 en productos P&G y recibe $15 en Walgreens Cash",
         "Activa el cupón de refuerzo (booster) para ganar $10 en Walgreens Cash al gastar $50",
-        "Agrega la afeitadora Braun Series 3 al carrito",
-        "Agrega el paquete de 6 toallas de papel Bounty Select-A-Size al carrito",
-        "Activa el cupón digital de $2/1 para Bounty",
+        "Activa el cupón de $2/1 para Bounty",
+        "Agrega la afeitadora Braun Series 3 y el paquete de 6 toallas Bounty Select-A-Size al carrito",
         "Completa la compra para recoger en tienda o envío"
       ]
     },
@@ -2898,10 +2861,10 @@
     "net_cost": 24,
     "is_digital_only": true,
     "requires_app": true,
-    "expires_at": "2026-12-27",
-    "added_at": "2026-12-20",
+    "expires_at": "2026-12-23",
+    "added_at": "2026-12-23",
     "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20563122-51-xx-wags-pick-up-get-25-wags-cash-braun-series-3-rechargeable-wet-dry-men-s-electric-shaver-1-0-set-15-reg-rolls-of-bounty?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    "source_url": "https://slickdeals.net/f/20563122-51-xx-wags-pick-up-get-25-wags-cash-braun-series-3-rechargeable-wet-dry-men-s-electric-shaver-1-0-set-15-reg-rolls-of-bounty?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
     "id": "family-dollar-nestle-tollhouse-baking-chips",
@@ -3841,49 +3804,6 @@
     "source_url": "https://slickdeals.net/f/20570079-cvs-3ecb-2x-lysol-power-toilet-bowl-cleaner-atlantic-fresh-24-fl-oz-5-98-1-49-each-after-ecb?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
-    "id": "walgreens-braun-series-3-rechargeable-wet-dry-men-s-electric-shaver",
-    "store": "walgreens",
-    "category": "personal",
-    "title": {
-      "en": "Braun Series 3 Rechargeable Wet & Dry Men's Electric Shaver",
-      "es": "Afeitadora eléctrica para hombre Braun Series 3 recargable húmedo y seco"
-    },
-    "size": {
-      "en": "1.0 set",
-      "es": "1 set"
-    },
-    "steps": {
-      "en": [
-        "Clip the spend $45 on P&G earn $15 Walgreens Cash offer",
-        "Clip the booster in your account to earn $10 Walgreens Cash on $50 spend",
-        "Add the Braun shaver to your cart",
-        "Add the Bounty paper towels to your cart",
-        "Clip the $2/1 Bounty coupon",
-        "Complete your purchase for pickup or shipping"
-      ],
-      "es": [
-        "Activa la oferta de gastar $45 en productos P&G y recibe $15 en Walgreens Cash",
-        "Activa el cupón de refuerzo en tu cuenta para ganar $10 en Walgreens Cash al gastar $50",
-        "Agrega la afeitadora Braun a tu carrito",
-        "Agrega las toallas de papel Bounty a tu carrito",
-        "Activa el cupón de $2/1 para Bounty",
-        "Completa tu compra para recoger en tienda o envío"
-      ]
-    },
-    "retail_price": 51,
-    "coupons_total": 2,
-    "oop_cost": 49,
-    "rewards_back": 25,
-    "rewards_type": "Walgreens Cash",
-    "net_cost": 24,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-22",
-    "added_at": "2026-12-22",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20563122-51-xx-wags-pick-up-get-25-wags-cash-braun-series-3-rechargeable-wet-dry-men-s-electric-shaver-1-0-set-15-reg-rolls-of-bounty?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
     "id": "cvs-eucerin-eczema-relief-cream",
     "store": "cvs",
     "category": "personal",
@@ -4320,5 +4240,151 @@
     "added_at": "2026-12-22",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20568945-cvs-buy-one-get-one-50-off-holiday-mini-beauty-product-gift-sets-various-from-2-for-15-free-pickup?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "target-crave-new-world-frozen-meal",
+    "store": "target",
+    "category": "food",
+    "title": {
+      "en": "Crave New World Frozen Meal",
+      "es": "Comida congelada Crave New World"
+    },
+    "size": {
+      "en": "1 meal",
+      "es": "1 comida"
+    },
+    "steps": {
+      "en": [
+        "Purchase one Crave New World frozen meal for $7.99 at Target.",
+        "Submit your receipt to the Aisle rebate program.",
+        "Receive a rebate for the full cost of the meal."
+      ],
+      "es": [
+        "Compra una comida congelada Crave New World por $7.99 en Target.",
+        "Envía tu recibo al programa de reembolso Aisle.",
+        "Recibe un reembolso por el costo total de la comida."
+      ]
+    },
+    "retail_price": 7.99,
+    "coupons_total": 0,
+    "oop_cost": 7.99,
+    "rewards_back": 7.99,
+    "rewards_type": "Aisle",
+    "net_cost": 0,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-30",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/easy-freebie-crave-new-world-frozen-meal-at-target-reg-7-99-just-use-your-phone-aisle.html"
+  },
+  {
+    "id": "walmart-fresh-hass-avocados",
+    "store": "walmart",
+    "category": "food",
+    "title": {
+      "en": "Fresh Hass Avocados",
+      "es": "Aguacates Hass frescos"
+    },
+    "size": {
+      "en": "1 count",
+      "es": "1 unidad"
+    },
+    "steps": {
+      "en": [
+        "Add 4 Fresh Hass Avocados to your cart",
+        "Select store pick-up",
+        "Pay $2.00 at checkout",
+        "Receive $0.50 in Walmart Cash"
+      ],
+      "es": [
+        "Agrega 4 aguacates Hass frescos a tu carrito",
+        "Selecciona recoger en tienda",
+        "Paga $2.00 al finalizar la compra",
+        "Recibe $0.50 en Walmart Cash"
+      ]
+    },
+    "retail_price": 2,
+    "coupons_total": 0,
+    "oop_cost": 2,
+    "rewards_back": 0.5,
+    "rewards_type": "Walmart Cash",
+    "net_cost": 1.5,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-30",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20576922-ymmv-fresh-hass-avocados-4-for-2-0-50-walmart-cash-or-1-for-0-50?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "target-target-blanket-deals-40-off-throws-heated-throws-up-to-50-off",
+    "store": "target",
+    "category": "household",
+    "title": {
+      "en": "Target Blanket Deals: 40% Off Throws + Heated Throws Up to 50% Off",
+      "es": "Target Blanket Deals: 40% Off Throws + Heated Throws Up to 50% Off"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "Target has 40% off select blankets and throws right now, which makes this the perfect time to grab a cozy gift (or a new throw for your own couch)! The soft Brookstone throws are down to just $23.99, and Target Circle members can save an extra $5 when you spend $30 on select home items. […]"
+      ],
+      "es": [
+        "Target has 40% off select blankets and throws right now, which makes this the perfect time to grab a cozy gift (or a new throw for your own couch)! The soft Brookstone throws are down to just $23.99, and Target Circle members can save an extra $5 when you spend $30 on select home items. […]"
+      ]
+    },
+    "retail_price": 5,
+    "coupons_total": 2,
+    "oop_cost": 3,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 3,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-30",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://www.southernsavers.com/target-blanket-deals-40-off-throws-heated-throws-up-to-50-off/"
+  },
+  {
+    "id": "target-bissell-easy-sweep-compact-carpet-floor-sweeper",
+    "store": "target",
+    "category": "household",
+    "title": {
+      "en": "Bissell Easy Sweep Compact Carpet & Floor Sweeper",
+      "es": "Barredora de alfombras y pisos Bissell Easy Sweep Compact"
+    },
+    "size": {
+      "en": "Teal",
+      "es": "Verde azulado"
+    },
+    "steps": {
+      "en": [
+        "Go to Target store",
+        "Find Bissell Easy Sweep Compact Carpet & Floor Sweeper",
+        "Purchase for $16.09"
+      ],
+      "es": [
+        "Ve a la tienda Target",
+        "Busca la barredora de alfombras y pisos Bissell Easy Sweep Compact",
+        "Cómprala por $16.09"
+      ]
+    },
+    "retail_price": 16.09,
+    "coupons_total": 0,
+    "oop_cost": 16.09,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 16.09,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-30",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20575647-bissell-easy-sweep-compact-carpet-floor-sweeper-teal-16-09-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2"
   }
 ]
