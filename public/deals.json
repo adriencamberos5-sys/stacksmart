@@ -946,35 +946,33 @@
       "es": "Toallitas desmaquillantes Neutrogena"
     },
     "size": {
-      "en": "2 pack",
-      "es": "paquete de 2"
+      "en": "25 count",
+      "es": "25 unidades"
     },
     "steps": {
       "en": [
-        "Clip the digital coupon in the CVS app.",
-        "Add 2 packs of Neutrogena makeup remover wipes to your cart for pickup.",
-        "Pay at the register.",
-        "Receive $7 ExtraBucks."
+        "Clip the $4 digital coupon in the CVS app.",
+        "Buy 2 packs of Neutrogena Makeup Remover Cleansing Towelettes (25ct) priced at $6.99 each.",
+        "Pay at the register and receive $7 in ExtraBucks."
       ],
       "es": [
-        "Aplica el cupón digital en la aplicación de CVS.",
-        "Agrega 2 paquetes de toallitas desmaquillantes Neutrogena a tu carrito para recoger en tienda.",
-        "Paga en la caja.",
-        "Recibe $7 en ExtraBucks."
+        "Aplica el cupón digital de $4 en la aplicación de CVS.",
+        "Compra 2 paquetes de toallitas desmaquillantes Neutrogena (25 unidades) a $6.99 cada uno.",
+        "Paga en la caja y recibe $7 en ExtraBucks."
       ]
     },
-    "retail_price": 9.98,
-    "coupons_total": 3,
-    "oop_cost": 6.98,
+    "retail_price": 13.98,
+    "coupons_total": 4,
+    "oop_cost": 9.98,
     "rewards_back": 7,
     "rewards_type": "ExtraBucks",
-    "net_cost": -0.02,
+    "net_cost": 2.98,
     "is_digital_only": true,
     "requires_app": true,
-    "expires_at": "2026-12-26",
+    "expires_at": "2026-12-30",
     "added_at": "2026-12-23",
     "needs_review": true,
-    "source_url": "https://www.livingrichwithcoupons.com/2026/12/neutrogena-makeup-remover-wipes-as-low-as-1-49-each-at-cvs-pick-up-deal-2.html"
+    "source_url": "https://slickdeals.net/f/20528793-cvs-2-x-neutrogena-makeup-remover-cleansing-towelettes-25ct-7-ecb-9-98ac?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
     "id": "walgreens-tide-liquid-laundry-detergent",
@@ -4386,5 +4384,184 @@
     "added_at": "2026-12-23",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20575647-bissell-easy-sweep-compact-carpet-floor-sweeper-teal-16-09-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "target-frenshe-cashmere-hair-body-linen-spray",
+    "store": "target",
+    "category": "personal",
+    "title": {
+      "en": "Frenshe Cashmere Hair, Body, & Linen Spray",
+      "es": "Spray para cabello, cuerpo y ropa de cama Frenshe Cashmere"
+    },
+    "size": {
+      "en": "Not specified",
+      "es": "No especificado"
+    },
+    "steps": {
+      "en": [
+        "Go to the beauty aisle at Target",
+        "Pick up one Frenshe Cashmere Hair, Body, & Linen Spray",
+        "Pay $11.89 at the register"
+      ],
+      "es": [
+        "Ve al pasillo de belleza en Target",
+        "Toma un spray para cabello, cuerpo y ropa de cama Frenshe Cashmere",
+        "Paga $11.89 en la caja"
+      ]
+    },
+    "retail_price": 17,
+    "coupons_total": 5.11,
+    "oop_cost": 11.89,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 11.89,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-23",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://www.passionforsavings.com/online/frenshe-perfumes-at-target/"
+  },
+  {
+    "id": "target-frenshe-eau-de-perfume",
+    "store": "target",
+    "category": "personal",
+    "title": {
+      "en": "Frenshe Eau De Perfume",
+      "es": "Eau De Perfume Frenshe"
+    },
+    "size": {
+      "en": "Not specified",
+      "es": "No especificado"
+    },
+    "steps": {
+      "en": [
+        "Go to the beauty aisle at Target",
+        "Pick up one Frenshe Eau De Perfume",
+        "Pay $20.99 at the register"
+      ],
+      "es": [
+        "Ve al pasillo de belleza en Target",
+        "Toma un Eau De Perfume Frenshe",
+        "Paga $20.99 en la caja"
+      ]
+    },
+    "retail_price": 30,
+    "coupons_total": 9.01,
+    "oop_cost": 20.99,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 20.99,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-23",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://www.passionforsavings.com/online/frenshe-perfumes-at-target/"
+  },
+  {
+    "id": "target-frenshe-perfume-oils",
+    "store": "target",
+    "category": "personal",
+    "title": {
+      "en": "Frenshe Perfume Oils",
+      "es": "Aceites de perfume Frenshe"
+    },
+    "size": {
+      "en": "Not specified",
+      "es": "No especificado"
+    },
+    "steps": {
+      "en": [
+        "Go to the beauty aisle at Target",
+        "Pick up one Frenshe Perfume Oil",
+        "Pay $10.49 at the register"
+      ],
+      "es": [
+        "Ve al pasillo de belleza en Target",
+        "Toma un aceite de perfume Frenshe",
+        "Paga $10.49 en la caja"
+      ]
+    },
+    "retail_price": 14.99,
+    "coupons_total": 4.5,
+    "oop_cost": 10.49,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 10.49,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-23",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://www.passionforsavings.com/online/frenshe-perfumes-at-target/"
+  },
+  {
+    "id": "walgreens-ten-personalized-gift-tags-at-walgreens-just-10-each",
+    "store": "walgreens",
+    "category": "household",
+    "title": {
+      "en": "Ten Personalized Gift Tags at Walgreens (Just 10¢ Each!)",
+      "es": "Ten Personalized Gift Tags at Walgreens (Just 10¢ Each!)"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "Through December 26th, head to Walgreens.com where you can score Gift Tag 10-Packs for only $1 (regularly $2.49) when you use promo code 26CARDS at checkout! AND you’ll get free same-day pickup. IMPORTANT NOTE: It appears the gift tags will not be ready at most Walgreens locations until Christmas Eve. You may want to consider […]"
+      ],
+      "es": [
+        "Through December 26th, head to Walgreens.com where you can score Gift Tag 10-Packs for only $1 (regularly $2.49) when you use promo code 26CARDS at checkout! AND you’ll get free same-day pickup. IMPORTANT NOTE: It appears the gift tags will not be ready at most Walgreens locations until Christmas Eve. You may want to consider […]"
+      ]
+    },
+    "retail_price": 2.49,
+    "coupons_total": 1.49,
+    "oop_cost": 1,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 1,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-30",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://hip2save.com/deals/walgreens-gift-tags/"
+  },
+  {
+    "id": "walgreens-ferrero-rocher-24-count-box",
+    "store": "walgreens",
+    "category": "food",
+    "title": {
+      "en": "Ferrero Rocher 24-Count Box",
+      "es": "Caja de Ferrero Rocher de 24 unidades"
+    },
+    "size": {
+      "en": "24-count",
+      "es": "24 unidades"
+    },
+    "steps": {
+      "en": [
+        "Buy two Ferrero Rocher 24-count boxes for $6 each",
+        "Pay $6 at the register for both boxes"
+      ],
+      "es": [
+        "Compra dos cajas de Ferrero Rocher de 24 unidades a $6 cada una",
+        "Paga $6 en la caja por ambas cajas"
+      ]
+    },
+    "retail_price": 12,
+    "coupons_total": 6,
+    "oop_cost": 6,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 6,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-25",
+    "added_at": "2026-12-23",
+    "needs_review": true,
+    "source_url": "https://www.freestufffinder.com/ferrero-rocher-gift-sets-50-off-12-count-just-4-49/"
   }
 ]
