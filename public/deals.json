@@ -2824,47 +2824,6 @@
     "source_url": "https://www.livingrichwithcoupons.com/2026/12/neutrogena-makeup-wipes-as-low-as-0-49-each-at-walgreens-just-use-your-phone-5.html"
   },
   {
-    "id": "walgreens-braun-series-3-electric-shaver-and-bounty-paper-towels",
-    "store": "walgreens",
-    "category": "personal",
-    "title": {
-      "en": "Braun Series 3 Electric Shaver and Bounty Paper Towels",
-      "es": "Afeitadora eléctrica Braun Series 3 y toallas de papel Bounty"
-    },
-    "size": {
-      "en": "1 set and 6 pack",
-      "es": "1 set y paquete de 6"
-    },
-    "steps": {
-      "en": [
-        "Clip the spend $45 on P&G earn $15 Walgreens Cash offer",
-        "Clip the booster offer to earn $10 Walgreens Cash on $50 spend",
-        "Clip the $2/1 Bounty coupon",
-        "Add Braun Series 3 Shaver and Bounty Select-A-Size 6 pack to cart",
-        "Complete purchase for pickup or shipping"
-      ],
-      "es": [
-        "Activa la oferta de gastar $45 en productos P&G y recibe $15 en Walgreens Cash",
-        "Activa el cupón de refuerzo (booster) para ganar $10 en Walgreens Cash al gastar $50",
-        "Activa el cupón de $2/1 para Bounty",
-        "Agrega la afeitadora Braun Series 3 y el paquete de 6 toallas Bounty Select-A-Size al carrito",
-        "Completa la compra para recoger en tienda o envío"
-      ]
-    },
-    "retail_price": 51,
-    "coupons_total": 2,
-    "oop_cost": 49,
-    "rewards_back": 25,
-    "rewards_type": "Walgreens Cash",
-    "net_cost": 24,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-23",
-    "added_at": "2026-12-23",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20563122-51-xx-wags-pick-up-get-25-wags-cash-braun-series-3-rechargeable-wet-dry-men-s-electric-shaver-1-0-set-15-reg-rolls-of-bounty?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
     "id": "family-dollar-nestle-tollhouse-baking-chips",
     "store": "family-dollar",
     "category": "food",
@@ -3104,18 +3063,16 @@
     },
     "steps": {
       "en": [
-        "Clip the $2 off 1 digital coupon in the Walgreens app",
-        "Add 1 Men's Schick Razor priced at $10.99 to your cart",
-        "Add 1 Women's Schick Razor priced at $10.99 to your cart",
-        "Pay $19.98 at the register",
-        "Receive $10 Walgreens Cash"
+        "Add one Men's Schick Razor priced at $10.99 to cart",
+        "Add one Women's Schick Razor priced at $10.99 to cart",
+        "Clip the $2 off 1 digital coupon",
+        "Complete purchase for free pickup"
       ],
       "es": [
-        "Recorta el cupón digital de $2 de descuento en la aplicación de Walgreens",
-        "Agrega 1 rastrillo Schick para hombre con precio de $10.99 a tu carrito",
-        "Agrega 1 rastrillo Schick para mujer con precio de $10.99 a tu carrito",
-        "Paga $19.98 en la caja",
-        "Recibe $10 en Walgreens Cash"
+        "Agrega un rastrillo Schick para hombre de $10.99 al carrito",
+        "Agrega un rastrillo Schick para mujer de $10.99 al carrito",
+        "Aplica el cupón digital de $2 de descuento",
+        "Completa la compra para recoger gratis en tienda"
       ]
     },
     "retail_price": 21.98,
@@ -3126,10 +3083,10 @@
     "net_cost": 9.98,
     "is_digital_only": true,
     "requires_app": true,
-    "expires_at": "2026-12-28",
-    "added_at": "2026-12-21",
+    "expires_at": "2026-12-31",
+    "added_at": "2026-12-24",
     "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20566200-spend-20-on-select-schick-razors-earn-10-walgreens-cash?utm_source=rss&utm_content=def&utm_medium=RSS2"
+    "source_url": "https://slickdeals.net/f/20566200-walgreens-select-schick-razors-earn-10-w-cash-rewards-on-20-purchase-free-pickup?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
     "id": "walgreens-folgers-ground-medium-classic-roast-coffee",
@@ -3778,12 +3735,12 @@
     },
     "steps": {
       "en": [
-        "Buy 2 Lysol Power Toilet Bowl Cleaners (24 oz)",
+        "Buy 2 Lysol Power Toilet Bowl Cleaner 24 fl oz",
         "Pay $5.98 at the register",
         "Receive $3 ExtraBucks"
       ],
       "es": [
-        "Compra 2 limpiadores de inodoros Lysol Power (24 oz)",
+        "Compra 2 limpiadores de inodoros Lysol Power de 24 onzas líquidas",
         "Paga $5.98 en la caja",
         "Recibe $3 en ExtraBucks"
       ]
@@ -3796,10 +3753,10 @@
     "net_cost": 2.98,
     "is_digital_only": false,
     "requires_app": false,
-    "expires_at": "2026-12-30",
-    "added_at": "2026-12-23",
+    "expires_at": "2026-12-31",
+    "added_at": "2026-12-24",
     "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20570079-cvs-3ecb-2x-lysol-power-toilet-bowl-cleaner-atlantic-fresh-24-fl-oz-5-98-1-49-each-after-ecb?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    "source_url": "https://slickdeals.net/f/20570079-cvs-3ecb-2x-lysol-power-toilet-bowl-cleaner-atlantic-fresh-24-fl-oz-5-98-1-49-each-after-ecb?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
     "id": "cvs-eucerin-eczema-relief-cream",
@@ -4386,117 +4343,6 @@
     "source_url": "https://slickdeals.net/f/20575647-bissell-easy-sweep-compact-carpet-floor-sweeper-teal-16-09-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
-    "id": "target-frenshe-cashmere-hair-body-linen-spray",
-    "store": "target",
-    "category": "personal",
-    "title": {
-      "en": "Frenshe Cashmere Hair, Body, & Linen Spray",
-      "es": "Spray para cabello, cuerpo y ropa de cama Frenshe Cashmere"
-    },
-    "size": {
-      "en": "Not specified",
-      "es": "No especificado"
-    },
-    "steps": {
-      "en": [
-        "Go to the beauty aisle at Target",
-        "Pick up one Frenshe Cashmere Hair, Body, & Linen Spray",
-        "Pay $11.89 at the register"
-      ],
-      "es": [
-        "Ve al pasillo de belleza en Target",
-        "Toma un spray para cabello, cuerpo y ropa de cama Frenshe Cashmere",
-        "Paga $11.89 en la caja"
-      ]
-    },
-    "retail_price": 17,
-    "coupons_total": 5.11,
-    "oop_cost": 11.89,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 11.89,
-    "is_digital_only": false,
-    "requires_app": false,
-    "expires_at": "2026-12-23",
-    "added_at": "2026-12-23",
-    "needs_review": true,
-    "source_url": "https://www.passionforsavings.com/online/frenshe-perfumes-at-target/"
-  },
-  {
-    "id": "target-frenshe-eau-de-perfume",
-    "store": "target",
-    "category": "personal",
-    "title": {
-      "en": "Frenshe Eau De Perfume",
-      "es": "Eau De Perfume Frenshe"
-    },
-    "size": {
-      "en": "Not specified",
-      "es": "No especificado"
-    },
-    "steps": {
-      "en": [
-        "Go to the beauty aisle at Target",
-        "Pick up one Frenshe Eau De Perfume",
-        "Pay $20.99 at the register"
-      ],
-      "es": [
-        "Ve al pasillo de belleza en Target",
-        "Toma un Eau De Perfume Frenshe",
-        "Paga $20.99 en la caja"
-      ]
-    },
-    "retail_price": 30,
-    "coupons_total": 9.01,
-    "oop_cost": 20.99,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 20.99,
-    "is_digital_only": false,
-    "requires_app": false,
-    "expires_at": "2026-12-23",
-    "added_at": "2026-12-23",
-    "needs_review": true,
-    "source_url": "https://www.passionforsavings.com/online/frenshe-perfumes-at-target/"
-  },
-  {
-    "id": "target-frenshe-perfume-oils",
-    "store": "target",
-    "category": "personal",
-    "title": {
-      "en": "Frenshe Perfume Oils",
-      "es": "Aceites de perfume Frenshe"
-    },
-    "size": {
-      "en": "Not specified",
-      "es": "No especificado"
-    },
-    "steps": {
-      "en": [
-        "Go to the beauty aisle at Target",
-        "Pick up one Frenshe Perfume Oil",
-        "Pay $10.49 at the register"
-      ],
-      "es": [
-        "Ve al pasillo de belleza en Target",
-        "Toma un aceite de perfume Frenshe",
-        "Paga $10.49 en la caja"
-      ]
-    },
-    "retail_price": 14.99,
-    "coupons_total": 4.5,
-    "oop_cost": 10.49,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 10.49,
-    "is_digital_only": false,
-    "requires_app": false,
-    "expires_at": "2026-12-23",
-    "added_at": "2026-12-23",
-    "needs_review": true,
-    "source_url": "https://www.passionforsavings.com/online/frenshe-perfumes-at-target/"
-  },
-  {
     "id": "walgreens-ten-personalized-gift-tags-at-walgreens-just-10-each",
     "store": "walgreens",
     "category": "household",
@@ -4600,43 +4446,6 @@
     "added_at": "2026-12-23",
     "needs_review": true,
     "source_url": "https://www.southernsavers.com/pantene-bounty-charmin-deals-at-cvs/"
-  },
-  {
-    "id": "cvs-photo-ornament",
-    "store": "cvs",
-    "category": "household",
-    "title": {
-      "en": "Photo Ornament",
-      "es": "Adorno fotográfico"
-    },
-    "size": {
-      "en": "1 count",
-      "es": "1 unidad"
-    },
-    "steps": {
-      "en": [
-        "Order photo ornament online",
-        "Select same-day pickup at CVS",
-        "Pick up in store"
-      ],
-      "es": [
-        "Pide el adorno fotográfico en línea",
-        "Selecciona la opción de recoger el mismo día en CVS",
-        "Recógelo en la tienda"
-      ]
-    },
-    "retail_price": 3,
-    "coupons_total": 0,
-    "oop_cost": 3,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 3,
-    "is_digital_only": true,
-    "requires_app": false,
-    "expires_at": "2026-12-23",
-    "added_at": "2026-12-23",
-    "needs_review": true,
-    "source_url": "https://www.southernsavers.com/same-day-photo-gifts-at-cvs-walgreens-walmart-from-2/"
   },
   {
     "id": "target-brightroom-30-inch-clear-vertical-wrapping-box",
@@ -4898,43 +4707,6 @@
     "source_url": "https://slickdeals.net/f/20579553-great-value-cut-green-beans-14-5-oz-can-0-50-walmart-free-pickup-or-delivery-with-walmart-35-orders?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
-    "id": "walmart-foot-care-3-piece-gift-set",
-    "store": "walmart",
-    "category": "personal",
-    "title": {
-      "en": "Foot Care 3-Piece Gift Set",
-      "es": "Set de regalo de 3 piezas para el cuidado de los pies"
-    },
-    "size": {
-      "en": "3-piece set",
-      "es": "set de 3 piezas"
-    },
-    "steps": {
-      "en": [
-        "Go to your local Walmart store",
-        "Find the Foot Care 3-Piece Gift Set in the personal care aisle",
-        "Pay $5 at the register"
-      ],
-      "es": [
-        "Ve a tu tienda Walmart local",
-        "Busca el set de regalo de 3 piezas para el cuidado de los pies en el pasillo de cuidado personal",
-        "Paga $5 en la caja"
-      ]
-    },
-    "retail_price": 5,
-    "coupons_total": 0,
-    "oop_cost": 5,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 5,
-    "is_digital_only": false,
-    "requires_app": false,
-    "expires_at": "2026-12-23",
-    "added_at": "2026-12-23",
-    "needs_review": true,
-    "source_url": "https://hip2save.com/deals/walmart-gift-sets/"
-  },
-  {
     "id": "target-beauty-personal-care-gift-sets",
     "store": "target",
     "category": "personal",
@@ -4970,5 +4742,334 @@
     "added_at": "2026-12-23",
     "needs_review": true,
     "source_url": "https://hip2save.com/deals/target-beauty-gift-sets/"
+  },
+  {
+    "id": "walmart-pedigree-drizzlers-savory-sauce",
+    "store": "walmart",
+    "category": "food",
+    "title": {
+      "en": "Pedigree Drizzlers Savory Sauce",
+      "es": "Salsa Pedigree Drizzlers Savory Sauce"
+    },
+    "size": {
+      "en": "single pouch",
+      "es": "sobre individual"
+    },
+    "steps": {
+      "en": [
+        "Buy 1 Pedigree Drizzlers Savory Sauce for $0.84",
+        "Submit receipt to Ibotta for $0.60 back",
+        "Final price is $0.24"
+      ],
+      "es": [
+        "Compra 1 salsa Pedigree Drizzlers Savory Sauce por $0.84",
+        "Sube tu recibo a Ibotta para recibir $0.60 de reembolso",
+        "El precio final es $0.24"
+      ]
+    },
+    "retail_price": 0.84,
+    "coupons_total": 0,
+    "oop_cost": 0.84,
+    "rewards_back": 0.6,
+    "rewards_type": "Ibotta",
+    "net_cost": 0.24,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-31",
+    "added_at": "2026-12-24",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/pet-cheapie-pedigree-drizzlers-savory-sauce-just-0-24-each-at-walmart-just-use-your-phone-rebates.html"
+  },
+  {
+    "id": "cvs-cvs-custom-photo-mugs-w-code-a-great-gift-idea",
+    "store": "cvs",
+    "category": "food",
+    "title": {
+      "en": "CVS Custom Photo Mugs w/Code & a Great Gift Idea",
+      "es": "CVS Custom Photo Mugs w/Code & a Great Gift Idea"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "These are always a HIT over the holidays! Today only 12/23, you can head on over to CVS, where you can snag the popular Custom Photo Mugs for ONLY $5 (regularly $17.99) when you use coupon code 2DAYS at checkout and choose free same-day pickup!",
+        "Click here to get started making your custom mug today!"
+      ],
+      "es": [
+        "These are always a HIT over the holidays! Today only 12/23, you can head on over to CVS, where you can snag the popular Custom Photo Mugs for ONLY $5 (regularly $17.99) when you use coupon code 2DAYS at checkout and choose free same-day pickup!",
+        "Click here to get started making your custom mug today!"
+      ]
+    },
+    "retail_price": 17.99,
+    "coupons_total": 12.99,
+    "oop_cost": 5,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 5,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-31",
+    "added_at": "2026-12-24",
+    "needs_review": true,
+    "source_url": "https://www.passionforsavings.com/online/cvs-custom-photo-mugs-on-sale/"
+  },
+  {
+    "id": "walmart-garnier-fructis-electrolyte-moisture-shampoo-conditioner",
+    "store": "walmart",
+    "category": "personal",
+    "title": {
+      "en": "Garnier Fructis Electrolyte Moisture Shampoo & Conditioner",
+      "es": "Shampoo y acondicionador Garnier Fructis Electrolyte Moisture"
+    },
+    "size": {
+      "en": "12.5 oz",
+      "es": "12.5 oz"
+    },
+    "steps": {
+      "en": [
+        "Buy 2 Garnier Fructis Electrolyte Moisture Shampoo or Conditioner at $4.47 each",
+        "Pay $8.94 at the register",
+        "Submit receipt to Ibotta for $5 back"
+      ],
+      "es": [
+        "Compra 2 shampoo o acondicionador Garnier Fructis Electrolyte Moisture a $4.47 cada uno",
+        "Paga $8.94 en la caja",
+        "Sube tu recibo a Ibotta para recibir $5 de reembolso"
+      ]
+    },
+    "retail_price": 8.94,
+    "coupons_total": 0,
+    "oop_cost": 8.94,
+    "rewards_back": 5,
+    "rewards_type": "Ibotta",
+    "net_cost": 3.94,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-31",
+    "added_at": "2026-12-24",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/garnier-fructis-electrolyte-moisture-shampoo-conditioner-just-1-97-each-at-walmart-reg-4-47-just-use-your-phone-ibotta.html"
+  },
+  {
+    "id": "walgreens-16-ounce-coffee-mug-at-walgreens",
+    "store": "walgreens",
+    "category": "food",
+    "title": {
+      "en": "16-Ounce Coffee Mug at Walgreens",
+      "es": "16-Ounce Coffee Mug at Walgreens"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "Check out this Festive Voice Coffee Mug at Walgreens and you can get an extra 20% off with promo code MERRY20! Listed for $5 but…"
+      ],
+      "es": [
+        "Check out this Festive Voice Coffee Mug at Walgreens and you can get an extra 20% off with promo code MERRY20! Listed for $5 but…"
+      ]
+    },
+    "retail_price": 5,
+    "coupons_total": 1,
+    "oop_cost": 4,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 4,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-31",
+    "added_at": "2026-12-24",
+    "needs_review": true,
+    "source_url": "https://www.freestufffinder.com/16-ounce-coffee-mug-at-walgreens/"
+  },
+  {
+    "id": "target-frenshe-perfumes-at-target-are-30-off-today-my-teen-loves",
+    "store": "target",
+    "category": "food",
+    "title": {
+      "en": "Frenshe Perfumes at Target are 30% Off Today! My Teen LOVES",
+      "es": "Frenshe Perfumes at Target are 30% Off Today! My Teen LOVES"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "If you love a good deal on body mists and hair perfumes, don’t miss this Buy One, Get One 25% OFF Sale on Frenshe Perfumes at Target ! We love their Finery line , too. Such good scents at even better prices!",
+        "These versatile mists can be used on your hair, body, or even your linens, and this sale is a great chance to grab a couple while saving BIG!",
+        "All orders $35 or more will ship for free or with the use of your Target RedCard."
+      ],
+      "es": [
+        "If you love a good deal on body mists and hair perfumes, don’t miss this Buy One, Get One 25% OFF Sale on Frenshe Perfumes at Target ! We love their Finery line , too. Such good scents at even better prices!",
+        "These versatile mists can be used on your hair, body, or even your linens, and this sale is a great chance to grab a couple while saving BIG!",
+        "All orders $35 or more will ship for free or with the use of your Target RedCard."
+      ]
+    },
+    "retail_price": 11.89,
+    "coupons_total": 3.57,
+    "oop_cost": 8.32,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 8.32,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-31",
+    "added_at": "2026-12-24",
+    "needs_review": true,
+    "source_url": "https://www.passionforsavings.com/online/frenshe-perfumes-at-target/"
+  },
+  {
+    "id": "walgreens-4x6-photo-prints",
+    "store": "walgreens",
+    "category": "household",
+    "title": {
+      "en": "4x6 Photo Prints",
+      "es": "Impresiones fotográficas de 4x6"
+    },
+    "size": {
+      "en": "100+ prints",
+      "es": "100+ impresiones"
+    },
+    "steps": {
+      "en": [
+        "Log in to your Walgreens photo account",
+        "Add 100 or more 4x6 photo prints to your cart",
+        "Use promo code SNOW12 at checkout",
+        "Select free store pickup"
+      ],
+      "es": [
+        "Inicia sesión en tu cuenta de fotos de Walgreens",
+        "Agrega 100 o más impresiones fotográficas de 4x6 a tu carrito",
+        "Usa el código promocional SNOW12 al pagar",
+        "Selecciona la opción de recoger en tienda gratis"
+      ]
+    },
+    "retail_price": 39,
+    "coupons_total": 27,
+    "oop_cost": 12,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 12,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-24",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20564352-walgreens-photo-4-x-6-photo-prints-glossy-or-matte-get-100-prints-for-0-12-each-free-pickup?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-maybelline-cosmetics",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Maybelline Cosmetics",
+      "es": "Cosméticos Maybelline"
+    },
+    "size": {
+      "en": "2 items",
+      "es": "2 artículos"
+    },
+    "steps": {
+      "en": [
+        "Clip the $3 Maybelline coupon in the CVS app",
+        "Buy 2 Maybelline cosmetic items priced at $5.79 each",
+        "Pay $8.58 at the register",
+        "Receive $5 ExtraBucks"
+      ],
+      "es": [
+        "Aplica el cupón de $3 para Maybelline en la aplicación de CVS",
+        "Compra 2 artículos de cosméticos Maybelline con un precio de $5.79 cada uno",
+        "Paga $8.58 en la caja",
+        "Recibe $5 en ExtraBucks"
+      ]
+    },
+    "retail_price": 11.58,
+    "coupons_total": 3,
+    "oop_cost": 8.58,
+    "rewards_back": 5,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 3.58,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-24",
+    "needs_review": true,
+    "source_url": "https://www.livingrichwithcoupons.com/2026/12/maybelline-cosmetics-as-low-as-0-79-each-at-cvs-just-use-your-phone-3.html"
+  },
+  {
+    "id": "target-creo-group-2gal-holiday-bucket-with-bows",
+    "store": "target",
+    "category": "household",
+    "title": {
+      "en": "Creo Group 2gal Holiday Bucket with Bows",
+      "es": "Cubo navideño con lazos Creo Group de 2 galones"
+    },
+    "size": {
+      "en": "2gal",
+      "es": "2 galones"
+    },
+    "steps": {
+      "en": [
+        "Find the Creo Group 2gal Holiday Bucket with Bows in the storage aisle.",
+        "Take an extra 20% off at checkout."
+      ],
+      "es": [
+        "Busca el cubo navideño con lazos Creo Group de 2 galones en el pasillo de almacenamiento.",
+        "Obtén un 20% de descuento adicional al pagar."
+      ]
+    },
+    "retail_price": 2.39,
+    "coupons_total": 0.48,
+    "oop_cost": 1.91,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 1.91,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-24",
+    "needs_review": true,
+    "source_url": "https://www.freestufffinder.com/holiday-buckets-from-2-39-at-target/"
+  },
+  {
+    "id": "walmart-foot-care-3-piece-gift-set",
+    "store": "walmart",
+    "category": "personal",
+    "title": {
+      "en": "Foot Care 3-Piece Gift Set",
+      "es": "Set de regalo de 3 piezas para el cuidado de los pies"
+    },
+    "size": {
+      "en": "3-piece set",
+      "es": "set de 3 piezas"
+    },
+    "steps": {
+      "en": [
+        "Go to your local Walmart store",
+        "Find the Foot Care 3-Piece Gift Set in the personal care aisle",
+        "Pay $5 at the register"
+      ],
+      "es": [
+        "Ve a tu tienda Walmart local",
+        "Busca el set de regalo de 3 piezas para el cuidado de los pies en el pasillo de cuidado personal",
+        "Paga $5 en la caja"
+      ]
+    },
+    "retail_price": 5,
+    "coupons_total": 0,
+    "oop_cost": 5,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 5,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-31",
+    "added_at": "2026-12-24",
+    "needs_review": true,
+    "source_url": "https://hip2save.com/deals/walmart-gift-sets/"
   }
 ]
