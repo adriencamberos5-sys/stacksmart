@@ -5246,5 +5246,42 @@
     "added_at": "2026-12-24",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20579034-target-30-off-personal-fragrance-candles-various-from-28-more-free-shipping-w-target-360-circle-card-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-festive-voice-mini-touch-lamp-or-coffee-mug",
+    "store": "walgreens",
+    "category": "household",
+    "title": {
+      "en": "Festive Voice Mini Touch Lamp or Coffee Mug",
+      "es": "Lámpara táctil mini o taza de café Festive Voice"
+    },
+    "size": {
+      "en": "16 fl oz for mug",
+      "es": "16 onzas líquidas para la taza"
+    },
+    "steps": {
+      "en": [
+        "Add 5 qualifying items to your cart",
+        "Apply promo code MERRY20 at checkout",
+        "Pay $16 for 5 items"
+      ],
+      "es": [
+        "Agrega 5 artículos participantes a tu carrito",
+        "Aplica el código promocional MERRY20 al pagar",
+        "Paga $16 por 5 artículos"
+      ]
+    },
+    "retail_price": 20,
+    "coupons_total": 4,
+    "oop_cost": 16,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 16,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2026-12-31",
+    "added_at": "2026-12-24",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20584497-walgreens-last-minute-stocking-stuffers-4-or-less-buy-4-get-1-free?utm_source=rss&utm_content=def&utm_medium=RSS2"
   }
 ]
