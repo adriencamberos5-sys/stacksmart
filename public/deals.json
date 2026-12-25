@@ -5213,5 +5213,108 @@
     "added_at": "2026-12-24",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20584497-walgreens-last-minute-stocking-stuffers-4-or-less-buy-4-get-1-free?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-walgreens-select-candy-lindt-ghirardelli-20-off-buy-2-get-1-free-free-stor",
+    "store": "walgreens",
+    "category": "food",
+    "title": {
+      "en": "Walgreens: Select Candy (Lindt/Ghirardelli): 20% Off + Buy 2, Get 1 Free + Free Stor",
+      "es": "Walgreens: Select Candy (Lindt/Ghirardelli): 20% Off + Buy 2, Get 1 Free + Free Stor"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "Walgreens [ walgreens.com ] has for Members (free to join): Select Candy on sale at Buy 2, Get 1 Free + Additional 20% Off when you apply promo code MERRY20 in cart. Select free store pickup where available ($10 minimum order is required for pickup)."
+      ],
+      "es": [
+        "Walgreens [ walgreens.com ] has for Members (free to join): Select Candy on sale at Buy 2, Get 1 Free + Additional 20% Off when you apply promo code MERRY20 in cart. Select free store pickup where available ($10 minimum order is required for pickup)."
+      ]
+    },
+    "retail_price": 20,
+    "coupons_total": 4,
+    "oop_cost": 16,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 16,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2027-01-01",
+    "added_at": "2026-12-25",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20576307-walgreens-select-candy-lindt-ghirardelli-20-off-buy-2-get-1-free-free-store-pickup-10?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-same-day-photo-gifts-at-cvs-walgreens-walmart-from-2",
+    "store": "cvs",
+    "category": "household",
+    "title": {
+      "en": "Same-Day Photo Gifts at CVS, Walgreens & Walmart From $2",
+      "es": "Same-Day Photo Gifts at CVS, Walgreens & Walmart From $2"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "Still need a gift? Personalized photo gifts make thoughtful last-minute Christmas gifts, and you can order them online today and pick them up for FREE in store. CVS, Walgreens and Walmart all have same-day photo pickup, with deals like a FREE 8×10 print at Walgreens, 60% off canvas prints and photo calendars, and photo mugs […]"
+      ],
+      "es": [
+        "Still need a gift? Personalized photo gifts make thoughtful last-minute Christmas gifts, and you can order them online today and pick them up for FREE in store. CVS, Walgreens and Walmart all have same-day photo pickup, with deals like a FREE 8×10 print at Walgreens, 60% off canvas prints and photo calendars, and photo mugs […]"
+      ]
+    },
+    "retail_price": 2,
+    "coupons_total": 1.2,
+    "oop_cost": 0.8,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 0.8,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2027-01-01",
+    "added_at": "2026-12-25",
+    "needs_review": true,
+    "source_url": "https://www.southernsavers.com/same-day-photo-gifts-at-cvs-walgreens-walmart-from-2/"
+  },
+  {
+    "id": "target-spend-50-on-household-essentials-get-15-target-gift-card",
+    "store": "target",
+    "category": "household",
+    "title": {
+      "en": "Spend $50 on Household Essentials, get $15 Target Gift Card",
+      "es": "Gasta $50 en artículos esenciales para el hogar y recibe una tarjeta de regalo de Target de $15"
+    },
+    "size": {
+      "en": "Toilet paper, towels, laundry, cleaners, storage bags, foils, dishwasher cleaners",
+      "es": "Papel higiénico, toallas de papel, detergente, limpiadores, bolsas de almacenamiento, papel aluminio, limpiadores de lavavajillas"
+    },
+    "steps": {
+      "en": [
+        "Add $50 worth of qualifying household items to your cart",
+        "Clip any available manufacturer coupons for the items you are purchasing",
+        "Complete your purchase to receive the $15 Target Gift Card"
+      ],
+      "es": [
+        "Agrega $50 en artículos elegibles para el hogar a tu carrito",
+        "Aplica cualquier cupón de fabricante disponible para los artículos que vas a comprar",
+        "Completa tu compra para recibir la tarjeta de regalo de Target de $15"
+      ]
+    },
+    "retail_price": 50,
+    "coupons_total": 0,
+    "oop_cost": 50,
+    "rewards_back": 15,
+    "rewards_type": "Gift card",
+    "net_cost": 35,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2027-01-03",
+    "added_at": "2026-12-25",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20587650-12-27-1-3-27-get-a-15-target-gift-card-wys-50-ontoilet-paper-towels-laundry-cleaners-storage-bags-foils-dishwasher-cleaners-etc?utm_source=rss&utm_content=def&utm_medium=RSS2"
   }
 ]
