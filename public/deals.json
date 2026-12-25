@@ -68,39 +68,6 @@
     "added_at": "2026-12-17"
   },
   {
-    "id": "fd-crest",
-    "store": "family-dollar",
-    "category": "personal",
-    "title": {
-      "en": "Crest Cavity Protection 2 for $2",
-      "es": "Crest Cavity Protection 2 por $2"
-    },
-    "size": {
-      "en": "5.7 oz Regular paste only.",
-      "es": "Solo pasta Regular de 5.7 oz."
-    },
-    "steps": {
-      "en": [
-        "Buy 2 Crest Cavity Protection 5.7 oz (2 for $2 sale).",
-        "Clip $1 off 2 Family Dollar Smart Coupon."
-      ],
-      "es": [
-        "Compra 2 Crest Cavity Protection de 5.7 oz (oferta 2 por $2).",
-        "Recorta el Smart Coupon de Family Dollar de $1 en 2."
-      ]
-    },
-    "retail_price": 2,
-    "coupons_total": 1,
-    "oop_cost": 1,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 1,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-24",
-    "added_at": "2026-12-15"
-  },
-  {
     "id": "fd-mac",
     "store": "family-dollar",
     "category": "food",
@@ -4705,43 +4672,6 @@
     "added_at": "2026-12-23",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20579553-great-value-cut-green-beans-14-5-oz-can-0-50-walmart-free-pickup-or-delivery-with-walmart-35-orders?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "target-beauty-personal-care-gift-sets",
-    "store": "target",
-    "category": "personal",
-    "title": {
-      "en": "Beauty & Personal Care Gift Sets",
-      "es": "Sets de regalo de belleza y cuidado personal"
-    },
-    "size": {
-      "en": "Select gift sets",
-      "es": "Sets de regalo seleccionados"
-    },
-    "steps": {
-      "en": [
-        "Find two beauty or personal care gift sets priced at $30 each",
-        "Add both to your cart",
-        "The discount will apply automatically at checkout"
-      ],
-      "es": [
-        "Busca dos sets de regalo de belleza o cuidado personal con un precio de $30 cada uno",
-        "Agrega ambos a tu carrito",
-        "El descuento se aplicará automáticamente al pagar"
-      ]
-    },
-    "retail_price": 45,
-    "coupons_total": 15,
-    "oop_cost": 30,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 30,
-    "is_digital_only": false,
-    "requires_app": false,
-    "expires_at": "2026-12-24",
-    "added_at": "2026-12-23",
-    "needs_review": true,
-    "source_url": "https://hip2save.com/deals/target-beauty-gift-sets/"
   },
   {
     "id": "walmart-pedigree-drizzlers-savory-sauce",
