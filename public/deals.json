@@ -4274,5 +4274,151 @@
     "added_at": "2026-12-26",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20528772-cvs-2x-gillette-foamy-sensitive-shave-foam-11-oz-3-ecb-5-54-or-less?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-maybelline-baby-lip-balms",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Maybelline Baby Lip Balms",
+      "es": "Bálsamos labiales Maybelline Baby"
+    },
+    "size": {
+      "en": "2 count",
+      "es": "2 unidades"
+    },
+    "steps": {
+      "en": [
+        "Buy 2 Maybelline Baby Lip Balms at $5.79 each",
+        "Pay $11.58 at the register",
+        "Receive $5 ExtraBucks"
+      ],
+      "es": [
+        "Compra 2 bálsamos labiales Maybelline Baby a $5.79 cada uno",
+        "Paga $11.58 en la caja",
+        "Recibe $5 en ExtraBucks"
+      ]
+    },
+    "retail_price": 11.58,
+    "coupons_total": 0,
+    "oop_cost": 11.58,
+    "rewards_back": 5,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 6.58,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2026-12-26",
+    "added_at": "2026-12-26",
+    "needs_review": true,
+    "source_url": "https://www.freestufffinder.com/maybelline-baby-lips-1-79-each-at-cvs/"
+  },
+  {
+    "id": "walgreens-2-3-60-ac-high-ymmv-walgreens-pick-up-at-10-adidas-2-piece-giftset-1-0-set-for-me",
+    "store": "walgreens",
+    "category": "household",
+    "title": {
+      "en": "2/$3.60 ac HIGH YMMV Walgreens pick up at $10 Adidas 2 Piece Giftset, 1.0 set For ME",
+      "es": "2/$3.60 ac HIGH YMMV Walgreens pick up at $10 Adidas 2 Piece Giftset, 1.0 set For ME"
+    },
+    "size": {
+      "en": "",
+      "es": ""
+    },
+    "steps": {
+      "en": [
+        "can mix match to get 2 into your cart if only 1 of each is in stock.",
+        "add 2 to cart at BOGO50%, clip the $4/2 coupon"
+      ],
+      "es": [
+        "can mix match to get 2 into your cart if only 1 of each is in stock.",
+        "add 2 to cart at BOGO50%, clip the $4/2 coupon"
+      ]
+    },
+    "retail_price": 3.6,
+    "coupons_total": 3.6,
+    "oop_cost": 0,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 0,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2027-01-02",
+    "added_at": "2026-12-26",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20591160-2-3-60-ac-high-ymmv-walgreens-pick-up-at-10-adidas-2-piece-giftset-1-0-set-for-men-choice-of-2-sets?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-adidas-for-her-2-piece-gift-set",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Adidas For Her 2 Piece Gift Set",
+      "es": "Set de regalo Adidas For Her de 2 piezas"
+    },
+    "size": {
+      "en": "1.0 set",
+      "es": "1 set"
+    },
+    "steps": {
+      "en": [
+        "Add 2 Adidas For Her 2 Piece Gift Sets to your cart",
+        "Clip the $4/2 digital coupon in the app",
+        "Select store pickup to complete the purchase"
+      ],
+      "es": [
+        "Agrega 2 sets de regalo Adidas For Her de 2 piezas a tu carrito",
+        "Aplica el cupón digital de $4/2 en la aplicación",
+        "Selecciona recoger en tienda para completar la compra"
+      ]
+    },
+    "retail_price": 11.18,
+    "coupons_total": 4,
+    "oop_cost": 7.18,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 7.18,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2027-01-02",
+    "added_at": "2026-12-26",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20591157-2-11-18-walgreens-pick-up-adidas-for-her-2-piece-gift-set-1-0-set-ymmv-clearance?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walgreens-old-spice-body-wash",
+    "store": "walgreens",
+    "category": "personal",
+    "title": {
+      "en": "Old Spice Body Wash",
+      "es": "Gel de baño Old Spice"
+    },
+    "size": {
+      "en": "33.4 oz",
+      "es": "33.4 oz"
+    },
+    "steps": {
+      "en": [
+        "Add 2 Old Spice Body Wash to your cart",
+        "Clip the $4/2 digital coupon in the app",
+        "Select store pickup"
+      ],
+      "es": [
+        "Agrega 2 geles de baño Old Spice a tu carrito",
+        "Aplica el cupón digital de $4/2 en la aplicación",
+        "Selecciona recoger en tienda"
+      ]
+    },
+    "retail_price": 8,
+    "coupons_total": 4,
+    "oop_cost": 4,
+    "rewards_back": 0,
+    "rewards_type": "",
+    "net_cost": 4,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2027-01-02",
+    "added_at": "2026-12-26",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20591142-2-8-ac-walgreens-pick-up-at-10-old-spice-body-wash-24-7-shower-fresh-cedarwood-33-4-oz-ymmv-clearance?utm_source=rss&utm_content=def&utm_medium=RSS2"
   }
 ]
