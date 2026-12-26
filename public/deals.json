@@ -369,121 +369,6 @@
     "added_at": "2026-12-15"
   },
   {
-    "id": "walmart-ocean-s-halo-organic-broths",
-    "store": "walmart",
-    "category": "food",
-    "title": {
-      "en": "Ocean’s Halo Organic Broths",
-      "es": "Caldos orgánicos Ocean’s Halo"
-    },
-    "size": {
-      "en": "cartons",
-      "es": "cartones"
-    },
-    "steps": {
-      "en": [
-        "Buy 2 Ocean's Halo Organic Broths at $3.98 each.",
-        "Pay $7.96 out of pocket at checkout.",
-        "Submit receipt to Aisle to receive $3.98 back for the BOGO offer.",
-        "Submit receipt to Ibotta to receive $1.00 back on each carton ($2.00 total)."
-      ],
-      "es": [
-        "Compra 2 caldos orgánicos Ocean's Halo a $3.98 cada uno.",
-        "Paga $7.96 en la caja registradora.",
-        "Envía el recibo a Aisle para recibir un reembolso de $3.98 por la oferta BOGO.",
-        "Envía el recibo a Ibotta para recibir $1.00 de reembolso por cada envase ($2.00 en total)."
-      ]
-    },
-    "retail_price": 7.96,
-    "coupons_total": 0,
-    "oop_cost": 7.96,
-    "rewards_back": 5.98,
-    "rewards_type": "Aisle, Ibotta",
-    "net_cost": 1.98,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://www.livingrichwithcoupons.com/2026/12/easy-cheapie-oceans-halo-broths-just-0-99-each-at-walmart-reg-3-98-just-use-your-phone-rebates.html"
-  },
-  {
-    "id": "walmart-axe-apollo-gift-set-for-7-at-walmart",
-    "store": "walmart",
-    "category": "personal",
-    "title": {
-      "en": "Axe Apollo Gift Set for $7 at Walmart",
-      "es": "Set de regalo Axe Apollo por $7 en Walmart"
-    },
-    "size": {
-      "en": "4 ct",
-      "es": "4 piezas"
-    },
-    "steps": {
-      "en": [
-        "Clip the $3 Walmart Cash offer in the Walmart app",
-        "Buy 1 Axe Apollo 4-Count Gift Set for $10",
-        "Pay $10 at the register",
-        "Get $3 back in Walmart Cash"
-      ],
-      "es": [
-        "Activa la oferta de $3 de Walmart Cash en la aplicación de Walmart",
-        "Compra 1 set de regalo Axe Apollo de 4 piezas por $10",
-        "Paga $10 en caja",
-        "Recibe $3 de vuelta en Walmart Cash"
-      ]
-    },
-    "retail_price": 10,
-    "coupons_total": 0,
-    "oop_cost": 10,
-    "rewards_back": 3,
-    "rewards_type": "Walmart Cash",
-    "net_cost": 7,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://www.freestufffinder.com/axe-apollo-gift-set-5-at-walmart/"
-  },
-  {
-    "id": "target-lumen-sparkling-protein-drinks",
-    "store": "target",
-    "category": "food",
-    "title": {
-      "en": "Lumen Sparkling Protein Drinks",
-      "es": "Bebidas de proteína con gas Lumen"
-    },
-    "size": {
-      "en": "12 cans",
-      "es": "12 latas"
-    },
-    "steps": {
-      "en": [
-        "Buy 12 cans of Lumen Sparkling Protein Drinks at Target for $2.99 each.",
-        "Pay $35.88 at the register.",
-        "Submit your receipt to Aisle for a full rebate."
-      ],
-      "es": [
-        "Compra 12 latas de bebidas de proteína con gas Lumen en Target por $2.99 cada una.",
-        "Paga $35.88 en la caja.",
-        "Envía tu recibo a Aisle para obtener un reembolso completo."
-      ]
-    },
-    "retail_price": 35.88,
-    "coupons_total": 0,
-    "oop_cost": 35.88,
-    "rewards_back": 35.88,
-    "rewards_type": "Aisle",
-    "net_cost": 0,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://www.livingrichwithcoupons.com/2026/12/easy-freebie-12-free-lumen-sparkling-protein-drinks-at-target-reg-2-99-each-just-use-your-phone-aisle.html"
-  },
-  {
     "id": "cvs-colgate-optic-white-advanced-or-total-toothpaste",
     "store": "cvs",
     "category": "personal",
@@ -597,123 +482,6 @@
     "source_url": "https://www.southernsavers.com/cvs-ad-coupons-12-13-12-26/"
   },
   {
-    "id": "cvs-colgate-total-toothpaste",
-    "store": "cvs",
-    "category": "personal",
-    "title": {
-      "en": "Colgate Total Toothpaste",
-      "es": "Pasta dental Colgate Total"
-    },
-    "size": {
-      "en": "2 count",
-      "es": "2 unidades"
-    },
-    "steps": {
-      "en": [
-        "Log in to your CVS ExtraCare account and clip the $6 off 2 Colgate digital coupon.",
-        "Add 2 Colgate Total Toothpaste ($3.99 each) to your cart.",
-        "Select free store pickup and proceed to checkout.",
-        "Pay $1.98 at checkout.",
-        "Receive $3 in ExtraBucks rewards."
-      ],
-      "es": [
-        "Inicia sesión en tu cuenta de CVS ExtraCare y aplica el cupón digital de $6 de descuento en 2 Colgate.",
-        "Agrega 2 pastas dentales Colgate Total ($3.99 cada una) a tu carrito.",
-        "Selecciona retiro gratuito en tienda y procede al pago.",
-        "Paga $1.98 en la caja.",
-        "Recibe $3 en recompensas ExtraBucks."
-      ]
-    },
-    "retail_price": 7.98,
-    "coupons_total": 6,
-    "oop_cost": 1.98,
-    "rewards_back": 3,
-    "rewards_type": "ExtraBucks",
-    "net_cost": -1.02,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20524797-cvs-mm-2x-colgate-total-toothpaste-1-98-3-extrabucks-3-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "walgreens-lubriderm-daily-moisture-lotion",
-    "store": "walgreens",
-    "category": "personal",
-    "title": {
-      "en": "Lubriderm Daily Moisture Lotion",
-      "es": "Loción hidratante diaria Lubriderm"
-    },
-    "size": {
-      "en": "6-Oz",
-      "es": "6 onzas"
-    },
-    "steps": {
-      "en": [
-        "Clip the $1 digital coupon in the Walgreens app",
-        "Add 6-Oz Lubriderm Daily Moisture Lotion to your cart",
-        "Pay $2.29 at checkout"
-      ],
-      "es": [
-        "Aplica el cupón digital de $1 en la aplicación de Walgreens",
-        "Agrega la loción hidratante diaria Lubriderm de 6 onzas a tu carrito",
-        "Paga $2.29 al finalizar la compra"
-      ]
-    },
-    "retail_price": 3.29,
-    "coupons_total": 1,
-    "oop_cost": 2.29,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 2.29,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20546583-6-oz-lubriderm-daily-moisture-lotion-fragrance-free-2-29-at-walgreens-w-free-store-pickup-on-10?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "target-poppi-prebiotic-soda-mini-cans",
-    "store": "target",
-    "category": "food",
-    "title": {
-      "en": "Poppi Prebiotic Soda Mini Cans",
-      "es": "Refrescos prebióticos Poppi en latas pequeñas"
-    },
-    "size": {
-      "en": "12 cans",
-      "es": "12 latas"
-    },
-    "steps": {
-      "en": [
-        "Find 12 Poppi Prebiotic Soda Mini Cans in the Dollar Spot for $1 each.",
-        "Pay $12 at the register.",
-        "Submit your receipt to Fetch for a $4 rebate (limit 3 times).",
-        "Receive $12 back in Fetch points."
-      ],
-      "es": [
-        "Busca 12 latas pequeñas de refresco prebiótico Poppi en la sección Dollar Spot por $1 cada una.",
-        "Paga $12 en la caja.",
-        "Sube tu recibo a Fetch para obtener un reembolso de $4 (límite de 3 veces).",
-        "Recibe $12 de vuelta en puntos Fetch."
-      ]
-    },
-    "retail_price": 12,
-    "coupons_total": 0,
-    "oop_cost": 12,
-    "rewards_back": 12,
-    "rewards_type": "Fetch",
-    "net_cost": 0,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://www.livingrichwithcoupons.com/2026/12/get-12-poppi-prebiotic-soda-mini-cans-for-free-at-target-reg-1-each-just-use-your-phone-fetch.html"
-  },
-  {
     "id": "cvs-secret-deodorant",
     "store": "cvs",
     "category": "personal",
@@ -751,121 +519,6 @@
     "added_at": "2026-12-18",
     "needs_review": true,
     "source_url": "https://www.southernsavers.com/moneymaker-degree-deodorant-at-walgreens/"
-  },
-  {
-    "id": "cvs-l-a-colors-gift-sets",
-    "store": "cvs",
-    "category": "personal",
-    "title": {
-      "en": "L.A. Colors Gift Sets",
-      "es": "Sets de regalo L.A. Colors"
-    },
-    "size": {
-      "en": "Various sizes",
-      "es": "Varios tamaños"
-    },
-    "steps": {
-      "en": [
-        "Open the CVS app and clip the $10 off $30 Epic Beauty sale coupon.",
-        "Add L.A. Colors gift sets priced at $5, $8, or $10 to your cart until you reach $30.",
-        "Proceed to checkout where the $10 discount will apply."
-      ],
-      "es": [
-        "Abre la aplicación de CVS y activa el cupón de $10 de descuento en compras de $30 de la venta Epic Beauty.",
-        "Agrega sets de regalo L.A. Colors con precio de $5, $8 o $10 a tu carrito hasta alcanzar $30.",
-        "Procede al pago donde se aplicará el descuento de $10."
-      ]
-    },
-    "retail_price": 30,
-    "coupons_total": 10,
-    "oop_cost": 20,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 20,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20504805-cvs-pick-up-la-colors-gift-sets-5-8-or-10-spend-30-save-10-with-app-coupon-as-low-as-20-for-six-sets?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "walgreens-philips-norelco-oneblade-360-blade-face-body-hybrid-electric-trimmer-and-shaver",
-    "store": "walgreens",
-    "category": "personal",
-    "title": {
-      "en": "Philips Norelco OneBlade 360 Blade Face & Body Hybrid Electric Trimmer and Shaver",
-      "es": "Recortadora y afeitadora eléctrica híbrida Philips Norelco OneBlade 360 para cara y cuerpo"
-    },
-    "size": {
-      "en": "1 count",
-      "es": "1 unidad"
-    },
-    "steps": {
-      "en": [
-        "Go to the Walgreens coupons page and clip the $5 W Cash rewards coupon",
-        "Add 1 Philips Norelco OneBlade 360 to your cart",
-        "Pay $39.99 at the register",
-        "Receive $5 Walgreens Cash"
-      ],
-      "es": [
-        "Ve a la página de cupones de Walgreens y activa el cupón de $5 en W Cash",
-        "Agrega 1 Philips Norelco OneBlade 360 a tu carrito",
-        "Paga $39.99 en la caja",
-        "Recibe $5 en Walgreens Cash"
-      ]
-    },
-    "retail_price": 39.99,
-    "coupons_total": 0,
-    "oop_cost": 39.99,
-    "rewards_back": 5,
-    "rewards_type": "Walgreens Cash",
-    "net_cost": 34.99,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20544480-philips-norelco-oneblade-360-blade-face-body-hybrid-electric-trimmer-and-shaver-31-99-5-walgreens-cash?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "target-vaseline-vanilla-comfort-body-lotion",
-    "store": "target",
-    "category": "personal",
-    "title": {
-      "en": "Vaseline Vanilla Comfort Body Lotion",
-      "es": "Loción corporal Vaseline Vanilla Comfort"
-    },
-    "size": {
-      "en": "2oz",
-      "es": "2 onzas"
-    },
-    "steps": {
-      "en": [
-        "Clip the $2 Target Circle coupon in the app.",
-        "Add the 2oz Vaseline Vanilla Comfort Body Lotion to your cart.",
-        "Add an additional item to your cart to cover the overage.",
-        "Scan your Target Circle barcode at checkout."
-      ],
-      "es": [
-        "Guarda el cupón de $2 de Target Circle en la aplicación.",
-        "Agrega la loción corporal Vaseline Vanilla Comfort de 2 onzas a tu carrito.",
-        "Agrega un artículo adicional a tu carrito para cubrir el excedente.",
-        "Escanea tu código de barras de Target Circle al pagar."
-      ]
-    },
-    "retail_price": 1.99,
-    "coupons_total": 1.99,
-    "oop_cost": 0,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 0,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://www.livingrichwithcoupons.com/2026/12/free-vaseline-vanilla-comfort-body-lotion-2oz-at-target-just-use-your-phone.html"
   },
   {
     "id": "cvs-l-oreal-elvive-shampoo-or-conditioner",
@@ -942,45 +595,6 @@
     "source_url": "https://slickdeals.net/f/20528793-cvs-2-x-neutrogena-makeup-remover-cleansing-towelettes-25ct-7-ecb-9-98ac?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
-    "id": "walgreens-tide-liquid-laundry-detergent",
-    "store": "walgreens",
-    "category": "laundry",
-    "title": {
-      "en": "Tide Liquid Laundry Detergent",
-      "es": "Detergente líquido para ropa Tide"
-    },
-    "size": {
-      "en": "29-Oz",
-      "es": "29 onzas"
-    },
-    "steps": {
-      "en": [
-        "Clip the $1.00 digital coupon on the product page",
-        "Add the 29-Oz Tide Liquid Laundry Detergent to your cart",
-        "Apply promo code MERRY20 at checkout",
-        "Ensure your order total is at least $10 for free pickup"
-      ],
-      "es": [
-        "Recorta el cupón digital de $1.00 en la página del producto",
-        "Agrega el detergente líquido Tide de 29 onzas a tu carrito",
-        "Aplica el código promocional MERRY20 al pagar",
-        "Asegúrate de que el total de tu pedido sea de al menos $10 para recoger gratis"
-      ]
-    },
-    "retail_price": 4.19,
-    "coupons_total": 1,
-    "oop_cost": 3.19,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 3.19,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20544894-29-oz-tide-liquid-laundry-detergent-3-19-walgreens-w-store-pickup-on-10?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
     "id": "cvs-palmolive-dish-soap",
     "store": "cvs",
     "category": "household",
@@ -1055,45 +669,6 @@
     "source_url": "https://www.iheartcvs.com/2026/01/essie-buy-4-get-1-free-2026.html"
   },
   {
-    "id": "cvs-l-oreal-paris-elvive-shampoo-or-conditioner",
-    "store": "cvs",
-    "category": "personal",
-    "title": {
-      "en": "L'Oreal Paris Elvive Shampoo or Conditioner",
-      "es": "Champú o acondicionador L'Oreal Paris Elvive"
-    },
-    "size": {
-      "en": "12.6 ounces",
-      "es": "12.6 onzas"
-    },
-    "steps": {
-      "en": [
-        "Buy 2 L'Oreal Paris Elvive Shampoo or Conditioner 12.6 oz at $5.49 each",
-        "Use $3 off coupon",
-        "Pay $7.98 at register",
-        "Receive $3 ExtraBucks"
-      ],
-      "es": [
-        "Compra 2 champús o acondicionadores L'Oreal Paris Elvive de 12.6 oz a $5.49 cada uno",
-        "Usa el cupón de $3",
-        "Paga $7.98 en la caja",
-        "Recibe $3 en ExtraBucks"
-      ]
-    },
-    "retail_price": 10.98,
-    "coupons_total": 3,
-    "oop_cost": 7.98,
-    "rewards_back": 3,
-    "rewards_type": "ExtraBucks",
-    "net_cost": 4.98,
-    "is_digital_only": false,
-    "requires_app": false,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20528811-cvs-2-x-l-oreal-paris-elvive-shampoo-or-conditioner-12-6-ounces-3-ecb-7-98ac?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
     "id": "cvs-neutrogena-makeup-remover-cleansing-wipes",
     "store": "cvs",
     "category": "personal",
@@ -1133,715 +708,6 @@
     "source_url": "https://www.southernsavers.com/3-49-neutrogena-pink-grapefruit-acne-facial-cleanser-reg-10-49/"
   },
   {
-    "id": "cvs-bona-premium-microfiber-wet-dry-floor-mop",
-    "store": "cvs",
-    "category": "household",
-    "title": {
-      "en": "Bona Premium Microfiber Wet & Dry Floor Mop",
-      "es": "Trapeador Bona Premium Microfiber Wet & Dry"
-    },
-    "size": {
-      "en": "1 count",
-      "es": "1 unidad"
-    },
-    "steps": {
-      "en": [
-        "Buy one Bona Premium Microfiber Wet & Dry Floor Mop for $20.79",
-        "Pay $20.79 at the register",
-        "Receive $10 ExtraBucks for spending $20 on Bona products",
-        "Submit receipt to Ibotta for $10 rebate"
-      ],
-      "es": [
-        "Compra un trapeador Bona Premium Microfiber Wet & Dry por $20.79",
-        "Paga $20.79 en la caja",
-        "Recibe $10 en ExtraBucks por gastar $20 en productos Bona",
-        "Envía tu recibo a Ibotta para un reembolso de $10"
-      ]
-    },
-    "retail_price": 20.79,
-    "coupons_total": 0,
-    "oop_cost": 20.79,
-    "rewards_back": 20,
-    "rewards_type": "ExtraBucks and Ibotta",
-    "net_cost": 0.79,
-    "is_digital_only": false,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20528607-cvs-in-store-bona-premium-microfiber-wet-dry-floor-mop-10-ecb-20-79-or-less-ymmv?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "cvs-palmolive-dishwashing-liquid",
-    "store": "cvs",
-    "category": "household",
-    "title": {
-      "en": "Palmolive Dishwashing Liquid",
-      "es": "Lavaplatos líquido Palmolive"
-    },
-    "size": {
-      "en": "20oz",
-      "es": "20oz"
-    },
-    "steps": {
-      "en": [
-        "Add two 20oz Palmolive bottles to your cart on the CVS website or app.",
-        "Clip the $1 off digital coupon.",
-        "Complete your purchase for pickup.",
-        "Receive $2 ExtraBucks after pickup."
-      ],
-      "es": [
-        "Agrega dos botellas de Palmolive de 20oz a tu carrito en el sitio web o la aplicación de CVS.",
-        "Aplica el cupón digital de $1 de descuento.",
-        "Completa tu compra para recoger en tienda.",
-        "Recibe $2 en ExtraBucks después de recoger tu pedido."
-      ]
-    },
-    "retail_price": 5.68,
-    "coupons_total": 1,
-    "oop_cost": 4.68,
-    "rewards_back": 2,
-    "rewards_type": "ExtraBucks",
-    "net_cost": 2.68,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20526351-cvs-pick-up-2-4-68-ac-get-2-ecb-s-palmolive-20oz-dishwashing-liquids-1-34-ea-after-extra-bux?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "walgreens-old-spice-gift-sets",
-    "store": "walgreens",
-    "category": "personal",
-    "title": {
-      "en": "Old Spice Gift Sets",
-      "es": "Sets de regalo Old Spice"
-    },
-    "size": {
-      "en": "4 items per set",
-      "es": "4 artículos por set"
-    },
-    "steps": {
-      "en": [
-        "Download and install the Ibotta app.",
-        "Select Walgreens as your store in Ibotta and clip the $10 back offer for 2 Old Spice Gift Sets.",
-        "Go to the Walgreens website or app and clip two $2/1 digital coupons for Old Spice Gift Sets.",
-        "Add 2 Old Spice Gift Sets to your cart.",
-        "Complete your purchase and submit your receipt to Ibotta."
-      ],
-      "es": [
-        "Descarga e instala la aplicación Ibotta.",
-        "Selecciona Walgreens como tu tienda en Ibotta y activa la oferta de $10 de reembolso por 2 sets de regalo Old Spice.",
-        "Ve al sitio web o aplicación de Walgreens y activa dos cupones digitales de $2/1 para sets de regalo Old Spice.",
-        "Agrega 2 sets de regalo Old Spice a tu carrito.",
-        "Completa tu compra y sube tu recibo a Ibotta."
-      ]
-    },
-    "retail_price": 27.39,
-    "coupons_total": 4,
-    "oop_cost": 23.39,
-    "rewards_back": 10,
-    "rewards_type": "Ibotta",
-    "net_cost": 13.39,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20511468-walgreens-pick-up-two-old-spice-gift-sets-with-4-items-in-each-inc-23-39-ac-s-get-10-back-on-ibotta-app-6-70-per-set-net?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "cvs-gold-bond-hydrating-gel-cream-or-tube",
-    "store": "cvs",
-    "category": "personal",
-    "title": {
-      "en": "Gold Bond Hydrating Gel Cream or Tube",
-      "es": "Crema hidratante en gel o tubo Gold Bond"
-    },
-    "size": {
-      "en": "14 oz or tube",
-      "es": "14 oz o tubo"
-    },
-    "steps": {
-      "en": [
-        "Clip the $7 off digital coupon in the CVS app.",
-        "Purchase the Gold Bond product.",
-        "Receive $5 ExtraBucks at checkout or pickup."
-      ],
-      "es": [
-        "Recorta el cupón digital de $7 en la aplicación de CVS.",
-        "Compra el producto Gold Bond.",
-        "Recibe $5 en ExtraBucks al pagar o recoger."
-      ]
-    },
-    "retail_price": 15,
-    "coupons_total": 7,
-    "oop_cost": 8,
-    "rewards_back": 5,
-    "rewards_type": "ExtraBucks",
-    "net_cost": 3,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20504829-gold-bond-hydrating-gel-cream-cherry-crush-14-oz-or-tube-8ac-get-5-extra-bucks-cvs-pick-up?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "cvs-burt-s-bees-holiday-minis-lip-balm-duo",
-    "store": "cvs",
-    "category": "personal",
-    "title": {
-      "en": "Burt's Bees Holiday Minis Lip Balm Duo",
-      "es": "Dúo de bálsamos labiales Burt's Bees Holiday Minis"
-    },
-    "size": {
-      "en": "1 pack",
-      "es": "1 paquete"
-    },
-    "steps": {
-      "en": [
-        "Find the Burt's Bees Holiday Minis Lip Balm Duo in the holiday section",
-        "Pay $4.99 at the register"
-      ],
-      "es": [
-        "Busca el dúo de bálsamos labiales Burt's Bees Holiday Minis en la sección de artículos navideños",
-        "Paga $4.99 en la caja"
-      ]
-    },
-    "retail_price": 4.99,
-    "coupons_total": 0,
-    "oop_cost": 4.99,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 4.99,
-    "is_digital_only": false,
-    "requires_app": false,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20485749-cvs-stocking-stuffers-under-5-burt-s-bees-lip-balm-pez-dispensers-grinch-kisses-more-free-store-pickup?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "cvs-pez-christmas-dispenser-with-candy",
-    "store": "cvs",
-    "category": "food",
-    "title": {
-      "en": "PEZ Christmas Dispenser with Candy",
-      "es": "Dispensador PEZ navideño con dulces"
-    },
-    "size": {
-      "en": "1 count",
-      "es": "1 unidad"
-    },
-    "steps": {
-      "en": [
-        "Find the PEZ Christmas Dispenser with Candy in the holiday section",
-        "Pay $2.79 at the register"
-      ],
-      "es": [
-        "Busca el dispensador PEZ navideño con dulces en la sección de artículos navideños",
-        "Paga $2.79 en la caja"
-      ]
-    },
-    "retail_price": 2.79,
-    "coupons_total": 0,
-    "oop_cost": 2.79,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 2.79,
-    "is_digital_only": false,
-    "requires_app": false,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20485749-cvs-stocking-stuffers-under-5-burt-s-bees-lip-balm-pez-dispensers-grinch-kisses-more-free-store-pickup?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "cvs-gillette-foamy-sensitive-shave-foam",
-    "store": "cvs",
-    "category": "personal",
-    "title": {
-      "en": "Gillette Foamy Sensitive Shave Foam",
-      "es": "Espuma de afeitar Gillette Foamy Sensitive"
-    },
-    "size": {
-      "en": "11 OZ",
-      "es": "11 oz"
-    },
-    "steps": {
-      "en": [
-        "Buy 2 Gillette Foamy Sensitive Shave Foam 11 oz at $3.69 each",
-        "Pay $5.54 at the register after BOGO 50% off discount",
-        "Receive $3 ExtraBucks"
-      ],
-      "es": [
-        "Compra 2 espumas de afeitar Gillette Foamy Sensitive de 11 oz a $3.69 cada una",
-        "Paga $5.54 en la caja tras el descuento de BOGO 50% off",
-        "Recibe $3 en ExtraBucks"
-      ]
-    },
-    "retail_price": 5.54,
-    "coupons_total": 0,
-    "oop_cost": 5.54,
-    "rewards_back": 3,
-    "rewards_type": "ExtraBucks",
-    "net_cost": 2.54,
-    "is_digital_only": false,
-    "requires_app": false,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20528772-cvs-2x-gillette-foamy-sensitive-shave-foam-11-oz-3-ecb-5-54-or-less?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "walgreens-hershey-s-family-king-size-candy-bars",
-    "store": "walgreens",
-    "category": "food",
-    "title": {
-      "en": "Hershey's Family King Size Candy Bars",
-      "es": "Barras de chocolate Hershey's tamaño familiar King Size"
-    },
-    "size": {
-      "en": "King Size",
-      "es": "Tamaño King Size"
-    },
-    "steps": {
-      "en": [
-        "Add 2 Hershey's King Size candy bars to your cart",
-        "Clip the $1/1 digital coupon",
-        "Apply promo code MERRY20 at checkout"
-      ],
-      "es": [
-        "Agrega 2 barras de chocolate Hershey's tamaño King Size a tu carrito",
-        "Aplica el cupón digital de $1/1",
-        "Usa el código promocional MERRY20 al pagar"
-      ]
-    },
-    "retail_price": 1.6,
-    "coupons_total": 1.2,
-    "oop_cost": 0.4,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 0.4,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20543721-2-1-60-ac-walgreens-pick-up-10-all-hershey-family-king-size-candy-bars-at-link-no-limit?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "walgreens-tide-laundry-detergent",
-    "store": "walgreens",
-    "category": "laundry",
-    "title": {
-      "en": "Tide Laundry Detergent",
-      "es": "Detergente para ropa Tide"
-    },
-    "size": {
-      "en": "73-84 oz",
-      "es": "73-84 oz"
-    },
-    "steps": {
-      "en": [
-        "Add Tide detergent 73-84 oz to cart",
-        "Clip the $3/1 digital coupon",
-        "Apply promo code MERRY20 at checkout"
-      ],
-      "es": [
-        "Agrega detergente Tide de 73-84 oz al carrito",
-        "Aplica el cupón digital de $3/1",
-        "Usa el código promocional MERRY20 al pagar"
-      ]
-    },
-    "retail_price": 10,
-    "coupons_total": 2.01,
-    "oop_cost": 7.99,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 7.99,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20541867-7-99-acs-walgreens-pick-up-at-10-tide-laundry-detergent-73-84-oz?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "walgreens-tide-pods",
-    "store": "walgreens",
-    "category": "laundry",
-    "title": {
-      "en": "Tide Pods",
-      "es": "Tide Pods"
-    },
-    "size": {
-      "en": "43-57ct",
-      "es": "43-57 unidades"
-    },
-    "steps": {
-      "en": [
-        "Clip the $3 off digital coupon in the app",
-        "Add Tide Pods priced at $15.99 to cart",
-        "Apply promo code MERRY20 at checkout",
-        "Pay $10.39"
-      ],
-      "es": [
-        "Recorta el cupón digital de $3 en la aplicación",
-        "Agrega Tide Pods con precio de $15.99 al carrito",
-        "Aplica el código promocional MERRY20 al pagar",
-        "Paga $10.39"
-      ]
-    },
-    "retail_price": 15.99,
-    "coupons_total": 5.6,
-    "oop_cost": 10.39,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 10.39,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20541855-10-39-acs-walgreens-pick-up-tide-laundry-detergent-liquid-92-to-100-0-fl-oz-and-tide-pods-43-57ct?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "walmart-party-size-lays-snacks",
-    "store": "walmart",
-    "category": "food",
-    "title": {
-      "en": "Party Size Lays Snacks",
-      "es": "Botanas Lays tamaño fiesta"
-    },
-    "size": {
-      "en": "Party Size",
-      "es": "Tamaño fiesta"
-    },
-    "steps": {
-      "en": [
-        "Open the Ibotta app and link your Walmart account.",
-        "Clip the $2.50/2 Lays offer in the app.",
-        "Purchase two bags of qualifying Party Size Lays snacks.",
-        "Submit your receipt or have the rebate credited automatically via linked account."
-      ],
-      "es": [
-        "Abre la aplicación Ibotta y vincula tu cuenta de Walmart.",
-        "Activa la oferta de $2.50/2 en Lays dentro de la aplicación.",
-        "Compra dos bolsas de botanas Lays tamaño fiesta que califiquen.",
-        "Envía tu recibo o recibe el reembolso automáticamente mediante tu cuenta vinculada."
-      ]
-    },
-    "retail_price": 9.95,
-    "coupons_total": 0,
-    "oop_cost": 9.95,
-    "rewards_back": 2.5,
-    "rewards_type": "Ibotta",
-    "net_cost": 7.45,
-    "is_digital_only": false,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20554494-2-9-95-get-2-50-ibotta-rebate-party-size-lays-snacks-at-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "cvs-today-only-custom-8-10-photo-book-at-cvs-w-free-same-day-pickup",
-    "store": "cvs",
-    "category": "household",
-    "title": {
-      "en": "Today Only: Custom 8×10 Photo Book at CVS w/ Free Same Day Pickup",
-      "es": "Today Only: Custom 8×10 Photo Book at CVS w/ Free Same Day Pickup"
-    },
-    "size": {
-      "en": "",
-      "es": ""
-    },
-    "steps": {
-      "en": [
-        "Today, December 17th only, head over to CVS and score an 8×10 photo book for just $8 with promo code 8DAYS at checkout. 8×10 Photo Book $19.99 Use promo code 8DAYS  Choose Same-Day Pickup Final cost ONLY $8! Now’s a great time to turn those favorite photos on your phone into beautiful photo books you can […]"
-      ],
-      "es": [
-        "Today, December 17th only, head over to CVS and score an 8×10 photo book for just $8 with promo code 8DAYS at checkout. 8×10 Photo Book $19.99 Use promo code 8DAYS  Choose Same-Day Pickup Final cost ONLY $8! Now’s a great time to turn those favorite photos on your phone into beautiful photo books you can […]"
-      ]
-    },
-    "retail_price": 19.99,
-    "coupons_total": 11.99,
-    "oop_cost": 8,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 8,
-    "is_digital_only": false,
-    "requires_app": false,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://hip2save.com/deals/cvs-photo-book/"
-  },
-  {
-    "id": "walmart-folgers-instant-coffee",
-    "store": "walmart",
-    "category": "food",
-    "title": {
-      "en": "Folgers Instant Coffee",
-      "es": "Café instantáneo Folgers"
-    },
-    "size": {
-      "en": "any variety",
-      "es": "cualquier variedad"
-    },
-    "steps": {
-      "en": [
-        "Go to Walmart",
-        "Find Folgers Instant Coffee on the shelf",
-        "Pay $10.97 at the register"
-      ],
-      "es": [
-        "Ve a Walmart",
-        "Busca el café instantáneo Folgers en el estante",
-        "Paga $10.97 en la caja"
-      ]
-    },
-    "retail_price": 10.97,
-    "coupons_total": 0,
-    "oop_cost": 10.97,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 10.97,
-    "is_digital_only": false,
-    "requires_app": false,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://www.freestufffinder.com/new-folgers-instant-coffee-10-97-at-walmart/"
-  },
-  {
-    "id": "walgreens-cremo-body-bars-for-men",
-    "store": "walgreens",
-    "category": "personal",
-    "title": {
-      "en": "Cremo Body Bars for Men",
-      "es": "Jabones en barra Cremo para hombre"
-    },
-    "size": {
-      "en": "5oz",
-      "es": "5oz"
-    },
-    "steps": {
-      "en": [
-        "Add two Cremo Body Bars priced at $6.99 and $3.50 (BOGO 50% off) to your cart.",
-        "Clip the $4/1 digital coupon in the Walgreens app.",
-        "Apply promo code MERRY20 at checkout.",
-        "Select store pickup for orders over $10."
-      ],
-      "es": [
-        "Agrega dos jabones en barra Cremo de $6.99 y $3.50 (BOGO 50% de descuento) a tu carrito.",
-        "Aplica el cupón digital de $4/1 en la aplicación de Walgreens.",
-        "Usa el código promocional MERRY20 al pagar.",
-        "Selecciona recoger en tienda para pedidos mayores a $10."
-      ]
-    },
-    "retail_price": 10.49,
-    "coupons_total": 7.69,
-    "oop_cost": 2.8,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 2.8,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20541825-2-39-1-acs-walgreens-pu-at-10-cremo-body-bars-for-men-5oz?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "walgreens-cottonelle-ultra-comfort-toilet-paper-12-mega-rolls",
-    "store": "walgreens",
-    "category": "household",
-    "title": {
-      "en": "Cottonelle Ultra Comfort Toilet Paper 12 Mega Rolls",
-      "es": "Papel higiénico Cottonelle Ultra Comfort 12 rollos mega"
-    },
-    "size": {
-      "en": "12 Mega Rolls",
-      "es": "12 rollos mega"
-    },
-    "steps": {
-      "en": [
-        "Add 2 packs of 12 Mega Rolls to your cart",
-        "Clip the $2/2 digital coupon",
-        "Apply promo code MERRY20 at checkout"
-      ],
-      "es": [
-        "Agrega 2 paquetes de 12 rollos mega a tu carrito",
-        "Aplica el cupón digital de $2/2",
-        "Usa el código promocional MERRY20 al pagar"
-      ]
-    },
-    "retail_price": 24,
-    "coupons_total": 6.52,
-    "oop_cost": 17.48,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 17.48,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20541801-walgreens-pick-up-17-48-24-mega-rolls-96-reg-cottonelle-ultra-comfort-strong-toilet-tissue-2-ply-mega-rolls-toilet-paper-2-x-12-0-ea?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "walgreens-lysol-disinfectant-spray",
-    "store": "walgreens",
-    "category": "household",
-    "title": {
-      "en": "Lysol Disinfectant Spray",
-      "es": "Spray desinfectante Lysol"
-    },
-    "size": {
-      "en": "12.5 oz",
-      "es": "12.5 oz"
-    },
-    "steps": {
-      "en": [
-        "Clip the $1/1 digital coupon on the product page",
-        "Add the item to your cart",
-        "Apply promo code MERRY20 at checkout",
-        "Select store pickup to get the final price of $3.99"
-      ],
-      "es": [
-        "Recorta el cupón digital de $1/1 en la página del producto",
-        "Agrega el artículo a tu carrito",
-        "Aplica el código promocional MERRY20 al pagar",
-        "Selecciona recoger en tienda para obtener el precio final de $3.99"
-      ]
-    },
-    "retail_price": 8.99,
-    "coupons_total": 5,
-    "oop_cost": 3.99,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 3.99,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20541786-3-99-acs-walgreens-pick-up-10-lysol-disinfectant-spray-spring-waterfall-or-crisp-linen-12-5-oz?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "walgreens-kellogg-s-raisin-bran-or-frosted-mini-wheats-cereal",
-    "store": "walgreens",
-    "category": "food",
-    "title": {
-      "en": "Kellogg's Raisin Bran or Frosted Mini Wheats Cereal",
-      "es": "Cereal Kellogg's Raisin Bran o Frosted Mini Wheats"
-    },
-    "size": {
-      "en": "20.9 oz",
-      "es": "20.9 oz"
-    },
-    "steps": {
-      "en": [
-        "Add two boxes of Kellogg's Raisin Bran or Frosted Mini Wheats 20.9 oz to your cart",
-        "Apply promo code MERRY20 at checkout"
-      ],
-      "es": [
-        "Agrega dos cajas de cereal Kellogg's Raisin Bran o Frosted Mini Wheats de 20.9 oz a tu carrito",
-        "Aplica el código promocional MERRY20 al pagar"
-      ]
-    },
-    "retail_price": 10,
-    "coupons_total": 4.15,
-    "oop_cost": 5.85,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 5.85,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20541924-2-5-85-walgreens-pick-up-at-10-kelloggs-large-size-raisin-bran-or-frosted-mini-wheats-cereal-original-20-9-oz?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "walgreens-charmin-ultra-soft-toilet-paper",
-    "store": "walgreens",
-    "category": "household",
-    "title": {
-      "en": "Charmin Ultra Soft Toilet Paper",
-      "es": "Papel higiénico Charmin Ultra Soft"
-    },
-    "size": {
-      "en": "Mega XL Rolls, 12 pack",
-      "es": "Mega XL, paquete de 12"
-    },
-    "steps": {
-      "en": [
-        "Add Charmin Ultra Soft Mega XL 12 pack to cart for pickup",
-        "Clip the $3 off digital coupon",
-        "Apply promo code MERRY20 at checkout"
-      ],
-      "es": [
-        "Agrega el paquete de 12 Mega XL de Charmin Ultra Soft al carrito para recoger en tienda",
-        "Aplica el cupón digital de $3",
-        "Usa el código promocional MERRY20 al pagar"
-      ]
-    },
-    "retail_price": 19.99,
-    "coupons_total": 4.8,
-    "oop_cost": 15.19,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 15.19,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20541834-15-19-acs-walgreens-pick-up-charmin-toilet-paper-ultra-soft-mega-xl-rolls-312-0-ea-12-pack-72-reg?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  {
-    "id": "walmart-bear-bites-fruit-bites",
-    "store": "walmart",
-    "category": "food",
-    "title": {
-      "en": "Bear Bites Fruit Bites",
-      "es": "Bocadillos de fruta Bear Bites"
-    },
-    "size": {
-      "en": "not specified",
-      "es": "no especificado"
-    },
-    "steps": {
-      "en": [
-        "Buy 2 Bear Bites Fruit Bites at $8.48 each",
-        "Pay $16.96 at the register",
-        "Submit receipt to Ibotta for $8 back"
-      ],
-      "es": [
-        "Compra 2 paquetes de Bear Bites Fruit Bites a $8.48 cada uno",
-        "Paga $16.96 en la caja",
-        "Sube tu recibo a Ibotta para recibir $8 de reembolso"
-      ]
-    },
-    "retail_price": 16.96,
-    "coupons_total": 0,
-    "oop_cost": 16.96,
-    "rewards_back": 8,
-    "rewards_type": "Ibotta",
-    "net_cost": 8.96,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://www.livingrichwithcoupons.com/2026/12/bear-bites-fruit-bites-just-4-48-each-at-walmart-reg-8-48-just-use-your-phone-ibotta.html"
-  },
-  {
     "id": "cvs-colgate-optic-white-toothpaste",
     "store": "cvs",
     "category": "personal",
@@ -1879,113 +745,6 @@
     "added_at": "2026-12-18",
     "needs_review": true,
     "source_url": "https://www.southernsavers.com/free-colgate-total-optic-white-toothpastes-at-cvs/"
-  },
-  {
-    "id": "walmart-sour-patch-kids-christmas-storybook",
-    "store": "walmart",
-    "category": "food",
-    "title": {
-      "en": "Sour Patch Kids Christmas Storybook",
-      "es": "Libro de dulces navideños Sour Patch Kids"
-    },
-    "size": {
-      "en": "Christmas Storybook",
-      "es": "Libro de dulces navideños"
-    },
-    "steps": {
-      "en": [
-        "Buy one Sour Patch Kids Christmas Storybook for $3",
-        "Submit your receipt to Ibotta for $1 back"
-      ],
-      "es": [
-        "Compra un libro de dulces navideños Sour Patch Kids por $3",
-        "Sube tu recibo a Ibotta para recibir $1 de reembolso"
-      ]
-    },
-    "retail_price": 3,
-    "coupons_total": 0,
-    "oop_cost": 3,
-    "rewards_back": 1,
-    "rewards_type": "Ibotta",
-    "net_cost": 2,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://www.livingrichwithcoupons.com/2026/12/sour-patch-kids-christmas-storybook-just-2-at-walmart-reg-3-just-use-your-phone-ibotta.html"
-  },
-  {
-    "id": "walmart-merci-holiday-chocolates",
-    "store": "walmart",
-    "category": "food",
-    "title": {
-      "en": "Merci Holiday Chocolates",
-      "es": "Chocolates navideños Merci"
-    },
-    "size": {
-      "en": "not specified",
-      "es": "no especificado"
-    },
-    "steps": {
-      "en": [
-        "Buy 2 Merci Holiday Chocolates at $7.87 each",
-        "Pay $15.74 at the register",
-        "Submit receipt to Fetch for $4/2 rebate and $6.40/$15 rebate"
-      ],
-      "es": [
-        "Compra 2 chocolates navideños Merci a $7.87 cada uno",
-        "Paga $15.74 en la caja",
-        "Sube tu recibo a Fetch para obtener el reembolso de $4/2 y el de $6.40/$15"
-      ]
-    },
-    "retail_price": 15.74,
-    "coupons_total": 0,
-    "oop_cost": 15.74,
-    "rewards_back": 10.4,
-    "rewards_type": "Fetch",
-    "net_cost": 5.34,
-    "is_digital_only": true,
-    "requires_app": true,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://www.livingrichwithcoupons.com/2026/12/merci-holiday-chocolates-just-2-67-each-at-walmart-reg-7-87-just-use-your-phone-fetch.html"
-  },
-  {
-    "id": "walmart-great-value-french-fried-onions-salad-topping",
-    "store": "walmart",
-    "category": "food",
-    "title": {
-      "en": "Great Value French Fried Onions Salad Topping",
-      "es": "Cebollas fritas crujientes Great Value para ensaladas"
-    },
-    "size": {
-      "en": "6 oz",
-      "es": "6 oz"
-    },
-    "steps": {
-      "en": [
-        "Locate the Great Value French Fried Onions 6 oz bag in the grocery aisle",
-        "Purchase the item for $1"
-      ],
-      "es": [
-        "Busca la bolsa de cebollas fritas Great Value de 6 oz en el pasillo de comestibles",
-        "Compra el producto por $1"
-      ]
-    },
-    "retail_price": 1,
-    "coupons_total": 0,
-    "oop_cost": 1,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 1,
-    "is_digital_only": false,
-    "requires_app": false,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-18",
-    "needs_review": true,
-    "source_url": "https://slickdeals.net/f/20556096-great-value-french-fried-onions-salad-topping-6-oz-resealable-bag-more-1-walmart-free-pickup-or-delivery-with-walmart-35-order?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   {
     "id": "walgreens-always-discreet-incontinence-products",
@@ -4343,41 +3102,6 @@
     "source_url": "https://hip2save.com/deals/walgreens-gift-tags/"
   },
   {
-    "id": "walgreens-ferrero-rocher-24-count-box",
-    "store": "walgreens",
-    "category": "food",
-    "title": {
-      "en": "Ferrero Rocher 24-Count Box",
-      "es": "Caja de Ferrero Rocher de 24 unidades"
-    },
-    "size": {
-      "en": "24-count",
-      "es": "24 unidades"
-    },
-    "steps": {
-      "en": [
-        "Buy two Ferrero Rocher 24-count boxes for $6 each",
-        "Pay $6 at the register for both boxes"
-      ],
-      "es": [
-        "Compra dos cajas de Ferrero Rocher de 24 unidades a $6 cada una",
-        "Paga $6 en la caja por ambas cajas"
-      ]
-    },
-    "retail_price": 12,
-    "coupons_total": 6,
-    "oop_cost": 6,
-    "rewards_back": 0,
-    "rewards_type": "",
-    "net_cost": 6,
-    "is_digital_only": false,
-    "requires_app": false,
-    "expires_at": "2026-12-25",
-    "added_at": "2026-12-23",
-    "needs_review": true,
-    "source_url": "https://www.freestufffinder.com/ferrero-rocher-gift-sets-50-off-12-count-just-4-49/"
-  },
-  {
     "id": "cvs-head-shoulders-hair-care",
     "store": "cvs",
     "category": "personal",
@@ -5316,5 +4040,239 @@
     "added_at": "2026-12-25",
     "needs_review": true,
     "source_url": "https://slickdeals.net/f/20587650-12-27-1-3-27-get-a-15-target-gift-card-wys-50-ontoilet-paper-towels-laundry-cleaners-storage-bags-foils-dishwasher-cleaners-etc?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-colgate-total-toothpaste",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Colgate Total Toothpaste",
+      "es": "Pasta dental Colgate Total"
+    },
+    "size": {
+      "en": "2 count",
+      "es": "2 unidades"
+    },
+    "steps": {
+      "en": [
+        "Log in to your CVS ExtraCare account and clip the $6 off 2 Colgate digital coupon.",
+        "Add 2 Colgate Total Toothpaste ($3.99 each) to your cart.",
+        "Select free store pickup and proceed to checkout.",
+        "Pay $1.98 plus tax at checkout.",
+        "Receive $3 in ExtraBucks rewards after pickup."
+      ],
+      "es": [
+        "Inicia sesión en tu cuenta de CVS ExtraCare y aplica el cupón digital de $6 de descuento en 2 Colgate.",
+        "Agrega 2 pastas dentales Colgate Total ($3.99 cada una) a tu carrito.",
+        "Selecciona retiro gratuito en tienda y procede al pago.",
+        "Paga $1.98 más impuestos al finalizar la compra.",
+        "Recibe $3 en recompensas ExtraBucks después de recoger tu pedido."
+      ]
+    },
+    "retail_price": 7.98,
+    "coupons_total": 6,
+    "oop_cost": 1.98,
+    "rewards_back": 3,
+    "rewards_type": "ExtraBucks",
+    "net_cost": -1.02,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2027-01-02",
+    "added_at": "2026-12-26",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20524797-cvs-mm-2x-colgate-total-toothpaste-1-98-3-extrabucks-3-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "walmart-party-size-lays-snacks",
+    "store": "walmart",
+    "category": "food",
+    "title": {
+      "en": "Party Size Lays Snacks",
+      "es": "Botanas Lays tamaño fiesta"
+    },
+    "size": {
+      "en": "Party Size",
+      "es": "Tamaño fiesta"
+    },
+    "steps": {
+      "en": [
+        "Open the Ibotta app and link your Walmart account.",
+        "Clip the $2.50/2 Lays offer.",
+        "Purchase two bags of qualifying Party Size Lays snacks.",
+        "Submit your receipt or have the rebate credited automatically."
+      ],
+      "es": [
+        "Abre la aplicación Ibotta y vincula tu cuenta de Walmart.",
+        "Activa la oferta de $2.50/2 en Lays.",
+        "Compra dos bolsas de botanas Lays tamaño fiesta participantes.",
+        "Envía tu recibo o recibe el reembolso automáticamente."
+      ]
+    },
+    "retail_price": 9.95,
+    "coupons_total": 0,
+    "oop_cost": 9.95,
+    "rewards_back": 2.5,
+    "rewards_type": "Ibotta",
+    "net_cost": 7.45,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2027-01-02",
+    "added_at": "2026-12-26",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20554494-2-9-95-get-2-50-ibotta-rebate-party-size-lays-snacks-at-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-l-oreal-paris-elvive-shampoo-or-conditioner",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "L'Oreal Paris Elvive Shampoo or Conditioner",
+      "es": "Champú o acondicionador L'Oreal Paris Elvive"
+    },
+    "size": {
+      "en": "12.6 Ounces",
+      "es": "12.6 onzas"
+    },
+    "steps": {
+      "en": [
+        "Buy 2 L'Oreal Paris Elvive Shampoo or Conditioner 12.6 Ounces at $5.49 each",
+        "Use $3 coupon",
+        "Pay $7.98 at register",
+        "Receive $3 ExtraBucks"
+      ],
+      "es": [
+        "Compra 2 champús o acondicionadores L'Oreal Paris Elvive de 12.6 onzas a $5.49 cada uno",
+        "Usa el cupón de $3",
+        "Paga $7.98 en la caja",
+        "Recibe $3 en ExtraBucks"
+      ]
+    },
+    "retail_price": 10.98,
+    "coupons_total": 3,
+    "oop_cost": 7.98,
+    "rewards_back": 3,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 4.98,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2027-01-02",
+    "added_at": "2026-12-26",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20528811-cvs-2-x-l-oreal-paris-elvive-shampoo-or-conditioner-12-6-ounces-3-ecb-7-98ac?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-bona-premium-microfiber-wet-dry-floor-mop",
+    "store": "cvs",
+    "category": "household",
+    "title": {
+      "en": "Bona Premium Microfiber Wet & Dry Floor Mop",
+      "es": "Trapeador Bona Premium Microfiber Wet & Dry"
+    },
+    "size": {
+      "en": "1 count",
+      "es": "1 unidad"
+    },
+    "steps": {
+      "en": [
+        "Buy one Bona Premium Microfiber Wet & Dry Floor Mop for $20.79.",
+        "Pay $20.79 at the register.",
+        "Receive $10 ExtraBucks for the store promotion.",
+        "Submit your receipt to Ibotta for a $10 rebate."
+      ],
+      "es": [
+        "Compra un trapeador Bona Premium Microfiber Wet & Dry por $20.79.",
+        "Paga $20.79 en la caja.",
+        "Recibe $10 en ExtraBucks por la promoción de la tienda.",
+        "Envía tu recibo a Ibotta para obtener un reembolso de $10."
+      ]
+    },
+    "retail_price": 20.79,
+    "coupons_total": 0,
+    "oop_cost": 20.79,
+    "rewards_back": 20,
+    "rewards_type": "ExtraBucks and Ibotta",
+    "net_cost": 0.79,
+    "is_digital_only": false,
+    "requires_app": true,
+    "expires_at": "2027-01-02",
+    "added_at": "2026-12-26",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20528607-cvs-in-store-bona-premium-microfiber-wet-dry-floor-mop-10-ecb-20-79-or-less-ymmv?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-palmolive-dishwashing-liquid",
+    "store": "cvs",
+    "category": "household",
+    "title": {
+      "en": "Palmolive Dishwashing Liquid",
+      "es": "Lavaplatos líquido Palmolive"
+    },
+    "size": {
+      "en": "20oz",
+      "es": "20oz"
+    },
+    "steps": {
+      "en": [
+        "Add two 20oz Palmolive bottles to cart at $3.79 BOGO 50% off",
+        "Clip the $1 off digital coupon",
+        "Pay $4.68 at checkout",
+        "Receive $2 ExtraBucks upon pickup"
+      ],
+      "es": [
+        "Agrega dos botellas de Palmolive de 20oz al carrito con la oferta BOGO 50% de descuento",
+        "Aplica el cupón digital de $1",
+        "Paga $4.68 en la caja",
+        "Recibe $2 en ExtraBucks al recoger tu pedido"
+      ]
+    },
+    "retail_price": 5.68,
+    "coupons_total": 1,
+    "oop_cost": 4.68,
+    "rewards_back": 2,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 2.68,
+    "is_digital_only": true,
+    "requires_app": true,
+    "expires_at": "2027-01-02",
+    "added_at": "2026-12-26",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20526351-cvs-pick-up-2-4-68-ac-get-2-ecb-s-palmolive-20oz-dishwashing-liquids-1-34-ea-after-extra-bux?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  {
+    "id": "cvs-gillette-foamy-sensitive-shave-foam",
+    "store": "cvs",
+    "category": "personal",
+    "title": {
+      "en": "Gillette Foamy Sensitive Shave Foam",
+      "es": "Espuma de afeitar Gillette Foamy Sensitive"
+    },
+    "size": {
+      "en": "11 OZ",
+      "es": "11 OZ"
+    },
+    "steps": {
+      "en": [
+        "Buy 2 Gillette Foamy Sensitive Shave Foam 11 OZ at $3.69 each",
+        "Pay $5.54 at the register",
+        "Receive $3 ExtraBucks"
+      ],
+      "es": [
+        "Compra 2 espumas de afeitar Gillette Foamy Sensitive de 11 OZ a $3.69 cada una",
+        "Paga $5.54 en la caja",
+        "Recibe $3 en ExtraBucks"
+      ]
+    },
+    "retail_price": 5.54,
+    "coupons_total": 0,
+    "oop_cost": 5.54,
+    "rewards_back": 3,
+    "rewards_type": "ExtraBucks",
+    "net_cost": 2.54,
+    "is_digital_only": false,
+    "requires_app": false,
+    "expires_at": "2027-01-02",
+    "added_at": "2026-12-26",
+    "needs_review": true,
+    "source_url": "https://slickdeals.net/f/20528772-cvs-2x-gillette-foamy-sensitive-shave-foam-11-oz-3-ecb-5-54-or-less?utm_source=rss&utm_content=def&utm_medium=RSS2"
   }
 ]
